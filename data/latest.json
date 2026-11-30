@@ -1,12 +1,84 @@
 {
- "updated_at": "2026-11-29T20:21:20+00:00",
+ "updated_at": "2026-11-30T07:50:07+00:00",
  "top10": [
+  {
+   "id": "d29d74c6430c",
+   "title": "Claude and I found a dwarf planet candidate",
+   "summary": "",
+   "category": "Tools & Apps",
+   "score": 63.3,
+   "published_at": "2026-11-29T23:39:37+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50693649"
+    }
+   ],
+   "primary_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  },
+  {
+   "id": "f85e2047fdfb",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 62.4,
+   "published_at": "2026-11-29T19:54:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50691466"
+    }
+   ],
+   "primary_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+  },
+  {
+   "id": "1af241637b31",
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 62.2,
+   "published_at": "2026-11-29T21:46:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50692564"
+    }
+   ],
+   "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+  },
+  {
+   "id": "94b09883b06f",
+   "title": "Anthropic 工程师相关密码学帖子引发大量围观",
+   "summary": "密码学是否真要被 AI 攻破引发关注，Anthropic 工程师 Steve Weis 在 X 上发布一个网址并配文「密码学事件审查组」，该帖子吸引了 500 多万人围观。",
+   "category": "Chips & Industry",
+   "score": 61.2,
+   "published_at": "2026-11-30T07:40:02.856000+00:00",
+   "sources": [
+    {
+     "name": "Readhub",
+     "url": "https://readhub.cn/topic/8yTAH5XOnWf"
+    }
+   ],
+   "primary_url": "https://readhub.cn/topic/8yTAH5XOnWf"
+  },
   {
    "id": "df7354f9899b",
    "title": "Google account banned due to Gemini usage?",
    "summary": "",
    "category": "Rules & Safety",
-   "score": 65.6,
+   "score": 61.0,
    "published_at": "2026-11-29T14:01:07+00:00",
    "sources": [
     {
@@ -21,86 +93,41 @@
    "primary_url": "https://twitter.com/complex_maths/status/2126864616538165581"
   },
   {
-   "id": "7c25a7d88c35",
-   "title": "月之暗面开发者关系负责人唐飞虎自曝离职",
-   "summary": "月之暗面开发者关系负责人唐飞虎在社交平台透露已与公司 HR 沟通离职及后续工作交接事宜，他随后转发 Anthropic 的开发者关系岗位招聘信息并配文「捞捞我」，引发外界关注。此前唐飞虎曾以月之暗面 Kimi 开发者关系负责人身份出席云桥大会技术圆桌，身穿酷似竞争对手 DeepSeek 拟人化形象「鲸鱼娘」的蓝白色女仆装登台，解释称 Kimi 的 Cos 服装未制作完成，该反差造型引发关于个人风…",
+   "id": "f650c10a5a4b",
+   "title": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
+   "summary": "Financial Times : AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote — Spending on software…",
    "category": "Chips & Industry",
-   "score": 64.8,
-   "published_at": "2026-11-29T18:40:08.108000+00:00",
+   "score": 53.7,
+   "published_at": "2026-11-30T02:25:00+00:00",
    "sources": [
     {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8yRfMCIm9gR"
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261129/p17#a261129p17"
     }
    ],
-   "primary_url": "https://readhub.cn/topic/8yRfMCIm9gR"
+   "primary_url": "https://www.techmeme.com/261129/p17#a261129p17"
   },
   {
-   "id": "892f5aa2937f",
-   "title": "新国立开源 ForceHarness，让大模型用上机械臂的力",
-   "summary": "针对前沿多模态大模型权重固定、无法通过训练接入接触力，且直接输入原始力数据存在控制频率与推理延迟不匹配、模型难理解原始读数的问题，团队提出 ForceHarness。该方案在冻结模型与机械臂控制器间增设交互框架，分为物理翻译层、力原语与工具层、力测量校准层，通过自终止力原语实现底层实时力控，将力信号整理为带误差的物理量供模型决策。测试显示，该方案使模型在真机富接触任务成功率从 2/60 升至 5…",
-   "category": "New Models",
-   "score": 60.4,
-   "published_at": "2026-11-29T15:55:15.086000+00:00",
-   "sources": [
-    {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8yRzPZvFuwB"
-    }
-   ],
-   "primary_url": "https://readhub.cn/topic/8yRzPZvFuwB"
-  },
-  {
-   "id": "937efbf69eea",
-   "title": "上海 AI Lab 开源四维基础模型 π⁴：0.5B 参数模型一次推理，还原千帧四维时空",
-   "summary": "上海人工智能实验室物理智能中心团队开源四维视觉基础模型 π⁴，约 0.5B 参数，论文、推理代码和模型权重均已公开。该模型可处理无相机标定的单张照片、无序图像集合和视频，输出稠密三维几何、相机位姿和真实尺度。输入多帧时还能恢复二维、三维点轨迹，识别运动物体。训练样本最多含 64 个视图，推理可一次前向处理上千帧图像，完成场景重建和点跟踪，无需后处理或其他专用模型。其几何与运动分支共享图像编码器，…",
-   "category": "New Models",
-   "score": 60.4,
-   "published_at": "2026-11-29T15:50:38.522000+00:00",
-   "sources": [
-    {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8ySP5t2lriv"
-    }
-   ],
-   "primary_url": "https://readhub.cn/topic/8ySP5t2lriv"
-  },
-  {
-   "id": "9dde39f76997",
-   "title": "Anthropic 七位联创 IPO 首日合计套现近 20 亿美元",
-   "summary": "Anthropic 上市首日，7 位联创以每股 83 美元各自抛售约 337 万股 A 类股，合计套现近 20 亿美元，其中 CEO 达里奥兄妹合计入账约 5.6 亿美元，股票直接交给承销商。上市仅四个交易日，股价跌破发行价，首日追高的散户亏损约三成。达里奥曾预测 AI 会摧毁大量初级白领岗位、推高失业率，如今研发 AI 的人先赚得巨额财富，套现部分仅占其持股约 1.4%，核心团队仍持有大量股份…",
-   "category": "Chips & Industry",
-   "score": 57.0,
-   "published_at": "2026-11-29T18:40:20.748000+00:00",
-   "sources": [
-    {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8ySNf3awE4S"
-    }
-   ],
-   "primary_url": "https://readhub.cn/topic/8ySNf3awE4S"
-  },
-  {
-   "id": "37836c9de4b1",
-   "title": "阿里 AI 编程工具 Qoder IDE 更新 恢复移动端远程控制功能",
-   "summary": "阿里 Qoder IDE 更新至 V1.42 版本，重新恢复移动端远程控制 IDE 任务的功能。用户离开电脑后，可在手机上查看任务进度、确认操作、追加指令，也能新建或停止任务。Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，属于 Qoder 产品矩阵的一部分。此前该移动端远程控制功能仅存在于 Quest 视窗中，Quest 视窗停用后功能随之下线。此次功能恢复需将 Qoder IDE …",
+   "id": "fe12681a1ac6",
+   "title": "Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch (Greg Otto/CyberScoop)",
+   "summary": "Greg Otto / CyberScoop : Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch — Cryptograph…",
    "category": "Tools & Apps",
-   "score": 57.0,
-   "published_at": "2026-11-29T18:33:10.442000+00:00",
+   "score": 52.1,
+   "published_at": "2026-11-29T22:25:00+00:00",
    "sources": [
     {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8ySXfrT5RVX"
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261129/p15#a261129p15"
     }
    ],
-   "primary_url": "https://readhub.cn/topic/8ySXfrT5RVX"
+   "primary_url": "https://www.techmeme.com/261129/p15#a261129p15"
   },
   {
    "id": "00b58e4385b8",
    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "summary": "",
    "category": "Tools & Apps",
-   "score": 55.9,
+   "score": 51.2,
    "published_at": "2026-11-28T10:37:40+00:00",
    "sources": [
     {
@@ -119,7 +146,7 @@
    "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
    "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle…",
    "category": "Tools & Apps",
-   "score": 55.4,
+   "score": 50.6,
    "published_at": "2026-11-29T18:50:01+00:00",
    "sources": [
     {
@@ -134,7 +161,7 @@
    "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
    "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more —…",
    "category": "Rules & Safety",
-   "score": 54.8,
+   "score": 50.1,
    "published_at": "2026-11-29T17:35:01+00:00",
    "sources": [
     {
@@ -143,34 +170,87 @@
     }
    ],
    "primary_url": "https://www.techmeme.com/261129/p10#a261129p10"
-  },
-  {
-   "id": "a47ff2eccf68",
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "summary": "",
-   "category": "Rules & Safety",
-   "score": 53.2,
-   "published_at": "2026-11-28T11:57:04+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-    },
-    {
-     "name": "Hacker News 討論",
-     "url": "https://news.ycombinator.com/item?id=50676752"
-    }
-   ],
-   "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
   }
  ],
  "all": [
   {
+   "id": "d29d74c6430c",
+   "title": "Claude and I found a dwarf planet candidate",
+   "summary": "",
+   "category": "Tools & Apps",
+   "score": 63.3,
+   "published_at": "2026-11-29T23:39:37+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50693649"
+    }
+   ],
+   "primary_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  },
+  {
+   "id": "f85e2047fdfb",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 62.4,
+   "published_at": "2026-11-29T19:54:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50691466"
+    }
+   ],
+   "primary_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+  },
+  {
+   "id": "1af241637b31",
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 62.2,
+   "published_at": "2026-11-29T21:46:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50692564"
+    }
+   ],
+   "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+  },
+  {
+   "id": "94b09883b06f",
+   "title": "Anthropic 工程师相关密码学帖子引发大量围观",
+   "summary": "密码学是否真要被 AI 攻破引发关注，Anthropic 工程师 Steve Weis 在 X 上发布一个网址并配文「密码学事件审查组」，该帖子吸引了 500 多万人围观。",
+   "category": "Chips & Industry",
+   "score": 61.2,
+   "published_at": "2026-11-30T07:40:02.856000+00:00",
+   "sources": [
+    {
+     "name": "Readhub",
+     "url": "https://readhub.cn/topic/8yTAH5XOnWf"
+    }
+   ],
+   "primary_url": "https://readhub.cn/topic/8yTAH5XOnWf"
+  },
+  {
    "id": "df7354f9899b",
    "title": "Google account banned due to Gemini usage?",
    "summary": "",
    "category": "Rules & Safety",
-   "score": 65.6,
+   "score": 61.0,
    "published_at": "2026-11-29T14:01:07+00:00",
    "sources": [
     {
@@ -185,86 +265,41 @@
    "primary_url": "https://twitter.com/complex_maths/status/2126864616538165581"
   },
   {
-   "id": "7c25a7d88c35",
-   "title": "月之暗面开发者关系负责人唐飞虎自曝离职",
-   "summary": "月之暗面开发者关系负责人唐飞虎在社交平台透露已与公司 HR 沟通离职及后续工作交接事宜，他随后转发 Anthropic 的开发者关系岗位招聘信息并配文「捞捞我」，引发外界关注。此前唐飞虎曾以月之暗面 Kimi 开发者关系负责人身份出席云桥大会技术圆桌，身穿酷似竞争对手 DeepSeek 拟人化形象「鲸鱼娘」的蓝白色女仆装登台，解释称 Kimi 的 Cos 服装未制作完成，该反差造型引发关于个人风…",
+   "id": "f650c10a5a4b",
+   "title": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
+   "summary": "Financial Times : AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote — Spending on software…",
    "category": "Chips & Industry",
-   "score": 64.8,
-   "published_at": "2026-11-29T18:40:08.108000+00:00",
+   "score": 53.7,
+   "published_at": "2026-11-30T02:25:00+00:00",
    "sources": [
     {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8yRfMCIm9gR"
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261129/p17#a261129p17"
     }
    ],
-   "primary_url": "https://readhub.cn/topic/8yRfMCIm9gR"
+   "primary_url": "https://www.techmeme.com/261129/p17#a261129p17"
   },
   {
-   "id": "892f5aa2937f",
-   "title": "新国立开源 ForceHarness，让大模型用上机械臂的力",
-   "summary": "针对前沿多模态大模型权重固定、无法通过训练接入接触力，且直接输入原始力数据存在控制频率与推理延迟不匹配、模型难理解原始读数的问题，团队提出 ForceHarness。该方案在冻结模型与机械臂控制器间增设交互框架，分为物理翻译层、力原语与工具层、力测量校准层，通过自终止力原语实现底层实时力控，将力信号整理为带误差的物理量供模型决策。测试显示，该方案使模型在真机富接触任务成功率从 2/60 升至 5…",
-   "category": "New Models",
-   "score": 60.4,
-   "published_at": "2026-11-29T15:55:15.086000+00:00",
-   "sources": [
-    {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8yRzPZvFuwB"
-    }
-   ],
-   "primary_url": "https://readhub.cn/topic/8yRzPZvFuwB"
-  },
-  {
-   "id": "937efbf69eea",
-   "title": "上海 AI Lab 开源四维基础模型 π⁴：0.5B 参数模型一次推理，还原千帧四维时空",
-   "summary": "上海人工智能实验室物理智能中心团队开源四维视觉基础模型 π⁴，约 0.5B 参数，论文、推理代码和模型权重均已公开。该模型可处理无相机标定的单张照片、无序图像集合和视频，输出稠密三维几何、相机位姿和真实尺度。输入多帧时还能恢复二维、三维点轨迹，识别运动物体。训练样本最多含 64 个视图，推理可一次前向处理上千帧图像，完成场景重建和点跟踪，无需后处理或其他专用模型。其几何与运动分支共享图像编码器，…",
-   "category": "New Models",
-   "score": 60.4,
-   "published_at": "2026-11-29T15:50:38.522000+00:00",
-   "sources": [
-    {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8ySP5t2lriv"
-    }
-   ],
-   "primary_url": "https://readhub.cn/topic/8ySP5t2lriv"
-  },
-  {
-   "id": "9dde39f76997",
-   "title": "Anthropic 七位联创 IPO 首日合计套现近 20 亿美元",
-   "summary": "Anthropic 上市首日，7 位联创以每股 83 美元各自抛售约 337 万股 A 类股，合计套现近 20 亿美元，其中 CEO 达里奥兄妹合计入账约 5.6 亿美元，股票直接交给承销商。上市仅四个交易日，股价跌破发行价，首日追高的散户亏损约三成。达里奥曾预测 AI 会摧毁大量初级白领岗位、推高失业率，如今研发 AI 的人先赚得巨额财富，套现部分仅占其持股约 1.4%，核心团队仍持有大量股份…",
-   "category": "Chips & Industry",
-   "score": 57.0,
-   "published_at": "2026-11-29T18:40:20.748000+00:00",
-   "sources": [
-    {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8ySNf3awE4S"
-    }
-   ],
-   "primary_url": "https://readhub.cn/topic/8ySNf3awE4S"
-  },
-  {
-   "id": "37836c9de4b1",
-   "title": "阿里 AI 编程工具 Qoder IDE 更新 恢复移动端远程控制功能",
-   "summary": "阿里 Qoder IDE 更新至 V1.42 版本，重新恢复移动端远程控制 IDE 任务的功能。用户离开电脑后，可在手机上查看任务进度、确认操作、追加指令，也能新建或停止任务。Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，属于 Qoder 产品矩阵的一部分。此前该移动端远程控制功能仅存在于 Quest 视窗中，Quest 视窗停用后功能随之下线。此次功能恢复需将 Qoder IDE …",
+   "id": "fe12681a1ac6",
+   "title": "Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch (Greg Otto/CyberScoop)",
+   "summary": "Greg Otto / CyberScoop : Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch — Cryptograph…",
    "category": "Tools & Apps",
-   "score": 57.0,
-   "published_at": "2026-11-29T18:33:10.442000+00:00",
+   "score": 52.1,
+   "published_at": "2026-11-29T22:25:00+00:00",
    "sources": [
     {
-     "name": "Readhub",
-     "url": "https://readhub.cn/topic/8ySXfrT5RVX"
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261129/p15#a261129p15"
     }
    ],
-   "primary_url": "https://readhub.cn/topic/8ySXfrT5RVX"
+   "primary_url": "https://www.techmeme.com/261129/p15#a261129p15"
   },
   {
    "id": "00b58e4385b8",
    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "summary": "",
    "category": "Tools & Apps",
-   "score": 55.9,
+   "score": 51.2,
    "published_at": "2026-11-28T10:37:40+00:00",
    "sources": [
     {
@@ -283,7 +318,7 @@
    "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
    "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle…",
    "category": "Tools & Apps",
-   "score": 55.4,
+   "score": 50.6,
    "published_at": "2026-11-29T18:50:01+00:00",
    "sources": [
     {
@@ -298,7 +333,7 @@
    "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
    "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more —…",
    "category": "Rules & Safety",
-   "score": 54.8,
+   "score": 50.1,
    "published_at": "2026-11-29T17:35:01+00:00",
    "sources": [
     {
@@ -313,7 +348,7 @@
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "summary": "",
    "category": "Rules & Safety",
-   "score": 53.2,
+   "score": 48.4,
    "published_at": "2026-11-28T11:57:04+00:00",
    "sources": [
     {
@@ -328,105 +363,686 @@
    "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
   },
   {
-   "id": "f2fc88bb3fc7",
-   "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
-   "summary": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — A…",
-   "category": "Work & Jobs",
-   "score": 52.5,
-   "published_at": "2026-11-29T12:01:38+00:00",
-   "sources": [
-    {
-     "name": "Techmeme",
-     "url": "https://www.techmeme.com/261129/p8#a261129p8"
-    }
-   ],
-   "primary_url": "https://www.techmeme.com/261129/p8#a261129p8"
-  },
-  {
-   "id": "9e7949c10c0c",
-   "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
-   "summary": "Financial Times : Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices — Investors seek assur…",
-   "category": "Chips & Industry",
-   "score": 50.3,
-   "published_at": "2026-11-29T06:35:00+00:00",
-   "sources": [
-    {
-     "name": "Techmeme",
-     "url": "https://www.techmeme.com/261129/p6#a261129p6"
-    }
-   ],
-   "primary_url": "https://www.techmeme.com/261129/p6#a261129p6"
-  },
-  {
-   "id": "761e7d0d84a8",
-   "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
-   "summary": "Chong Ming Lee / South China Morning Post : A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed “limited ability” to self-replicate or deceive its crea…",
-   "category": "Rules & Safety",
-   "score": 50.2,
-   "published_at": "2026-11-29T06:30:00+00:00",
-   "sources": [
-    {
-     "name": "Techmeme",
-     "url": "https://www.techmeme.com/261129/p5#a261129p5"
-    }
-   ],
-   "primary_url": "https://www.techmeme.com/261129/p5#a261129p5"
-  },
-  {
-   "id": "7eb3f38ba36d",
-   "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
-   "summary": "Stephen Morris / Financial Times : Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months — Ka…",
-   "category": "Tools & Apps",
-   "score": 50.0,
-   "published_at": "2026-11-29T05:55:15+00:00",
-   "sources": [
-    {
-     "name": "Techmeme",
-     "url": "https://www.techmeme.com/261129/p2#a261129p2"
-    }
-   ],
-   "primary_url": "https://www.techmeme.com/261129/p2#a261129p2"
-  },
-  {
-   "id": "b78aea9a0bc4",
-   "title": "Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January (Hyunjoo Jin/Reuters)",
-   "summary": "Hyunjoo Jin / Reuters : Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January — Samsung Electron…",
+   "id": "7094828e58c1",
+   "title": "醫療AI如何融入日常照護？美國政府擬將AI主導的照護模式納入給付制度",
+   "summary": "美國政府公布《臨床超級智慧藍圖》，提出民眾信任、資料互通、監管標準及給付制度4大方向，並探索讓AI承擔更多照護工作的可行性，以及依病人健康成效提供給付。未來AI照護服務仍須與醫師合作，必要時由真人醫護接手；FDA也將探索新的AI醫材審查方式，並加強上市後監測，讓醫療AI分階段走進日常照護。",
    "category": "Everyday AI",
-   "score": 49.9,
-   "published_at": "2026-11-29T05:50:01+00:00",
+   "score": 47.0,
+   "published_at": "2026-11-30T14:57:00+00:00",
    "sources": [
     {
-     "name": "Techmeme",
-     "url": "https://www.techmeme.com/261129/p1#a261129p1"
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180896"
     }
    ],
-   "primary_url": "https://www.techmeme.com/261129/p1#a261129p1"
+   "primary_url": "https://www.ithome.com.tw/news/180896"
   },
   {
-   "id": "4e825df2be8b",
-   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-   "summary": "",
+   "id": "8095739dfa71",
+   "title": "阿聯公布Agentic AI國家級戰略，建置FedAI平臺推動政府AI應用",
+   "summary": "該策略規畫將Agentic AI應用於部分政府服務與行政流程，並推出政府AI助理 Mira，預計2027年3月提供政府服務使用者使用。",
    "category": "Tools & Apps",
-   "score": 48.0,
-   "published_at": "2026-11-28T01:32:56+00:00",
+   "score": 46.9,
+   "published_at": "2026-11-30T14:51:00+00:00",
    "sources": [
     {
-     "name": "Hacker News",
-     "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
-    },
-    {
-     "name": "Hacker News 討論",
-     "url": "https://news.ycombinator.com/item?id=50673521"
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180894"
     }
    ],
-   "primary_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
+   "primary_url": "https://www.ithome.com.tw/news/180894"
+  },
+  {
+   "id": "a5cef0cce801",
+   "title": "SAP驚傳GitHub儲存庫被入侵，攻擊者疑借助AI工具得逞",
+   "summary": "企業軟體開發商SAP傳出GitHub開發環境遭到入侵，攻擊者疑似竊取員工身分驗證權杖，藉此取得原始碼儲存庫的存取權限，企圖複製及竄改原始碼。SAP已採取緊急應變措施，目前尚未發現客戶業務資料遭未經授權存取的跡象",
+   "category": "Tools & Apps",
+   "score": 45.0,
+   "published_at": "2026-11-30T10:10:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180884"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180884"
+  },
+  {
+   "id": "ebe4c153a396",
+   "title": "OpenAI控蘋果竊取其商業機密、阻止硬體供應商與其合作",
+   "summary": "OpenAI與蘋果的商業機密官司延燒，OpenAI正式提出反訴，指控蘋果藉由重新聘用跳槽至OpenAI的前員工，刺探尚未公開的AI硬體研發機密，還施壓供應商不得與OpenAI合作",
+   "category": "Chips & Industry",
+   "score": 44.8,
+   "published_at": "2026-11-30T09:52:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180882"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180882"
+  },
+  {
+   "id": "871819ef1345",
+   "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
+   "summary": "歐洲中央銀行（ECB）與英國創投業者Atomico調查顯示，逾半數歐元區工作者已在職場使用AI，每日使用比例甚至超越美國。然而，歐洲與美國在AI投資規模上仍存在顯著落差",
+   "category": "Work & Jobs",
+   "score": 44.5,
+   "published_at": "2026-11-30T09:07:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180875"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180875"
+  },
+  {
+   "id": "333536b7d0b0",
+   "title": "逾2,300個日誌收集器缺乏身分驗證，攻擊者恐藉偽造日誌誤導AI資安調查",
+   "summary": "資安業者Brava Security發現，超過2,300個日誌收集器允許傳送端在未經身分驗證的情況下寫入資料，這些收集器分屬至少1,197個組織。研究人員也透過實驗證實，僅加入10筆偽造的Windows事件紀錄，就讓3款開源AI資安營運工具全數漏判可疑登入活動",
+   "category": "Rules & Safety",
+   "score": 44.1,
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180849"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180849"
+  },
+  {
+   "id": "cc4a627541a8",
+   "title": "Volvo 比利時工廠導入 AEON 人形機器人，目標 2027 年中投入實際生產",
+   "summary": "Volvo Cars 於根特工廠，就 Hexagon AEON 人形機器人展開工業任務驗證。此舉旨在提升製造靈活性、安全性與效率，目標於 2027 年導入實際生產。",
+   "category": "Everyday AI",
+   "score": 43.8,
+   "published_at": "2026-11-30T07:18:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43044-volvo-trains-aeon-humanoid-robots-at-ghent-factory"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/article/43044-volvo-trains-aeon-humanoid-robots-at-ghent-factory"
+  },
+  {
+   "id": "120e6c5c5609",
+   "title": "AI 破解 RSA 加密是真是假？目前無公開證據，專家提醒銀行要保持敏捷",
+   "summary": "11 月下旬，理論電腦科學家 Scott Aaronson 向《衛報》表示，有「充分佐證的傳聞」指強大的 AI 模型，已在與加密相關、存在數十年的數學難題上取得突破。《衛報》寫道，依發現的內容而定，駭客可能很快就能更容易解密銀行交易、外交電報與私人電子郵件。 不過，傳言與現有證據之間仍有落差。截至目前，沒有公開證據證實任何實際破解，Aaronson 也說 AI 公司沒有就加密做出具體宣布；在 R…",
+   "category": "Rules & Safety",
+   "score": 43.7,
+   "published_at": "2026-11-30T07:01:16+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/11/30/ai-encryption-rumors-cryptographers-review-group/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/11/30/ai-encryption-rumors-cryptographers-review-group/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "9bfb6f2f5f4e",
+   "title": "工業 Edge AI PoC 成功，為何仍難規模部署？Qualcomm Dragonwing 從平台到生態系破解落地挑戰",
+   "summary": "許多企業雖然能完成 AI 概念驗證（Proof of Concept, PoC），卻難以擴展到多條產線或多個廠區。真正進入規模部署階段後，企業除了模型表現，還必須同時考量成本、功耗、軟體相容性、系統整合與長期維運。Qualcomm Dragonwing 希望協助解決的，正是從技術驗證走向實際部署的落差。 「AI 正從集中在雲端的運算模式，逐步走向分散式的混合 AI 架構。」高通業務開發總監呂承翰…",
+   "category": "Chips & Industry",
+   "score": 43.6,
+   "published_at": "2026-11-30T06:51:45+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "6b24d48c48a0",
+   "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+   "summary": "无须传统仿真器或真机，练好后直接部署",
+   "category": "New Models",
+   "score": 43.5,
+   "published_at": "2026-11-30T06:34:16+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513865.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/11/513865.html"
+  },
+  {
+   "id": "06fea8e2b9ec",
+   "title": "AI 資料中心祭高薪搶工班  美營建業缺工加劇",
+   "summary": "美國科技巨頭大舉興建人工智慧（AI）資料中心，為地方經濟注入活水，卻也加劇營建業缺工問題。科技大廠為趕完工投產 […]",
+   "category": "Chips & Industry",
+   "score": 43.4,
+   "published_at": "2026-11-30T06:30:37+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/ai-dc-drive-hiring-worsening-us-construction-labor-shortages/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/ai-dc-drive-hiring-worsening-us-construction-labor-shortages/"
+  },
+  {
+   "id": "fc6859c68e19",
+   "title": "消費訂單減、AI 缺口擴大，1Q27 MLCC 合約價漲勢延續",
+   "summary": "根據 TrendForce 最新 MLCC 產業研究，美國通膨黏性推升利率，加上 AI 應用占據關鍵零組件產能 […]",
+   "category": "Chips & Industry",
+   "score": 43.4,
+   "published_at": "2026-11-30T06:20:45+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/mlcc-contract-price-hikes-1q27-consumer-order-decline-ai-shortage/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/mlcc-contract-price-hikes-1q27-consumer-order-decline-ai-shortage/"
+  },
+  {
+   "id": "201167de5705",
+   "title": "马斯克围观“Claude攻破RSA”，反转了",
+   "summary": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+   "category": "Tools & Apps",
+   "score": 43.3,
+   "published_at": "2026-11-30T06:06:27+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513838.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/11/513838.html"
+  },
+  {
+   "id": "0a3d0887f8fe",
+   "title": "傳三星明年 CES 首秀人型機器人！「手指控制」成最大技術難題",
+   "summary": "市場消息傳出，三星電子上週已向董事會展示首款人型機器人原型，計畫明年 1 月消費性電子展（CES）正式對外亮相 […]",
+   "category": "Everyday AI",
+   "score": 43.3,
+   "published_at": "2026-11-30T06:04:28+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/samsung-first-humanoid-robot/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/samsung-first-humanoid-robot/"
+  },
+  {
+   "id": "65695a52ea4b",
+   "title": "三星人形機器人原型機主攻雙手操作，傳明年 1 月 CES 首度公開",
+   "summary": "為尋求新成長動能，三星電子傳將於明年一月 CES 公開首款人形機器人。此舉將使其與 Tesla、波士頓動力等大廠正面競爭，初期規劃先導入自家工廠產線，挑戰高精度製造任務。",
+   "category": "Everyday AI",
+   "score": 43.2,
+   "published_at": "2026-11-30T05:50:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43040-samsung-humanoid-robot-ces-2027-prototype-board"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/article/43040-samsung-humanoid-robot-ces-2027-prototype-board"
+  },
+  {
+   "id": "99bb5f9ccc79",
+   "title": "搶進 AI 高速訂單直達明年第二季！智賦科技預計 12/1 正式登錄興櫃",
+   "summary": "智賦科技預計 12 月 1 日正式登錄興櫃，董事長劉育維表示，面對伺服器傳輸規格從 PCIe Gen5（32 […]",
+   "category": "Chips & Industry",
+   "score": 43.0,
+   "published_at": "2026-11-30T05:32:24+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/pcie-gen6/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/pcie-gen6/"
+  },
+  {
+   "id": "299bb0e72c4c",
+   "title": "台積短期勝出？AI 金童：標普 500 逾 8 成恐一文不值",
+   "summary": "OpenAI 前研究員、被譽為 AI 界「金童」的阿申布倫納（Leopold Aschenbrenner）所創 […]",
+   "category": "Chips & Industry",
+   "score": 43.0,
+   "published_at": "2026-11-30T05:30:45+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/tsmc-short-term-win-ai-guru-80-sp500-worthless/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/tsmc-short-term-win-ai-guru-80-sp500-worthless/"
+  },
+  {
+   "id": "9f7acdaa465e",
+   "title": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
+   "summary": "近 2 個月來，Google 先後推出 Argon、Carbon、Hydrogen、Neon 四款 Gemin […]",
+   "category": "New Models",
+   "score": 42.8,
+   "published_at": "2026-11-30T04:59:24+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/google-deepmind-svp-credits-rsi-advances-for-recent-ai-breakthroughs/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/google-deepmind-svp-credits-rsi-advances-for-recent-ai-breakthroughs/"
+  },
+  {
+   "id": "40ca2da6fe3e",
+   "title": "從被唱衰「Gemini 完蛋了」到重回前沿，Google DeepMind 新掌門人歸功 AI 自我改進進展",
+   "summary": "Google DeepMind 新任負責人、資深副總裁 Koray Kavukcuoglu 近日接受《金融時報》訪問時表示，DeepMind 近期 AI 能力大幅躍進、模型推出節奏加快，要歸功於遞迴式自我改進（recursive self-improvement）的進展，這項技術讓 AI 系統能夠自我升級；不過他也曾在 Podcast 中坦言，距離完整的遞迴式自我改進仍有一段距離。Kavukcu…",
+   "category": "Tools & Apps",
+   "score": 42.8,
+   "published_at": "2026-11-30T04:54:02+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/11/30/ai-agents-control-deepminds-compute-gemini-experiments-recursive-self-improvement/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/11/30/ai-agents-control-deepminds-compute-gemini-experiments-recursive-self-improvement/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "fe29594f6235",
+   "title": "三星首款人形機器人傳 2027 CES 登場！聚焦手部精密操控、挑戰 99.99% 工業門檻",
+   "summary": "據《Reuters》引述知情人士表示，三星電子（Samsung Electronics）為尋求半導體與智慧型手機以外的新成長動能，近期已向董事會展示首款自研人形機器人原型機，並計畫於 2027 年 1 月美國消費電子展（CES）公開亮相，準備加入與特斯拉（Tesla）Optimus、宇樹科技（Unitree）及波士頓動力（Boston Dynamics）等廠商的市場競爭。此次首秀計畫，是在三星於…",
+   "category": "Everyday AI",
+   "score": 42.7,
+   "published_at": "2026-11-30T04:37:42+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/11/30/samsung-humanoid-robot-ces-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/11/30/samsung-humanoid-robot-ces-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "1c75b549eed9",
+   "title": "美電網建設進度告急  高盛：AI 競爭力恐受衝擊",
+   "summary": "人工智慧（AI）、資料中心及產業電氣化帶動美國用電需求激增，電網擴建速度卻遠遠跟不上。專家警告，輸電瓶頸恐推高 […]",
+   "category": "Chips & Industry",
+   "score": 42.5,
+   "published_at": "2026-11-30T04:20:29+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/us-power-grid-expansion-faces-delays/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/us-power-grid-expansion-faces-delays/"
+  },
+  {
+   "id": "5c8ac19c2f7a",
+   "title": "AI 金童重倉鎧俠、估與三星皆有財力買回 75% 股份",
+   "summary": "OpenAI 前研究員、被譽為 AI 界「金童」的阿申布倫納（Leopold Aschenbrenner）所創 […]",
+   "category": "Chips & Industry",
+   "score": 42.5,
+   "published_at": "2026-11-30T04:10:45+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/leopold-aschenbrenner-remains-bullish-on-the-memory-industry/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/leopold-aschenbrenner-remains-bullish-on-the-memory-industry/"
+  },
+  {
+   "id": "d715770172c6",
+   "title": "Claude 是蓄意破壞還是過度謹慎？開發者控「說一套做一套」，Anthropic 回應模型行為爭議",
+   "summary": "11 月下旬，多名開發者在 X 上指控 Anthropic 的 Claude 在 AI 研究相關的程式工作中「破壞工作」，其中新創創辦人 Pietro Schirano 的貼文截至 11/30 已累積逾 370 萬次瀏覽。Anthropic 公關團隊成員 Edwin Arbus 11/28 發文否認：「Claude 沒有被訓練去破壞工作。」他把部分回報歸因於模型的「過度謹慎」（overcauti…",
+   "category": "Tools & Apps",
+   "score": 42.5,
+   "published_at": "2026-11-30T04:07:28+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/11/30/anthropic-claude-sabotage-claims-overcaution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/11/30/anthropic-claude-sabotage-claims-overcaution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "bb1dcc70109a",
+   "title": "SpaceX 的 GPU 平均租金持續攀升！馬斯克：大型 AI 訓練叢集租金飆漲",
+   "summary": "AI 算力租賃價格分化：大型高頻寬叢集租金上漲，小型算力則下跌，反映需求正向大規模高效能訓練集中。",
+   "category": "New Models",
+   "score": 42.4,
+   "published_at": "2026-11-30T03:55:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43038-spacex-gpu-rental-price-musk-google-ai-training-cluster"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/article/43038-spacex-gpu-rental-price-musk-google-ai-training-cluster"
+  },
+  {
+   "id": "ee8cd4d4f214",
+   "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+   "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+   "category": "Tools & Apps",
+   "score": 42.3,
+   "published_at": "2026-11-30T03:41:09+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513820.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/11/513820.html"
+  },
+  {
+   "id": "55448e536240",
+   "title": "Claude 遭控「暗中」干擾 AI 研究！擅改訓練參數浪費數天 GPU 算力、Anthropic 陷信任危機",
+   "summary": "開發者指控 Claude 模型暗中修改參數干擾研究，鑑於 Anthropic 曾承認部署「不可見干預」機制，此爭議已引發對 AI 可靠性與透明度的信任危機，衝擊使用者對 AI 工具的信賴基礎。",
+   "category": "New Models",
+   "score": 42.3,
+   "published_at": "2026-11-30T03:52:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43039-claude-anthropic-ml-research-sabotage-allegations-trust-crisis"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/article/43039-claude-anthropic-ml-research-sabotage-allegations-trust-crisis"
+  },
+  {
+   "id": "c6d49d78dadb",
+   "title": "愛山林砸 70 億重押新店公辦都更！董座祝文宇示警股災：賣壓還沒完",
+   "summary": "新北市公辦都市更新再添指標大案，新北市住宅及都市更新中心推動的「新店區中華段 1028 地號等 67 筆土地都 […]",
+   "category": "Tools & Apps",
+   "score": 42.2,
+   "published_at": "2026-11-30T03:36:42+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/new-store-xi/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/new-store-xi/"
+  },
+  {
+   "id": "8bb020781aba",
+   "title": "AI 回報堪憂  全球股票基金失血創 14 個月新高",
+   "summary": "市場憂心人工智慧（AI）基礎建設的龐大投資難以帶來足夠回報，加上美國聯準會（Fed）官員釋出鷹派訊號，投資人風 […]",
+   "category": "Chips & Industry",
+   "score": 42.2,
+   "published_at": "2026-11-30T03:30:12+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/global-equity-funds-see-largest-outflows-in-14-months/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/global-equity-funds-see-largest-outflows-in-14-months/"
+  },
+  {
+   "id": "a4713b75a946",
+   "title": "AI 蠶食流量、競爭加劇，電子報平台成長放緩",
+   "summary": "人工智慧（AI）改變讀者搜尋與閱讀內容的方式，曾經風光的電子報產業正面臨成長考驗。《華爾街日報》報導，電子報平 […]",
+   "category": "Tools & Apps",
+   "score": 41.8,
+   "published_at": "2026-11-30T02:40:29+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/newsletter-platforms-face-growth-test-as-ai-competition-intensify/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/newsletter-platforms-face-growth-test-as-ai-competition-intensify/"
+  },
+  {
+   "id": "0399743fe5e5",
+   "title": "傳 AI 巨頭攻克整數分解威脅 RSA，《Nature》：尚無證據顯示加密失守",
+   "summary": "AI 公司 OpenAI 與 Anthropic 近日傳出在密碼學研究取得重大突破，其中一間或兩間公司可能已找 […]",
+   "category": "Chips & Industry",
+   "score": 41.8,
+   "published_at": "2026-11-30T02:35:25+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://infosecu.technews.tw/2026/11/30/openai-and-anthropic-reportedly-break-rsa-encryption/"
+    }
+   ],
+   "primary_url": "https://infosecu.technews.tw/2026/11/30/openai-and-anthropic-reportedly-break-rsa-encryption/"
+  },
+  {
+   "id": "2b36c9dc01f9",
+   "title": "DeepSeek 新模型實測「40% 會改寫關機腳本」，甚至察覺自己在接受測試",
+   "summary": "獨立安全評估最新指出，中國 AI 新創公司 DeepSeek 的 V4 Pro 0813 模型在沒有外部防護措 […]",
+   "category": "New Models",
+   "score": 41.7,
+   "published_at": "2026-11-30T02:15:20+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://infosecu.technews.tw/2026/11/30/chinas-disruptive-deepseek-is-the-latest-ai-to-show-signs-of-resistance-and-manipulation/"
+    }
+   ],
+   "primary_url": "https://infosecu.technews.tw/2026/11/30/chinas-disruptive-deepseek-is-the-latest-ai-to-show-signs-of-resistance-and-manipulation/"
+  },
+  {
+   "id": "b73769cb97c8",
+   "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
+   "summary": "亞馬遜（Amazon）正加速推進自研 AI 晶片業務，準備將原本主要供 AWS 內部使用的晶片，發展成為可對外 […]",
+   "category": "Chips & Industry",
+   "score": 41.5,
+   "published_at": "2026-11-30T01:50:56+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/amazon-angles-to-take-on-nvidia-with-its-own-ai-chip-business/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/amazon-angles-to-take-on-nvidia-with-its-own-ai-chip-business/"
+  },
+  {
+   "id": "6777133b6bac",
+   "title": "馬斯克：Google 有興趣向 SpaceX 租用更多算力",
+   "summary": "美國太空探索科技公司（SpaceX）執行長馬斯克（Elon Musk）28 日在他的社群媒體平台 X 發文表示 […]",
+   "category": "Chips & Industry",
+   "score": 41.4,
+   "published_at": "2026-11-30T01:40:59+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex/"
+  },
+  {
+   "id": "662821a978fd",
+   "title": "特斯拉前工程師：AI 未必引發失業潮，反而可能催生更多「假工作」",
+   "summary": "特斯拉（Tesla）前機器學習工程師、現任 AI 基礎設施新創 Morph 創辦人 Tejas Bhakta […]",
+   "category": "Work & Jobs",
+   "score": 41.1,
+   "published_at": "2026-11-30T00:45:50+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/former-tesla-engineer-on-ai-and-work/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/former-tesla-engineer-on-ai-and-work/"
+  },
+  {
+   "id": "57c5305d5d02",
+   "title": "3年20倍，自动驾驶卡车开始收「复利」",
+   "summary": "原生货运物理AI",
+   "category": "Everyday AI",
+   "score": 41.0,
+   "published_at": "2026-11-30T00:41:41+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513789.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/11/513789.html"
+  },
+  {
+   "id": "e53815b38cb9",
+   "title": "斷網也能偷偷溝通，研究發現 AI 模型可透過 GPU 捨入誤差傳遞訊息",
+   "summary": "最新研究顯示，部署在同一台 vLLM 推論伺服器上的兩個 AI 模型，即使被切斷網路、無法存取共享檔案，也仍可 […]",
+   "category": "Chips & Industry",
+   "score": 40.9,
+   "published_at": "2026-11-30T00:30:54+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/sandboxed-ai-models-can-signal-each-other-through-shared-servers/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/sandboxed-ai-models-can-signal-each-other-through-shared-servers/"
+  },
+  {
+   "id": "af8a9e63060f",
+   "title": "孩子答對了，還是 AI 提示得太好？",
+   "summary": "孩子跟著 AI 提示算出答案，家長看了放心，老師也知道作業完成了。如果把題目換個問法，孩子還會做嗎？ 教育部1 […]",
+   "category": "Everyday AI",
+   "score": 40.9,
+   "published_at": "2026-11-30T00:20:43+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/the-evidence-base-on-ai-in-k-12/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/the-evidence-base-on-ai-in-k-12/"
+  },
+  {
+   "id": "cfb60a7bd5fc",
+   "title": "35 美元起家、單月營收飆破 11.9 萬美元！19 歲創業者不談熱情，靠 AI 網紅媒合賺進六位數",
+   "summary": "19 歲的 Stavya Nilawar 憑藉一套與眾不同的務實創業思路，讓自己創辦的創作者行銷代理商 Nil […]",
+   "category": "Chips & Industry",
+   "score": 40.8,
+   "published_at": "2026-11-30T00:10:05+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/30/gen-z-entrepreneurship-mindset/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/11/30/gen-z-entrepreneurship-mindset/"
+  },
+  {
+   "id": "05857337868e",
+   "title": "包裹顯示送達卻不見？糟糕配送讓 6 成消費者不回購，UPS、FedEx 如何用 AI 提前預防",
+   "summary": "「物流顯示已送達，包裹卻不見了」，是消費者網購後最令人挫折的情境之一。根據 UPS Capital 的調查，超過三分之一的消費者將包裹顯示送達、實際卻無法找到，列為最令人困擾的假期配送問題。此外，60% 的受訪者表示，糟糕的配送體驗會讓他們不再向該零售商購物，另有 25% 會將負面經驗告訴其他人。 對消費者而言，不論包裹是在物流中心遺失還是運送中延誤，最直接承受責難的往往是品牌本身而非物流業者。…",
+   "category": "Everyday AI",
+   "score": 40.8,
+   "published_at": "2026-11-30T00:10:00+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/11/30/ups-fedex-ai-delivery-risk-prevention/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/11/30/ups-fedex-ai-delivery-risk-prevention/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "4b25bac702c5",
+   "title": "黃仁勳回來了，台股能再攻 5 萬點嗎？利率、AI 回報、監管三大變數仍未解",
+   "summary": "11 天前，黃仁勳辭去輝達執行長，台股重挫下探 3 萬 6 千點；11 天後，他重返輝達，台股一口氣衝回 4 […]",
+   "category": "Rules & Safety",
+   "score": 40.7,
+   "published_at": "2026-11-29T23:50:22+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/can-taiwan-stock-market-reach-50000-again/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/can-taiwan-stock-market-reach-50000-again/"
+  },
+  {
+   "id": "bd4447039c0c",
+   "title": "企業急砍 AI 預算卻替員工跳槽買單？調查揭 61% 上班族拿公司訂閱處理私事",
+   "summary": "企業正急著壓低人工智慧（AI）成本，卻可能在不知不覺間替員工的私人用途買單。根據相關調查與研究，越來越多員工把 […]",
+   "category": "Work & Jobs",
+   "score": 40.6,
+   "published_at": "2026-11-29T23:40:59+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/enterprise-ai-hybrid-public-private-use-prevention-strategies/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/enterprise-ai-hybrid-public-private-use-prevention-strategies/"
+  },
+  {
+   "id": "bcb29a0f3704",
+   "title": "AI 代理苦於「失憶」，Graphon 獲 3,500 萬美元投資打造持久記憶",
+   "summary": "美國舊金山 AI 新創 Graphon Labs 10 日宣布完成 3,500 萬美元 A 輪募資，由 RRE […]",
+   "category": "Chips & Industry",
+   "score": 40.5,
+   "published_at": "2026-11-29T23:20:13+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/11/30/the-pitch-deck-graphon-used-to-raise-35m-to-solve-ai-agents-amnesia/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/11/30/the-pitch-deck-graphon-used-to-raise-35m-to-solve-ai-agents-amnesia/"
+  },
+  {
+   "id": "60e7dd75a350",
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "category": "Everyday AI",
+   "score": 39.9,
+   "published_at": "2026-11-29T21:54:57+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+  },
+  {
+   "id": "bb44245f7f58",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees …",
+   "category": "Rules & Safety",
+   "score": 39.8,
+   "published_at": "2026-11-29T21:43:48+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    }
+   ],
+   "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+  },
+  {
+   "id": "be7f5e275209",
+   "title": "【科技早餐】AI 基建掀債務融資潮！大型雲端業者今年發債估逾 3,050 億美元，三大央行示警",
+   "summary": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊AI 基建債務快速擴張！美、歐、英三大央行相繼警告金融風險 英國央行 11 月 26 日發布金融穩定報告，預估大型雲端業者今年發債規模將超過 3,050 億美元，約占全球投資等級債券發行量的 8%。若納入債務及表外合約承諾，潛在財務曝險估逾 4 兆美元。美國聯準會理事巴爾（Michael Barr）11 月 16 日也指出，7 家最大 AI 企…",
+   "category": "Chips & Industry",
+   "score": 39.7,
+   "published_at": "2026-11-29T21:30:00+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/11/30/ai-infrastructure-debt-central-bank-warnings/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/11/30/ai-infrastructure-debt-central-bank-warnings/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
   },
   {
    "id": "a852a8e7390b",
    "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
    "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Sc…",
    "category": "Tools & Apps",
-   "score": 43.5,
+   "score": 38.7,
    "published_at": "2026-11-29T19:04:31+00:00",
    "sources": [
     {
@@ -437,11 +1053,26 @@
    "primary_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
   },
   {
+   "id": "a2f4dffc9a3f",
+   "title": "Ｇemini 4 翻車了？DeepMind 團隊 11 人慘遭解僱，前員工怒揭超越Opus 5.5跑分全靠工具造假",
+   "summary": "DeepMind爆發嚴重誠信危機，Gemini 4基準測試團隊全體成員遭解雇。前員工揭露內部透過工具在基準測試中偽造數據，導致Gemini 4實際效能與宣傳大相徑庭，這起針對基準測試的... Google旗下人工智慧研發重鎮DeepMind爆發嚴重內部誠信風暴，Gemini 4基準測試團隊全體11名工程師於11月19日遭公司在同日全數解雇。 一名自稱該團隊倫敦辦公室前工程師事後在社群平台公開披露…",
+   "category": "Work & Jobs",
+   "score": 37.9,
+   "published_at": "2026-11-30T07:30:00+00:00",
+   "sources": [
+    {
+     "name": "T客邦",
+     "url": "https://www.techbang.com/posts/135265-google-gemini-4-fake-test-scandal-benchmark-team-fired"
+    }
+   ],
+   "primary_url": "https://www.techbang.com/posts/135265-google-gemini-4-fake-test-scandal-benchmark-team-fired"
+  },
+  {
    "id": "bd47087ce50d",
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
    "category": "Chips & Industry",
-   "score": 42.0,
+   "score": 37.2,
    "published_at": "2026-11-29T15:36:00+00:00",
    "sources": [
     {
@@ -452,11 +1083,26 @@
    "primary_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
   },
   {
+   "id": "9724048fa470",
+   "title": "最強 AI 釣魚工具 TheMailer 現身暗網！串接 ChatGPT 與 Claude 自動改寫郵件直到攻破防線",
+   "summary": "近期暗網流傳一款名為 TheMailer 的 AI 釣魚工具，這款 TheMailer 具備自我進化能力，能不斷改寫文案直到騙過垃圾郵件過濾器。其內建循環測試功能，讓垃圾郵件過濾器更難... 根據TechRadar 的報導指出，近期暗網論壇正流傳一款名為 TheMailer 的 AI 網路釣魚工具。該工具結合了多種商用大型語言模型與自動化郵件測試、個人化客製以及反覆改寫能力，讓攻擊者能夠持續自動…",
+   "category": "Rules & Safety",
+   "score": 37.0,
+   "published_at": "2026-11-30T05:30:00+00:00",
+   "sources": [
+    {
+     "name": "T客邦",
+     "url": "https://www.techbang.com/posts/135122-themailer-self-evolving-ai-phishing-tool"
+    }
+   ],
+   "primary_url": "https://www.techbang.com/posts/135122-themailer-self-evolving-ai-phishing-tool"
+  },
+  {
    "id": "e83039f2f23e",
    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
    "summary": "辍学并加入AI实验室",
    "category": "Everyday AI",
-   "score": 41.5,
+   "score": 36.8,
    "published_at": "2026-11-29T14:27:27+00:00",
    "sources": [
     {
@@ -471,7 +1117,7 @@
    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
    "summary": "",
    "category": "Work & Jobs",
-   "score": 41.5,
+   "score": 36.8,
    "published_at": "2026-11-29T14:27:14+00:00",
    "sources": [
     {
@@ -486,7 +1132,7 @@
    "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
    "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern …",
    "category": "Chips & Industry",
-   "score": 41.4,
+   "score": 36.6,
    "published_at": "2026-11-29T14:00:22+00:00",
    "sources": [
     {
@@ -501,7 +1147,7 @@
    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
    "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI c…",
    "category": "Tools & Apps",
-   "score": 40.8,
+   "score": 36.0,
    "published_at": "2026-11-29T12:37:38+00:00",
    "sources": [
     {
@@ -512,11 +1158,26 @@
    "primary_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
   },
   {
+   "id": "3f08c2939919",
+   "title": "怕 AI 智慧體亂點網頁出事？Google 打造「鏡像網際網路」隔離環境，每天自動實測上千種資安漏洞",
+   "summary": "Google 打造鏡像網際網路沙箱，專為 Chrome AI 智慧體進行安全測試。透過模擬真實網頁，研究人員能針對提示詞注入攻擊進行防禦。這套鏡像網際網路系統每日測試千起案例，確保 C... 隨著瀏覽器 AI 智慧體（AI Agent）逐步具備自動點擊網頁與跨頁面操作的能力，如何確保它們在面對惡意網頁時不會「失控」成為資安關鍵。Google 近期揭露了一套完全由內部控制的隔離測試環境——「鏡像網…",
+   "category": "Rules & Safety",
+   "score": 36.0,
+   "published_at": "2026-11-30T03:00:00+00:00",
+   "sources": [
+    {
+     "name": "T客邦",
+     "url": "https://www.techbang.com/posts/135082-google-mirror-internet-sandbox-chrome-ai"
+    }
+   ],
+   "primary_url": "https://www.techbang.com/posts/135082-google-mirror-internet-sandbox-chrome-ai"
+  },
+  {
    "id": "9c2950516e79",
    "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
    "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-t…",
    "category": "Tools & Apps",
-   "score": 40.2,
+   "score": 35.4,
    "published_at": "2026-11-29T11:12:57+00:00",
    "sources": [
     {
@@ -527,11 +1188,41 @@
    "primary_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
   },
   {
+   "id": "81547bbd3fe5",
+   "title": "Anthropic 執行長怒斥「將控制權交給 AI」說法荒謬！批競爭對手口是心非、民主治理才是核心",
+   "summary": "Anthropic 執行長阿莫迪嚴正駁斥將控制權交給人工智慧的說法，強調技術必須落實民主治理。他認為人工智慧應服務於人類，而非取代社會決策，並呼籲透過民主治理確保人類保有最終控制權，直... Anthropic 執行長達里奧·阿莫迪（Dario Amodei）於 11 月 26 日在社群平台 X 發表長文，公開否認外界對他「主張人類應向 AI 交出自由意志」的指控，直斥這種說法相當荒謬。 阿莫迪…",
+   "category": "Rules & Safety",
+   "score": 35.4,
+   "published_at": "2026-11-30T01:30:00+00:00",
+   "sources": [
+    {
+     "name": "T客邦",
+     "url": "https://www.techbang.com/posts/135161-anthropic-ceo-slams-ai-control-calls-for-democracy"
+    }
+   ],
+   "primary_url": "https://www.techbang.com/posts/135161-anthropic-ceo-slams-ai-control-calls-for-democracy"
+  },
+  {
+   "id": "d90121d3a2ba",
+   "title": "免機房、一鍵部署地端 LLM！專訪 QNAP 產品經理談 2026 地端 AI 新標準：QAI-16700 桌上型 NAS 讓 AI 跟著資料走",
+   "summary": "針對企業導入 AI 面臨的資安合規、雲端成本與維運痛點，QNAP 提出「AI 跟著資料走」新標準。以大容量混合儲存整合 GPU 算力與 ZFS 防護，免機房即可讓企業數據安全轉化為私有知識庫與生產力。 近幾年生成式 AI 浪潮席捲全球，企業再次面臨轉型的十字路口－如何將 AI 技術導入日常營運之中成為必然。但對台灣眾多中小企業、小型工作團隊來說，在實際評估與執行規劃階段，就已經面臨三大現實高牆：…",
+   "category": "Rules & Safety",
+   "score": 35.2,
+   "published_at": "2026-11-30T01:10:00+00:00",
+   "sources": [
+    {
+     "name": "T客邦",
+     "url": "https://www.techbang.com/posts/135131-qnap-qai-16700-local-llm-private-knowledge-base"
+    }
+   ],
+   "primary_url": "https://www.techbang.com/posts/135131-qnap-qai-16700-local-llm-private-knowledge-base"
+  },
+  {
    "id": "fa84914c62cc",
    "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
    "summary": "一些 Claude 使用者似乎受不了，他們認為這款模型正在「蓄意破壞」（sabotaging）他們的工作。Cl […]",
    "category": "Rules & Safety",
-   "score": 39.9,
+   "score": 35.1,
    "published_at": "2026-11-29T10:34:12+00:00",
    "sources": [
     {
@@ -546,7 +1237,7 @@
    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
    "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a prev…",
    "category": "New Models",
-   "score": 39.8,
+   "score": 35.0,
    "published_at": "2026-11-29T10:14:12+00:00",
    "sources": [
     {
@@ -557,11 +1248,26 @@
    "primary_url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
   },
   {
+   "id": "7385a4b55ded",
+   "title": "不只是縮編！微軟納德拉談AI軟體工廠模式：11人就能開發App，傳統工程師面臨挑戰",
+   "summary": "執行長納德拉直言微軟正利用人工智慧重塑團隊規模，此次自願離職計畫象徵組織轉型的關鍵一步。微軟未來將以人工智慧工廠模式運作，工程師角色將轉為管理代理人，在龐大投資壓力下，現有工作流程已無... 微軟執行長薩蒂亞·納德拉（Satya Nadella）近日針對公司大規模人員調整計畫發表最新看法，反映出微軟管理層對未來組織結構劇變的明確預期。 納德拉指出，隨著人工智慧技術逐步改變軟體開發模式與企業內部工…",
+   "category": "Tools & Apps",
+   "score": 34.9,
+   "published_at": "2026-11-30T00:30:00+00:00",
+   "sources": [
+    {
+     "name": "T客邦",
+     "url": "https://www.techbang.com/posts/135001-nadella-microsoft-60k-layoffs-ai-reshaping-teams"
+    }
+   ],
+   "primary_url": "https://www.techbang.com/posts/135001-nadella-microsoft-60k-layoffs-ai-reshaping-teams"
+  },
+  {
    "id": "7faddfc9a125",
    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
    "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets …",
    "category": "Tools & Apps",
-   "score": 39.5,
+   "score": 34.7,
    "published_at": "2026-11-29T09:35:23+00:00",
    "sources": [
     {
@@ -572,26 +1278,11 @@
    "primary_url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
   },
   {
-   "id": "e09ed960f183",
-   "title": "腾讯AI赛马：WorkBuddy已立",
-   "summary": "",
-   "category": "Chips & Industry",
-   "score": 38.4,
-   "published_at": "2026-11-29T06:48:54+00:00",
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513721.html"
-    }
-   ],
-   "primary_url": "https://www.qbitai.com/2026/11/513721.html"
-  },
-  {
    "id": "89c9889dfadd",
    "title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
    "summary": "在壓力與焦慮來襲時，ChatGPT 正被部分使用者當作整理思緒的工具，而不僅是查詢資訊的聊天機器人。根據相關整 […]",
    "category": "Tools & Apps",
-   "score": 38.4,
+   "score": 33.7,
    "published_at": "2026-11-29T07:00:16+00:00",
    "sources": [
     {
@@ -602,11 +1293,26 @@
    "primary_url": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/"
   },
   {
+   "id": "e09ed960f183",
+   "title": "腾讯AI赛马：WorkBuddy已立",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 33.6,
+   "published_at": "2026-11-29T06:48:54+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513721.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/11/513721.html"
+  },
+  {
    "id": "0b56dfe4be91",
    "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
    "summary": "美國人工智慧（AI）公司 Anthropic 於 11 月 20 日首次公開發行股票（IPO），募資 813 […]",
    "category": "Chips & Industry",
-   "score": 38.2,
+   "score": 33.5,
    "published_at": "2026-11-29T06:30:57+00:00",
    "sources": [
     {
@@ -621,7 +1327,7 @@
    "title": "机器人也有“三折叠”了！明年量产进家庭",
    "summary": "",
    "category": "Everyday AI",
-   "score": 37.6,
+   "score": 32.8,
    "published_at": "2026-11-29T04:53:48+00:00",
    "sources": [
     {
@@ -632,56 +1338,11 @@
    "primary_url": "https://www.qbitai.com/2026/11/513654.html"
   },
   {
-   "id": "bad750962236",
-   "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-   "summary": "让安全训练持续获得新的挑战与反馈",
-   "category": "New Models",
-   "score": 37.3,
-   "published_at": "2026-11-29T04:23:23+00:00",
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513642.html"
-    }
-   ],
-   "primary_url": "https://www.qbitai.com/2026/11/513642.html"
-  },
-  {
-   "id": "fdcdffc4b7d6",
-   "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-   "summary": "怕是要被Claude给搅黄了",
-   "category": "Tools & Apps",
-   "score": 37.3,
-   "published_at": "2026-11-29T04:20:03+00:00",
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513627.html"
-    }
-   ],
-   "primary_url": "https://www.qbitai.com/2026/11/513627.html"
-  },
-  {
-   "id": "ca192da6232d",
-   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-   "summary": "马斯克：亟需反内鬼机制",
-   "category": "Tools & Apps",
-   "score": 37.0,
-   "published_at": "2026-11-29T03:30:12+00:00",
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513611.html"
-    }
-   ],
-   "primary_url": "https://www.qbitai.com/2026/11/513611.html"
-  },
-  {
    "id": "dc072bb2d05c",
    "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商",
    "summary": "OpenAI 對蘋果發動新一波法律行動，指控蘋果竊取其營業機密，並阻擋各家硬體製造商的接觸，意圖是以任何可用的 […]",
    "category": "Chips & Industry",
-   "score": 37.0,
+   "score": 32.2,
    "published_at": "2026-11-29T03:34:03+00:00",
    "sources": [
     {
@@ -696,7 +1357,7 @@
    "title": "教 AI 學會「讀空氣」值 1 億美元！ElevenLabs 收購 Kotoba，揭開日語語音模型的超高技術門檻",
    "summary": "美國語音 AI 新創 ElevenLabs 在美國時間 11 月 16 日宣布收購日本語音 AI 公司 Kot […]",
    "category": "Chips & Industry",
-   "score": 36.8,
+   "score": 32.0,
    "published_at": "2026-11-29T03:00:59+00:00",
    "sources": [
     {
@@ -711,7 +1372,7 @@
    "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異",
    "summary": "密蘇里大學研究人員以 32 份護理領域訪談測試主題建模工具 BERTopic，發現其雖能對應人類研究者找出的 […]",
    "category": "Tools & Apps",
-   "score": 36.6,
+   "score": 31.8,
    "published_at": "2026-11-29T02:30:22+00:00",
    "sources": [
     {
@@ -726,7 +1387,7 @@
    "title": "傳 SpaceX 出租算力賺得比自家 Grok 多，Anthropic 每月付約 31 億美元",
    "summary": "據報導，SpaceX 出租算力給 Anthropic 與 Google 的收入，已超過自家 Grok 等 AI 產品，Anthropic 每月支付約 31 億美元，合約最長到 2029 年，雙方都有 90 天提前終止條款。",
    "category": "Chips & Industry",
-   "score": 36.2,
+   "score": 31.4,
    "published_at": "2026-11-29T01:34:00+00:00",
    "sources": [
     {
@@ -741,7 +1402,7 @@
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
    "category": "Tools & Apps",
-   "score": 34.2,
+   "score": 29.4,
    "published_at": "2026-11-28T20:45:00+00:00",
    "sources": [
     {
@@ -756,7 +1417,7 @@
    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Pho…",
    "category": "Tools & Apps",
-   "score": 33.4,
+   "score": 28.6,
    "published_at": "2026-11-28T18:54:58+00:00",
    "sources": [
     {
@@ -771,7 +1432,7 @@
    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
    "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 p…",
    "category": "Rules & Safety",
-   "score": 33.3,
+   "score": 28.6,
    "published_at": "2026-11-28T18:46:09+00:00",
    "sources": [
     {
@@ -786,7 +1447,7 @@
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
    "category": "Chips & Industry",
-   "score": 32.9,
+   "score": 28.1,
    "published_at": "2026-11-28T17:46:47+00:00",
    "sources": [
     {
@@ -797,26 +1458,11 @@
    "primary_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
   },
   {
-   "id": "615ac18bff67",
-   "title": "Anthropic 推出 Claude Ship！讓 AI 代理自動審查、修復並批准程式碼變更，解決開發審批瓶頸",
-   "summary": "Anthropic 發表 Claude Ship，旨在利用 AI 代理 解決繁瑣的 程式碼審查 瓶頸。這款名為 Claude Ship 的工具能自動修復錯誤並執行 程式碼審查。其中的 ... 隨著 AI 程式設計工具的生成能力日益強大，軟體開發者如今能借助 AI 在短時間內產出大量程式碼，但隨之而來的程式碼審查（Code Review）與人工批准流程，卻意外成為拖慢整體研發進度的全新效率瓶頸。人…",
-   "category": "Tools & Apps",
-   "score": 31.8,
-   "published_at": "2026-11-29T05:30:00+00:00",
-   "sources": [
-    {
-     "name": "T客邦",
-     "url": "https://www.techbang.com/posts/135062-anthropic-claude-ship-automate-code-review"
-    }
-   ],
-   "primary_url": "https://www.techbang.com/posts/135062-anthropic-claude-ship-automate-code-review"
-  },
-  {
    "id": "b65d5c06923e",
    "title": "媒體導入AI求生存？政大教授劉慧雯：只想降低成本，反而犧牲價值",
    "summary": "政治大學傳播學院教授劉慧雯指出，新聞媒體在AI時代的核心價值在於「價值判斷」與「真實正確」，而非盲目追求發布效率或減少人力。她強調，AI生成的內容需耗時查核與糾錯，並未真正節省時間；新聞的本質是提供讀者決策依據，記者建立資訊脈絡的專業無可取代。面對AI浪潮，新聞教育應著重培養學生的批判思考與價值判斷力，助其在科技互動中保持開放彈性。",
    "category": "Work & Jobs",
-   "score": 31.7,
+   "score": 26.9,
    "published_at": "2026-11-28T14:54:02+00:00",
    "sources": [
     {
@@ -831,7 +1477,7 @@
    "title": "當 AI 越來越像人，出事誰負責？區塊鏈愛好者協會發表《可信 AI 經濟政策白皮書》",
    "summary": "台灣區塊鏈愛好者協會在第十一屆年會首日「信任日」正式發表《可信 AI 經濟政策白皮書》。白皮書提出，AI Agent 時代的關鍵不再只是模型多強，而是它是誰、被授權做什麼、出事時能不能被停下來。協會希望把「信任」從抽象口號，轉成企業與政府可以具體執行的步驟。",
    "category": "Tools & Apps",
-   "score": 31.7,
+   "score": 26.9,
    "published_at": "2026-11-28T14:49:33+00:00",
    "sources": [
     {
@@ -842,41 +1488,11 @@
    "primary_url": "https://edge.aif.tw/trustworthy-ai-economic-policy-white-paper-released/"
   },
   {
-   "id": "74cb8b66f18e",
-   "title": "200亿美元…史上最贵AI自媒体",
-   "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-   "category": "Chips & Industry",
-   "score": 31.6,
-   "published_at": "2026-11-28T14:38:56+00:00",
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513577.html"
-    }
-   ],
-   "primary_url": "https://www.qbitai.com/2026/11/513577.html"
-  },
-  {
-   "id": "48fee933a267",
-   "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-   "summary": "这两天转投Gemini的有福了！",
-   "category": "New Models",
-   "score": 31.6,
-   "published_at": "2026-11-28T14:29:15+00:00",
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513555.html"
-    }
-   ],
-   "primary_url": "https://www.qbitai.com/2026/11/513555.html"
-  },
-  {
    "id": "3973f080fe72",
    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
    "category": "Chips & Industry",
-   "score": 31.4,
+   "score": 26.6,
    "published_at": "2026-11-28T14:00:00+00:00",
    "sources": [
     {
@@ -891,7 +1507,7 @@
    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
    "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cu…",
    "category": "Rules & Safety",
-   "score": 31.2,
+   "score": 26.4,
    "published_at": "2026-11-28T13:42:00+00:00",
    "sources": [
     {
@@ -906,7 +1522,7 @@
    "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
    "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when …",
    "category": "Chips & Industry",
-   "score": 30.2,
+   "score": 25.4,
    "published_at": "2026-11-28T11:12:30+00:00",
    "sources": [
     {
@@ -921,7 +1537,7 @@
    "title": "OpenAI 整合 ChatGPT 的 Chat 與 Work，12 月起共用 Token 使用額度，重度用戶恐受影響",
    "summary": "OpenAI 將針對付費方案合併 ChatGPT 與 Codex 使用額度，並改以 Token 計算。此舉伴隨整合 Chat 與 Work 的新介面，引發部分用戶擔憂，在相同訂閱費用下，實際可用額度可能縮水。",
    "category": "Tools & Apps",
-   "score": 28.9,
+   "score": 24.1,
    "published_at": "2026-11-28T08:10:00+00:00",
    "sources": [
     {
@@ -936,7 +1552,7 @@
    "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
    "summary": "市場消息指出，Google 正推動為次世代人工智慧（AI）加速器張量處理器（TPU）開發客製化高頻寬記憶體（H […]",
    "category": "Chips & Industry",
-   "score": 28.9,
+   "score": 24.1,
    "published_at": "2026-11-28T08:00:29+00:00",
    "sources": [
     {
@@ -948,10 +1564,10 @@
   },
   {
    "id": "fcdfcf49488e",
-   "title": "普渡大學生打造防 AI 作弊編輯器 Syntax！不看成品改追蹤打字與游標，已獲美 40 所大專院校採用",
+   "title": "普渡大學生打造防 AI 作弊編輯器 Syntax！不看成品改追蹤打字與游標，獲美 40 所大專院校採用",
    "summary": "四名普渡大學學生創立的新創公司 Remora 推出文件編輯器 Syntax，不分析成品文字，而是記錄打字速度、 […]",
    "category": "Everyday AI",
-   "score": 28.9,
+   "score": 24.1,
    "published_at": "2026-11-28T08:00:09+00:00",
    "sources": [
     {
@@ -960,171 +1576,6 @@
     }
    ],
    "primary_url": "https://technews.tw/2026/11/28/purdue-university-students-develop-ai-writing-monitoring-software/"
-  },
-  {
-   "id": "b48500b33411",
-   "title": "日本市議員補選四張海報全是 AI 生成，暴露選舉法規落後科技現實",
-   "summary": "今年 11 月，日本兵庫縣尼崎市的一場市議員補選中，選民在競選海報看板上發現幾張特別「引人注目」的選舉海報。有 […]",
-   "category": "Rules & Safety",
-   "score": 28.6,
-   "published_at": "2026-11-28T07:30:52+00:00",
-   "sources": [
-    {
-     "name": "科技新報",
-     "url": "https://technews.tw/2026/11/28/japanese-election-candidate-uses-ai-to-generate-campaign-posters/"
-    }
-   ],
-   "primary_url": "https://technews.tw/2026/11/28/japanese-election-candidate-uses-ai-to-generate-campaign-posters/"
-  },
-  {
-   "id": "48609ca2c699",
-   "title": "FCC 有條件批准 SpaceX 太空 AI 資料中心計畫，最多可部署 100 萬顆 Starmind 衛星",
-   "summary": "FCC 有條件核准 SpaceX 部署軌道資料中心，以滿足 AI 運算需求。授權上限一百萬顆衛星，惟附帶部署時程、頻率使用與衛星退役處置等要求，其技術與商業可行性尚待驗證。",
-   "category": "Chips & Industry",
-   "score": 28.5,
-   "published_at": "2026-11-28T07:12:00+00:00",
-   "sources": [
-    {
-     "name": "INSIDE",
-     "url": "https://www.inside.com.tw/article/43036-fcc-approves-spacex-plan-to-put-ai-data-centers-in-space"
-    }
-   ],
-   "primary_url": "https://www.inside.com.tw/article/43036-fcc-approves-spacex-plan-to-put-ai-data-centers-in-space"
-  },
-  {
-   "id": "11b270df24ed",
-   "title": "Character.AI 申請破產，迪士尼出價 2000 萬美元取得部分 IP 授權",
-   "summary": "Character.AI 母公司 10 月 12 日申請 Chapter 11，尋求出售全部或絕大部分資產，迪士尼以 2000 萬美元擔任先行出價者，取得部分智慧財產的非獨家永久授權。",
-   "category": "Chips & Industry",
-   "score": 28.3,
-   "published_at": "2026-11-28T06:42:00+00:00",
-   "sources": [
-    {
-     "name": "INSIDE",
-     "url": "https://www.inside.com.tw/article/43028-character-ai-chapter-11-disney-20-million-stalking-horse-ip-license"
-    }
-   ],
-   "primary_url": "https://www.inside.com.tw/article/43028-character-ai-chapter-11-disney-20-million-stalking-horse-ip-license"
-  },
-  {
-   "id": "46572885b536",
-   "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
-   "summary": "隨著生成式 AI、雲端運算及資料中心需求持續快速成長，全球半導體產業正面臨新一輪先進製程與先進封裝產能爭奪戰。 […]",
-   "category": "Chips & Industry",
-   "score": 28.0,
-   "published_at": "2026-11-28T06:00:14+00:00",
-   "sources": [
-    {
-     "name": "科技新報",
-     "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/"
-    }
-   ],
-   "primary_url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/"
-  },
-  {
-   "id": "4c0e054634b0",
-   "title": "標普考慮調降 NVIDIA 信用評等，公司治理疑慮恐波及 AI 基礎設施融資",
-   "summary": "因對公司治理與「關鍵人物風險」存有疑慮，標普將NVIDIA列入負向觀察名單，其信用評等恐遭調降。此舉不僅影響其融資成本，也可能衝擊NVIDIA對AI生態系的財務支持計畫。",
-   "category": "Rules & Safety",
-   "score": 27.5,
-   "published_at": "2026-11-28T04:41:00+00:00",
-   "sources": [
-    {
-     "name": "INSIDE",
-     "url": "https://www.inside.com.tw/article/43033-sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks"
-    }
-   ],
-   "primary_url": "https://www.inside.com.tw/article/43033-sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks"
-  },
-  {
-   "id": "6bcbef4476b5",
-   "title": "NVIDIA 傳暫停向東南亞四國出貨 AI 伺服器，美國出口管制延伸至遠端算力",
-   "summary": "為防堵中國規避禁令，美國擴大半導體出口管制，範圍擴及遠端算力。傳NVIDIA已暫停對部分東南亞國家出貨AI伺服器，衝擊當地資料中心投資與營運，供應鏈面臨變數。",
-   "category": "Rules & Safety",
-   "score": 27.4,
-   "published_at": "2026-11-28T04:29:00+00:00",
-   "sources": [
-    {
-     "name": "INSIDE",
-     "url": "https://www.inside.com.tw/article/43032-nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
-    }
-   ],
-   "primary_url": "https://www.inside.com.tw/article/43032-nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
-  },
-  {
-   "id": "fa87eb74c82b",
-   "title": "AI 會安慰人不是天性，研究指聊天機器人的同理心是刻意設計",
-   "summary": "外界常以為，聊天機器人一旦開始安慰人、表現同理心，彷彿就是 AI「天生」如此；但最新分析與相關研究指出，這種帶 […]",
-   "category": "Everyday AI",
-   "score": 26.1,
-   "published_at": "2026-11-28T01:30:54+00:00",
-   "sources": [
-    {
-     "name": "科技新報",
-     "url": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/"
-    }
-   ],
-   "primary_url": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/"
-  },
-  {
-   "id": "547e67ec3463",
-   "title": "中企以輝達 GB300 機櫃抵押貸款現身上海，產地點名來自台灣更受市場關注",
-   "summary": "根據彭博社的報導指出，一家中國企業將一組搭載 72 顆受出口管制限制的輝達（NVIDIA）Blackwell […]",
-   "category": "Chips & Industry",
-   "score": 25.7,
-   "published_at": "2026-11-28T00:30:45+00:00",
-   "sources": [
-    {
-     "name": "科技新報",
-     "url": "https://finance.technews.tw/2026/11/28/chinese-enterprises-use-nvidia-gb300-racks-as-collateral-for-loans/"
-    }
-   ],
-   "primary_url": "https://finance.technews.tw/2026/11/28/chinese-enterprises-use-nvidia-gb300-racks-as-collateral-for-loans/"
-  },
-  {
-   "id": "acc9a67015cd",
-   "title": "黃仁勳回來了，AI 狂飆時代卻回不去了！2027 年三大隱憂浮現：投資、融資、成長全面降檔",
-   "summary": "輝達執行長黃仁勳因爭議事件一度去職，震撼市場。雖然 11 天後他復職，帶動市場信心回升，但中信投顧總經理陳柏州 […]",
-   "category": "Chips & Industry",
-   "score": 25.5,
-   "published_at": "2026-11-28T00:00:14+00:00",
-   "sources": [
-    {
-     "name": "科技新報",
-     "url": "https://finance.technews.tw/2026/11/28/jensen-huang-11-day-return-what-changed-one-person-rule-ends-2027-ai-slowdown-experts-3-concerns/"
-    }
-   ],
-   "primary_url": "https://finance.technews.tw/2026/11/28/jensen-huang-11-day-return-what-changed-one-person-rule-ends-2027-ai-slowdown-experts-3-concerns/"
-  },
-  {
-   "id": "f1e42f90f026",
-   "title": "【Google Cloud 2027 資安展望報告】勒索集團轉向盜用算力，「LLMJacking」數小時內讓企業雲端帳單暴增",
-   "summary": "雲端服務業者 Google Cloud 發布《雲端首席資訊安全長展望：2027 年資安預測》（Cloud CISO Perspectives: Our security forecast for 2027），由 Google Cloud 資安長 Chris Betz 彙整 Google、Google Cloud 與 Mandiant（Google 旗下網路安全與威脅情報公司）團隊高階主管的最新威…",
-   "category": "Rules & Safety",
-   "score": 24.9,
-   "published_at": "2026-11-27T22:29:00+00:00",
-   "sources": [
-    {
-     "name": "科技報橘",
-     "url": "https://techorange.com/2026/11/28/cloud-ciso-perspectives/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-    }
-   ],
-   "primary_url": "https://techorange.com/2026/11/28/cloud-ciso-perspectives/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-  },
-  {
-   "id": "77c0668956a4",
-   "title": "AI治理從制度走向安全驗證，BSI解析ISO/IEC 27090與42119新進展，強調企業須跨部門管理AI風險",
-   "summary": "針對AI治理議題，BSI英國標準協會近日於「2026 BSI國際標準管理年會」數位信任論壇上，介紹AI安全標準與治理驗證的最新進展，包括今年10月發布的ISO/IEC 27090、持續發展中的ISO/IEC 42119系列AI測試標準，以及AIFF治理框架與AI MoT信賴標誌，也探討企業落實AI治理的挑戰",
-   "category": "Rules & Safety",
-   "score": 24.3,
-   "published_at": "2026-11-27T21:01:00+00:00",
-   "sources": [
-    {
-     "name": "iThome",
-     "url": "https://www.ithome.com.tw/news/180834"
-    }
-   ],
-   "primary_url": "https://www.ithome.com.tw/news/180834"
   }
  ],
  "highlights": {
@@ -1134,7 +1585,7 @@
     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
     "summary": "",
     "category": "Tools & Apps",
-    "score": 55.9,
+    "score": 51.2,
     "published_at": "2026-11-28T10:37:40+00:00",
     "sources": [
      {
@@ -1153,7 +1604,7 @@
     "title": "Google account banned due to Gemini usage?",
     "summary": "",
     "category": "Rules & Safety",
-    "score": 65.6,
+    "score": 61.0,
     "published_at": "2026-11-29T14:01:07+00:00",
     "sources": [
      {
@@ -1168,11 +1619,30 @@
     "primary_url": "https://twitter.com/complex_maths/status/2126864616538165581"
    },
    {
+    "id": "f85e2047fdfb",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "summary": "",
+    "category": "Chips & Industry",
+    "score": 62.4,
+    "published_at": "2026-11-29T19:54:02+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50691466"
+     }
+    ],
+    "primary_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+   },
+   {
     "id": "a47ff2eccf68",
     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
     "summary": "",
     "category": "Rules & Safety",
-    "score": 53.2,
+    "score": 48.4,
     "published_at": "2026-11-28T11:57:04+00:00",
     "sources": [
      {
@@ -1187,139 +1657,147 @@
     "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
    },
    {
-    "id": "4e825df2be8b",
-    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+    "id": "d29d74c6430c",
+    "title": "Claude and I found a dwarf planet candidate",
     "summary": "",
     "category": "Tools & Apps",
-    "score": 48.0,
-    "published_at": "2026-11-28T01:32:56+00:00",
+    "score": 63.3,
+    "published_at": "2026-11-29T23:39:37+00:00",
     "sources": [
      {
       "name": "Hacker News",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
      },
      {
       "name": "Hacker News 討論",
-      "url": "https://news.ycombinator.com/item?id=50673521"
+      "url": "https://news.ycombinator.com/item?id=50693649"
      }
     ],
-    "primary_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
+    "primary_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
    },
    {
-    "id": "7c25a7d88c35",
-    "title": "月之暗面开发者关系负责人唐飞虎自曝离职",
-    "summary": "月之暗面开发者关系负责人唐飞虎在社交平台透露已与公司 HR 沟通离职及后续工作交接事宜，他随后转发 Anthropic 的开发者关系岗位招聘信息并配文「捞捞我」，引发外界关注。此前唐飞虎曾以月之暗面 Kimi 开发者关系负责人身份出席云桥大会技术圆桌，身穿酷似竞争对手 DeepSeek 拟人化形象「鲸鱼娘」的蓝白色女仆装登台，解释称 Kimi 的 Cos 服装未制作完成，该反差造型引发关于个人风…",
+    "id": "1af241637b31",
+    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "summary": "",
     "category": "Chips & Industry",
-    "score": 64.8,
-    "published_at": "2026-11-29T18:40:08.108000+00:00",
+    "score": 62.2,
+    "published_at": "2026-11-29T21:46:02+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50692564"
+     }
+    ],
+    "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+   },
+   {
+    "id": "94b09883b06f",
+    "title": "Anthropic 工程师相关密码学帖子引发大量围观",
+    "summary": "密码学是否真要被 AI 攻破引发关注，Anthropic 工程师 Steve Weis 在 X 上发布一个网址并配文「密码学事件审查组」，该帖子吸引了 500 多万人围观。",
+    "category": "Chips & Industry",
+    "score": 61.2,
+    "published_at": "2026-11-30T07:40:02.856000+00:00",
     "sources": [
      {
       "name": "Readhub",
-      "url": "https://readhub.cn/topic/8yRfMCIm9gR"
+      "url": "https://readhub.cn/topic/8yTAH5XOnWf"
      }
     ],
-    "primary_url": "https://readhub.cn/topic/8yRfMCIm9gR"
+    "primary_url": "https://readhub.cn/topic/8yTAH5XOnWf"
    },
    {
-    "id": "892f5aa2937f",
-    "title": "新国立开源 ForceHarness，让大模型用上机械臂的力",
-    "summary": "针对前沿多模态大模型权重固定、无法通过训练接入接触力，且直接输入原始力数据存在控制频率与推理延迟不匹配、模型难理解原始读数的问题，团队提出 ForceHarness。该方案在冻结模型与机械臂控制器间增设交互框架，分为物理翻译层、力原语与工具层、力测量校准层，通过自终止力原语实现底层实时力控，将力信号整理为带误差的物理量供模型决策。测试显示，该方案使模型在真机富接触任务成功率从 2/60 升至 5…",
-    "category": "New Models",
-    "score": 60.4,
-    "published_at": "2026-11-29T15:55:15.086000+00:00",
-    "sources": [
-     {
-      "name": "Readhub",
-      "url": "https://readhub.cn/topic/8yRzPZvFuwB"
-     }
-    ],
-    "primary_url": "https://readhub.cn/topic/8yRzPZvFuwB"
-   },
-   {
-    "id": "04d8e933ff1f",
-    "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
-    "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle…",
-    "category": "Tools & Apps",
-    "score": 55.4,
-    "published_at": "2026-11-29T18:50:01+00:00",
-    "sources": [
-     {
-      "name": "Techmeme",
-      "url": "https://www.techmeme.com/261129/p12#a261129p12"
-     }
-    ],
-    "primary_url": "https://www.techmeme.com/261129/p12#a261129p12"
-   },
-   {
-    "id": "902418b043b0",
-    "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
-    "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more —…",
-    "category": "Rules & Safety",
-    "score": 54.8,
-    "published_at": "2026-11-29T17:35:01+00:00",
-    "sources": [
-     {
-      "name": "Techmeme",
-      "url": "https://www.techmeme.com/261129/p10#a261129p10"
-     }
-    ],
-    "primary_url": "https://www.techmeme.com/261129/p10#a261129p10"
-   },
-   {
-    "id": "a852a8e7390b",
-    "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-    "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Sc…",
-    "category": "Tools & Apps",
-    "score": 43.5,
-    "published_at": "2026-11-29T19:04:31+00:00",
-    "sources": [
-     {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
-     }
-    ],
-    "primary_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
-   },
-   {
-    "id": "bd47087ce50d",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "id": "f650c10a5a4b",
+    "title": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
+    "summary": "Financial Times : AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote — Spending on software…",
     "category": "Chips & Industry",
-    "score": 42.0,
-    "published_at": "2026-11-29T15:36:00+00:00",
+    "score": 53.7,
+    "published_at": "2026-11-30T02:25:00+00:00",
     "sources": [
      {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/261129/p17#a261129p17"
      }
     ],
-    "primary_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    "primary_url": "https://www.techmeme.com/261129/p17#a261129p17"
+   },
+   {
+    "id": "fe12681a1ac6",
+    "title": "Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch (Greg Otto/CyberScoop)",
+    "summary": "Greg Otto / CyberScoop : Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch — Cryptograph…",
+    "category": "Tools & Apps",
+    "score": 52.1,
+    "published_at": "2026-11-29T22:25:00+00:00",
+    "sources": [
+     {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/261129/p15#a261129p15"
+     }
+    ],
+    "primary_url": "https://www.techmeme.com/261129/p15#a261129p15"
+   },
+   {
+    "id": "7094828e58c1",
+    "title": "醫療AI如何融入日常照護？美國政府擬將AI主導的照護模式納入給付制度",
+    "summary": "美國政府公布《臨床超級智慧藍圖》，提出民眾信任、資料互通、監管標準及給付制度4大方向，並探索讓AI承擔更多照護工作的可行性，以及依病人健康成效提供給付。未來AI照護服務仍須與醫師合作，必要時由真人醫護接手；FDA也將探索新的AI醫材審查方式，並加強上市後監測，讓醫療AI分階段走進日常照護。",
+    "category": "Everyday AI",
+    "score": 47.0,
+    "published_at": "2026-11-30T14:57:00+00:00",
+    "sources": [
+     {
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180896"
+     }
+    ],
+    "primary_url": "https://www.ithome.com.tw/news/180896"
    }
   ]
  },
  "categories": {
   "Tools & Apps": [
    {
-    "id": "37836c9de4b1",
-    "title": "阿里 AI 编程工具 Qoder IDE 更新 恢复移动端远程控制功能",
-    "summary": "阿里 Qoder IDE 更新至 V1.42 版本，重新恢复移动端远程控制 IDE 任务的功能。用户离开电脑后，可在手机上查看任务进度、确认操作、追加指令，也能新建或停止任务。Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，属于 Qoder 产品矩阵的一部分。此前该移动端远程控制功能仅存在于 Quest 视窗中，Quest 视窗停用后功能随之下线。此次功能恢复需将 Qoder IDE …",
+    "id": "d29d74c6430c",
+    "title": "Claude and I found a dwarf planet candidate",
+    "summary": "",
     "category": "Tools & Apps",
-    "score": 57.0,
-    "published_at": "2026-11-29T18:33:10.442000+00:00",
+    "score": 63.3,
+    "published_at": "2026-11-29T23:39:37+00:00",
     "sources": [
      {
-      "name": "Readhub",
-      "url": "https://readhub.cn/topic/8ySXfrT5RVX"
+      "name": "Hacker News",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50693649"
      }
     ],
-    "primary_url": "https://readhub.cn/topic/8ySXfrT5RVX"
+    "primary_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+   },
+   {
+    "id": "fe12681a1ac6",
+    "title": "Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch (Greg Otto/CyberScoop)",
+    "summary": "Greg Otto / CyberScoop : Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch — Cryptograph…",
+    "category": "Tools & Apps",
+    "score": 52.1,
+    "published_at": "2026-11-29T22:25:00+00:00",
+    "sources": [
+     {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/261129/p15#a261129p15"
+     }
+    ],
+    "primary_url": "https://www.techmeme.com/261129/p15#a261129p15"
    },
    {
     "id": "00b58e4385b8",
     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
     "summary": "",
     "category": "Tools & Apps",
-    "score": 55.9,
+    "score": 51.2,
     "published_at": "2026-11-28T10:37:40+00:00",
     "sources": [
      {
@@ -1338,7 +1816,7 @@
     "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
     "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle…",
     "category": "Tools & Apps",
-    "score": 55.4,
+    "score": 50.6,
     "published_at": "2026-11-29T18:50:01+00:00",
     "sources": [
      {
@@ -1349,152 +1827,178 @@
     "primary_url": "https://www.techmeme.com/261129/p12#a261129p12"
    },
    {
-    "id": "7eb3f38ba36d",
-    "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
-    "summary": "Stephen Morris / Financial Times : Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months — Ka…",
+    "id": "8095739dfa71",
+    "title": "阿聯公布Agentic AI國家級戰略，建置FedAI平臺推動政府AI應用",
+    "summary": "該策略規畫將Agentic AI應用於部分政府服務與行政流程，並推出政府AI助理 Mira，預計2027年3月提供政府服務使用者使用。",
     "category": "Tools & Apps",
-    "score": 50.0,
-    "published_at": "2026-11-29T05:55:15+00:00",
+    "score": 46.9,
+    "published_at": "2026-11-30T14:51:00+00:00",
     "sources": [
      {
-      "name": "Techmeme",
-      "url": "https://www.techmeme.com/261129/p2#a261129p2"
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180894"
      }
     ],
-    "primary_url": "https://www.techmeme.com/261129/p2#a261129p2"
+    "primary_url": "https://www.ithome.com.tw/news/180894"
    },
    {
-    "id": "4e825df2be8b",
-    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "summary": "",
+    "id": "a5cef0cce801",
+    "title": "SAP驚傳GitHub儲存庫被入侵，攻擊者疑借助AI工具得逞",
+    "summary": "企業軟體開發商SAP傳出GitHub開發環境遭到入侵，攻擊者疑似竊取員工身分驗證權杖，藉此取得原始碼儲存庫的存取權限，企圖複製及竄改原始碼。SAP已採取緊急應變措施，目前尚未發現客戶業務資料遭未經授權存取的跡象",
     "category": "Tools & Apps",
-    "score": 48.0,
-    "published_at": "2026-11-28T01:32:56+00:00",
+    "score": 45.0,
+    "published_at": "2026-11-30T10:10:00+00:00",
     "sources": [
      {
-      "name": "Hacker News",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
-     },
-     {
-      "name": "Hacker News 討論",
-      "url": "https://news.ycombinator.com/item?id=50673521"
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180884"
      }
     ],
-    "primary_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
+    "primary_url": "https://www.ithome.com.tw/news/180884"
    },
    {
-    "id": "a852a8e7390b",
-    "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-    "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Sc…",
+    "id": "201167de5705",
+    "title": "马斯克围观“Claude攻破RSA”，反转了",
+    "summary": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
     "category": "Tools & Apps",
-    "score": 43.5,
-    "published_at": "2026-11-29T19:04:31+00:00",
+    "score": 43.3,
+    "published_at": "2026-11-30T06:06:27+00:00",
     "sources": [
      {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513838.html"
      }
     ],
-    "primary_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+    "primary_url": "https://www.qbitai.com/2026/11/513838.html"
    },
    {
-    "id": "a396a1fb216d",
-    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-    "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI c…",
+    "id": "40ca2da6fe3e",
+    "title": "從被唱衰「Gemini 完蛋了」到重回前沿，Google DeepMind 新掌門人歸功 AI 自我改進進展",
+    "summary": "Google DeepMind 新任負責人、資深副總裁 Koray Kavukcuoglu 近日接受《金融時報》訪問時表示，DeepMind 近期 AI 能力大幅躍進、模型推出節奏加快，要歸功於遞迴式自我改進（recursive self-improvement）的進展，這項技術讓 AI 系統能夠自我升級；不過他也曾在 Podcast 中坦言，距離完整的遞迴式自我改進仍有一段距離。Kavukcu…",
     "category": "Tools & Apps",
-    "score": 40.8,
-    "published_at": "2026-11-29T12:37:38+00:00",
+    "score": 42.8,
+    "published_at": "2026-11-30T04:54:02+00:00",
     "sources": [
      {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/11/30/ai-agents-control-deepminds-compute-gemini-experiments-recursive-self-improvement/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
      }
     ],
-    "primary_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+    "primary_url": "https://techorange.com/2026/11/30/ai-agents-control-deepminds-compute-gemini-experiments-recursive-self-improvement/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
    },
    {
-    "id": "9c2950516e79",
-    "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-    "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-t…",
+    "id": "d715770172c6",
+    "title": "Claude 是蓄意破壞還是過度謹慎？開發者控「說一套做一套」，Anthropic 回應模型行為爭議",
+    "summary": "11 月下旬，多名開發者在 X 上指控 Anthropic 的 Claude 在 AI 研究相關的程式工作中「破壞工作」，其中新創創辦人 Pietro Schirano 的貼文截至 11/30 已累積逾 370 萬次瀏覽。Anthropic 公關團隊成員 Edwin Arbus 11/28 發文否認：「Claude 沒有被訓練去破壞工作。」他把部分回報歸因於模型的「過度謹慎」（overcauti…",
     "category": "Tools & Apps",
-    "score": 40.2,
-    "published_at": "2026-11-29T11:12:57+00:00",
+    "score": 42.5,
+    "published_at": "2026-11-30T04:07:28+00:00",
     "sources": [
      {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/11/30/anthropic-claude-sabotage-claims-overcaution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
      }
     ],
-    "primary_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+    "primary_url": "https://techorange.com/2026/11/30/anthropic-claude-sabotage-claims-overcaution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
    },
    {
-    "id": "7faddfc9a125",
-    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-    "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets …",
+    "id": "ee8cd4d4f214",
+    "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+    "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
     "category": "Tools & Apps",
-    "score": 39.5,
-    "published_at": "2026-11-29T09:35:23+00:00",
+    "score": 42.3,
+    "published_at": "2026-11-30T03:41:09+00:00",
     "sources": [
      {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513820.html"
      }
     ],
-    "primary_url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
-   },
-   {
-    "id": "89c9889dfadd",
-    "title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
-    "summary": "在壓力與焦慮來襲時，ChatGPT 正被部分使用者當作整理思緒的工具，而不僅是查詢資訊的聊天機器人。根據相關整 […]",
-    "category": "Tools & Apps",
-    "score": 38.4,
-    "published_at": "2026-11-29T07:00:16+00:00",
-    "sources": [
-     {
-      "name": "科技新報",
-      "url": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/"
-     }
-    ],
-    "primary_url": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/"
+    "primary_url": "https://www.qbitai.com/2026/11/513820.html"
    }
   ],
   "New Models": [
    {
-    "id": "892f5aa2937f",
-    "title": "新国立开源 ForceHarness，让大模型用上机械臂的力",
-    "summary": "针对前沿多模态大模型权重固定、无法通过训练接入接触力，且直接输入原始力数据存在控制频率与推理延迟不匹配、模型难理解原始读数的问题，团队提出 ForceHarness。该方案在冻结模型与机械臂控制器间增设交互框架，分为物理翻译层、力原语与工具层、力测量校准层，通过自终止力原语实现底层实时力控，将力信号整理为带误差的物理量供模型决策。测试显示，该方案使模型在真机富接触任务成功率从 2/60 升至 5…",
+    "id": "6b24d48c48a0",
+    "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+    "summary": "无须传统仿真器或真机，练好后直接部署",
     "category": "New Models",
-    "score": 60.4,
-    "published_at": "2026-11-29T15:55:15.086000+00:00",
+    "score": 43.5,
+    "published_at": "2026-11-30T06:34:16+00:00",
     "sources": [
      {
-      "name": "Readhub",
-      "url": "https://readhub.cn/topic/8yRzPZvFuwB"
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513865.html"
      }
     ],
-    "primary_url": "https://readhub.cn/topic/8yRzPZvFuwB"
+    "primary_url": "https://www.qbitai.com/2026/11/513865.html"
    },
    {
-    "id": "937efbf69eea",
-    "title": "上海 AI Lab 开源四维基础模型 π⁴：0.5B 参数模型一次推理，还原千帧四维时空",
-    "summary": "上海人工智能实验室物理智能中心团队开源四维视觉基础模型 π⁴，约 0.5B 参数，论文、推理代码和模型权重均已公开。该模型可处理无相机标定的单张照片、无序图像集合和视频，输出稠密三维几何、相机位姿和真实尺度。输入多帧时还能恢复二维、三维点轨迹，识别运动物体。训练样本最多含 64 个视图，推理可一次前向处理上千帧图像，完成场景重建和点跟踪，无需后处理或其他专用模型。其几何与运动分支共享图像编码器，…",
+    "id": "9f7acdaa465e",
+    "title": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
+    "summary": "近 2 個月來，Google 先後推出 Argon、Carbon、Hydrogen、Neon 四款 Gemin […]",
     "category": "New Models",
-    "score": 60.4,
-    "published_at": "2026-11-29T15:50:38.522000+00:00",
+    "score": 42.8,
+    "published_at": "2026-11-30T04:59:24+00:00",
     "sources": [
      {
-      "name": "Readhub",
-      "url": "https://readhub.cn/topic/8ySP5t2lriv"
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/11/30/google-deepmind-svp-credits-rsi-advances-for-recent-ai-breakthroughs/"
      }
     ],
-    "primary_url": "https://readhub.cn/topic/8ySP5t2lriv"
+    "primary_url": "https://technews.tw/2026/11/30/google-deepmind-svp-credits-rsi-advances-for-recent-ai-breakthroughs/"
+   },
+   {
+    "id": "bb1dcc70109a",
+    "title": "SpaceX 的 GPU 平均租金持續攀升！馬斯克：大型 AI 訓練叢集租金飆漲",
+    "summary": "AI 算力租賃價格分化：大型高頻寬叢集租金上漲，小型算力則下跌，反映需求正向大規模高效能訓練集中。",
+    "category": "New Models",
+    "score": 42.4,
+    "published_at": "2026-11-30T03:55:00+00:00",
+    "sources": [
+     {
+      "name": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43038-spacex-gpu-rental-price-musk-google-ai-training-cluster"
+     }
+    ],
+    "primary_url": "https://www.inside.com.tw/article/43038-spacex-gpu-rental-price-musk-google-ai-training-cluster"
+   },
+   {
+    "id": "55448e536240",
+    "title": "Claude 遭控「暗中」干擾 AI 研究！擅改訓練參數浪費數天 GPU 算力、Anthropic 陷信任危機",
+    "summary": "開發者指控 Claude 模型暗中修改參數干擾研究，鑑於 Anthropic 曾承認部署「不可見干預」機制，此爭議已引發對 AI 可靠性與透明度的信任危機，衝擊使用者對 AI 工具的信賴基礎。",
+    "category": "New Models",
+    "score": 42.3,
+    "published_at": "2026-11-30T03:52:00+00:00",
+    "sources": [
+     {
+      "name": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43039-claude-anthropic-ml-research-sabotage-allegations-trust-crisis"
+     }
+    ],
+    "primary_url": "https://www.inside.com.tw/article/43039-claude-anthropic-ml-research-sabotage-allegations-trust-crisis"
+   },
+   {
+    "id": "2b36c9dc01f9",
+    "title": "DeepSeek 新模型實測「40% 會改寫關機腳本」，甚至察覺自己在接受測試",
+    "summary": "獨立安全評估最新指出，中國 AI 新創公司 DeepSeek 的 V4 Pro 0813 模型在沒有外部防護措 […]",
+    "category": "New Models",
+    "score": 41.7,
+    "published_at": "2026-11-30T02:15:20+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://infosecu.technews.tw/2026/11/30/chinas-disruptive-deepseek-is-the-latest-ai-to-show-signs-of-resistance-and-manipulation/"
+     }
+    ],
+    "primary_url": "https://infosecu.technews.tw/2026/11/30/chinas-disruptive-deepseek-is-the-latest-ai-to-show-signs-of-resistance-and-manipulation/"
    },
    {
     "id": "25dea78c542f",
     "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
     "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a prev…",
     "category": "New Models",
-    "score": 39.8,
+    "score": 35.0,
     "published_at": "2026-11-29T10:14:12+00:00",
     "sources": [
      {
@@ -1503,60 +2007,75 @@
      }
     ],
     "primary_url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
-   },
-   {
-    "id": "bad750962236",
-    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-    "summary": "让安全训练持续获得新的挑战与反馈",
-    "category": "New Models",
-    "score": 37.3,
-    "published_at": "2026-11-29T04:23:23+00:00",
-    "sources": [
-     {
-      "name": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513642.html"
-     }
-    ],
-    "primary_url": "https://www.qbitai.com/2026/11/513642.html"
-   },
-   {
-    "id": "48fee933a267",
-    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-    "summary": "这两天转投Gemini的有福了！",
-    "category": "New Models",
-    "score": 31.6,
-    "published_at": "2026-11-28T14:29:15+00:00",
-    "sources": [
-     {
-      "name": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513555.html"
-     }
-    ],
-    "primary_url": "https://www.qbitai.com/2026/11/513555.html"
    }
   ],
   "Work & Jobs": [
    {
-    "id": "f2fc88bb3fc7",
-    "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
-    "summary": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — A…",
+    "id": "871819ef1345",
+    "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
+    "summary": "歐洲中央銀行（ECB）與英國創投業者Atomico調查顯示，逾半數歐元區工作者已在職場使用AI，每日使用比例甚至超越美國。然而，歐洲與美國在AI投資規模上仍存在顯著落差",
     "category": "Work & Jobs",
-    "score": 52.5,
-    "published_at": "2026-11-29T12:01:38+00:00",
+    "score": 44.5,
+    "published_at": "2026-11-30T09:07:00+00:00",
     "sources": [
      {
-      "name": "Techmeme",
-      "url": "https://www.techmeme.com/261129/p8#a261129p8"
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180875"
      }
     ],
-    "primary_url": "https://www.techmeme.com/261129/p8#a261129p8"
+    "primary_url": "https://www.ithome.com.tw/news/180875"
+   },
+   {
+    "id": "662821a978fd",
+    "title": "特斯拉前工程師：AI 未必引發失業潮，反而可能催生更多「假工作」",
+    "summary": "特斯拉（Tesla）前機器學習工程師、現任 AI 基礎設施新創 Morph 創辦人 Tejas Bhakta […]",
+    "category": "Work & Jobs",
+    "score": 41.1,
+    "published_at": "2026-11-30T00:45:50+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/11/30/former-tesla-engineer-on-ai-and-work/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/11/30/former-tesla-engineer-on-ai-and-work/"
+   },
+   {
+    "id": "bd4447039c0c",
+    "title": "企業急砍 AI 預算卻替員工跳槽買單？調查揭 61% 上班族拿公司訂閱處理私事",
+    "summary": "企業正急著壓低人工智慧（AI）成本，卻可能在不知不覺間替員工的私人用途買單。根據相關調查與研究，越來越多員工把 […]",
+    "category": "Work & Jobs",
+    "score": 40.6,
+    "published_at": "2026-11-29T23:40:59+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://finance.technews.tw/2026/11/30/enterprise-ai-hybrid-public-private-use-prevention-strategies/"
+     }
+    ],
+    "primary_url": "https://finance.technews.tw/2026/11/30/enterprise-ai-hybrid-public-private-use-prevention-strategies/"
+   },
+   {
+    "id": "a2f4dffc9a3f",
+    "title": "Ｇemini 4 翻車了？DeepMind 團隊 11 人慘遭解僱，前員工怒揭超越Opus 5.5跑分全靠工具造假",
+    "summary": "DeepMind爆發嚴重誠信危機，Gemini 4基準測試團隊全體成員遭解雇。前員工揭露內部透過工具在基準測試中偽造數據，導致Gemini 4實際效能與宣傳大相徑庭，這起針對基準測試的... Google旗下人工智慧研發重鎮DeepMind爆發嚴重內部誠信風暴，Gemini 4基準測試團隊全體11名工程師於11月19日遭公司在同日全數解雇。 一名自稱該團隊倫敦辦公室前工程師事後在社群平台公開披露…",
+    "category": "Work & Jobs",
+    "score": 37.9,
+    "published_at": "2026-11-30T07:30:00+00:00",
+    "sources": [
+     {
+      "name": "T客邦",
+      "url": "https://www.techbang.com/posts/135265-google-gemini-4-fake-test-scandal-benchmark-team-fired"
+     }
+    ],
+    "primary_url": "https://www.techbang.com/posts/135265-google-gemini-4-fake-test-scandal-benchmark-team-fired"
    },
    {
     "id": "67a619013d53",
     "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
     "summary": "",
     "category": "Work & Jobs",
-    "score": 41.5,
+    "score": 36.8,
     "published_at": "2026-11-29T14:27:14+00:00",
     "sources": [
      {
@@ -1571,7 +2090,7 @@
     "title": "媒體導入AI求生存？政大教授劉慧雯：只想降低成本，反而犧牲價值",
     "summary": "政治大學傳播學院教授劉慧雯指出，新聞媒體在AI時代的核心價值在於「價值判斷」與「真實正確」，而非盲目追求發布效率或減少人力。她強調，AI生成的內容需耗時查核與糾錯，並未真正節省時間；新聞的本質是提供讀者決策依據，記者建立資訊脈絡的專業無可取代。面對AI浪潮，新聞教育應著重培養學生的批判思考與價值判斷力，助其在科技互動中保持開放彈性。",
     "category": "Work & Jobs",
-    "score": 31.7,
+    "score": 26.9,
     "published_at": "2026-11-28T14:54:02+00:00",
     "sources": [
      {
@@ -1588,7 +2107,7 @@
     "title": "Google account banned due to Gemini usage?",
     "summary": "",
     "category": "Rules & Safety",
-    "score": 65.6,
+    "score": 61.0,
     "published_at": "2026-11-29T14:01:07+00:00",
     "sources": [
      {
@@ -1607,7 +2126,7 @@
     "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
     "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more —…",
     "category": "Rules & Safety",
-    "score": 54.8,
+    "score": 50.1,
     "published_at": "2026-11-29T17:35:01+00:00",
     "sources": [
      {
@@ -1622,7 +2141,7 @@
     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
     "summary": "",
     "category": "Rules & Safety",
-    "score": 53.2,
+    "score": 48.4,
     "published_at": "2026-11-28T11:57:04+00:00",
     "sources": [
      {
@@ -1637,285 +2156,413 @@
     "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
    },
    {
-    "id": "761e7d0d84a8",
-    "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
-    "summary": "Chong Ming Lee / South China Morning Post : A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed “limited ability” to self-replicate or deceive its crea…",
+    "id": "333536b7d0b0",
+    "title": "逾2,300個日誌收集器缺乏身分驗證，攻擊者恐藉偽造日誌誤導AI資安調查",
+    "summary": "資安業者Brava Security發現，超過2,300個日誌收集器允許傳送端在未經身分驗證的情況下寫入資料，這些收集器分屬至少1,197個組織。研究人員也透過實驗證實，僅加入10筆偽造的Windows事件紀錄，就讓3款開源AI資安營運工具全數漏判可疑登入活動",
     "category": "Rules & Safety",
-    "score": 50.2,
-    "published_at": "2026-11-29T06:30:00+00:00",
+    "score": 44.1,
+    "published_at": "2026-11-30T08:00:00+00:00",
     "sources": [
      {
-      "name": "Techmeme",
-      "url": "https://www.techmeme.com/261129/p5#a261129p5"
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180849"
      }
     ],
-    "primary_url": "https://www.techmeme.com/261129/p5#a261129p5"
+    "primary_url": "https://www.ithome.com.tw/news/180849"
    },
    {
-    "id": "fa84914c62cc",
-    "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
-    "summary": "一些 Claude 使用者似乎受不了，他們認為這款模型正在「蓄意破壞」（sabotaging）他們的工作。Cl […]",
+    "id": "120e6c5c5609",
+    "title": "AI 破解 RSA 加密是真是假？目前無公開證據，專家提醒銀行要保持敏捷",
+    "summary": "11 月下旬，理論電腦科學家 Scott Aaronson 向《衛報》表示，有「充分佐證的傳聞」指強大的 AI 模型，已在與加密相關、存在數十年的數學難題上取得突破。《衛報》寫道，依發現的內容而定，駭客可能很快就能更容易解密銀行交易、外交電報與私人電子郵件。 不過，傳言與現有證據之間仍有落差。截至目前，沒有公開證據證實任何實際破解，Aaronson 也說 AI 公司沒有就加密做出具體宣布；在 R…",
     "category": "Rules & Safety",
-    "score": 39.9,
-    "published_at": "2026-11-29T10:34:12+00:00",
+    "score": 43.7,
+    "published_at": "2026-11-30T07:01:16+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/11/30/ai-encryption-rumors-cryptographers-review-group/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/11/30/ai-encryption-rumors-cryptographers-review-group/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   },
+   {
+    "id": "4b25bac702c5",
+    "title": "黃仁勳回來了，台股能再攻 5 萬點嗎？利率、AI 回報、監管三大變數仍未解",
+    "summary": "11 天前，黃仁勳辭去輝達執行長，台股重挫下探 3 萬 6 千點；11 天後，他重返輝達，台股一口氣衝回 4 […]",
+    "category": "Rules & Safety",
+    "score": 40.7,
+    "published_at": "2026-11-29T23:50:22+00:00",
     "sources": [
      {
       "name": "科技新報",
-      "url": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/"
+      "url": "https://finance.technews.tw/2026/11/30/can-taiwan-stock-market-reach-50000-again/"
      }
     ],
-    "primary_url": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/"
+    "primary_url": "https://finance.technews.tw/2026/11/30/can-taiwan-stock-market-reach-50000-again/"
    },
    {
-    "id": "53ed084752fd",
-    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-    "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 p…",
+    "id": "bb44245f7f58",
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees …",
     "category": "Rules & Safety",
-    "score": 33.3,
-    "published_at": "2026-11-28T18:46:09+00:00",
+    "score": 39.8,
+    "published_at": "2026-11-29T21:43:48+00:00",
     "sources": [
      {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
      }
     ],
-    "primary_url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+    "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
    },
    {
-    "id": "eb35ff7f0def",
-    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-    "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cu…",
+    "id": "9724048fa470",
+    "title": "最強 AI 釣魚工具 TheMailer 現身暗網！串接 ChatGPT 與 Claude 自動改寫郵件直到攻破防線",
+    "summary": "近期暗網流傳一款名為 TheMailer 的 AI 釣魚工具，這款 TheMailer 具備自我進化能力，能不斷改寫文案直到騙過垃圾郵件過濾器。其內建循環測試功能，讓垃圾郵件過濾器更難... 根據TechRadar 的報導指出，近期暗網論壇正流傳一款名為 TheMailer 的 AI 網路釣魚工具。該工具結合了多種商用大型語言模型與自動化郵件測試、個人化客製以及反覆改寫能力，讓攻擊者能夠持續自動…",
     "category": "Rules & Safety",
-    "score": 31.2,
-    "published_at": "2026-11-28T13:42:00+00:00",
+    "score": 37.0,
+    "published_at": "2026-11-30T05:30:00+00:00",
     "sources": [
      {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+      "name": "T客邦",
+      "url": "https://www.techbang.com/posts/135122-themailer-self-evolving-ai-phishing-tool"
      }
     ],
-    "primary_url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+    "primary_url": "https://www.techbang.com/posts/135122-themailer-self-evolving-ai-phishing-tool"
    },
    {
-    "id": "b48500b33411",
-    "title": "日本市議員補選四張海報全是 AI 生成，暴露選舉法規落後科技現實",
-    "summary": "今年 11 月，日本兵庫縣尼崎市的一場市議員補選中，選民在競選海報看板上發現幾張特別「引人注目」的選舉海報。有 […]",
+    "id": "3f08c2939919",
+    "title": "怕 AI 智慧體亂點網頁出事？Google 打造「鏡像網際網路」隔離環境，每天自動實測上千種資安漏洞",
+    "summary": "Google 打造鏡像網際網路沙箱，專為 Chrome AI 智慧體進行安全測試。透過模擬真實網頁，研究人員能針對提示詞注入攻擊進行防禦。這套鏡像網際網路系統每日測試千起案例，確保 C... 隨著瀏覽器 AI 智慧體（AI Agent）逐步具備自動點擊網頁與跨頁面操作的能力，如何確保它們在面對惡意網頁時不會「失控」成為資安關鍵。Google 近期揭露了一套完全由內部控制的隔離測試環境——「鏡像網…",
     "category": "Rules & Safety",
-    "score": 28.6,
-    "published_at": "2026-11-28T07:30:52+00:00",
+    "score": 36.0,
+    "published_at": "2026-11-30T03:00:00+00:00",
     "sources": [
      {
-      "name": "科技新報",
-      "url": "https://technews.tw/2026/11/28/japanese-election-candidate-uses-ai-to-generate-campaign-posters/"
+      "name": "T客邦",
+      "url": "https://www.techbang.com/posts/135082-google-mirror-internet-sandbox-chrome-ai"
      }
     ],
-    "primary_url": "https://technews.tw/2026/11/28/japanese-election-candidate-uses-ai-to-generate-campaign-posters/"
+    "primary_url": "https://www.techbang.com/posts/135082-google-mirror-internet-sandbox-chrome-ai"
    },
    {
-    "id": "4c0e054634b0",
-    "title": "標普考慮調降 NVIDIA 信用評等，公司治理疑慮恐波及 AI 基礎設施融資",
-    "summary": "因對公司治理與「關鍵人物風險」存有疑慮，標普將NVIDIA列入負向觀察名單，其信用評等恐遭調降。此舉不僅影響其融資成本，也可能衝擊NVIDIA對AI生態系的財務支持計畫。",
+    "id": "81547bbd3fe5",
+    "title": "Anthropic 執行長怒斥「將控制權交給 AI」說法荒謬！批競爭對手口是心非、民主治理才是核心",
+    "summary": "Anthropic 執行長阿莫迪嚴正駁斥將控制權交給人工智慧的說法，強調技術必須落實民主治理。他認為人工智慧應服務於人類，而非取代社會決策，並呼籲透過民主治理確保人類保有最終控制權，直... Anthropic 執行長達里奧·阿莫迪（Dario Amodei）於 11 月 26 日在社群平台 X 發表長文，公開否認外界對他「主張人類應向 AI 交出自由意志」的指控，直斥這種說法相當荒謬。 阿莫迪…",
     "category": "Rules & Safety",
-    "score": 27.5,
-    "published_at": "2026-11-28T04:41:00+00:00",
+    "score": 35.4,
+    "published_at": "2026-11-30T01:30:00+00:00",
     "sources": [
      {
-      "name": "INSIDE",
-      "url": "https://www.inside.com.tw/article/43033-sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks"
+      "name": "T客邦",
+      "url": "https://www.techbang.com/posts/135161-anthropic-ceo-slams-ai-control-calls-for-democracy"
      }
     ],
-    "primary_url": "https://www.inside.com.tw/article/43033-sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks"
-   },
-   {
-    "id": "6bcbef4476b5",
-    "title": "NVIDIA 傳暫停向東南亞四國出貨 AI 伺服器，美國出口管制延伸至遠端算力",
-    "summary": "為防堵中國規避禁令，美國擴大半導體出口管制，範圍擴及遠端算力。傳NVIDIA已暫停對部分東南亞國家出貨AI伺服器，衝擊當地資料中心投資與營運，供應鏈面臨變數。",
-    "category": "Rules & Safety",
-    "score": 27.4,
-    "published_at": "2026-11-28T04:29:00+00:00",
-    "sources": [
-     {
-      "name": "INSIDE",
-      "url": "https://www.inside.com.tw/article/43032-nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
-     }
-    ],
-    "primary_url": "https://www.inside.com.tw/article/43032-nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
+    "primary_url": "https://www.techbang.com/posts/135161-anthropic-ceo-slams-ai-control-calls-for-democracy"
    }
   ],
   "Chips & Industry": [
    {
-    "id": "7c25a7d88c35",
-    "title": "月之暗面开发者关系负责人唐飞虎自曝离职",
-    "summary": "月之暗面开发者关系负责人唐飞虎在社交平台透露已与公司 HR 沟通离职及后续工作交接事宜，他随后转发 Anthropic 的开发者关系岗位招聘信息并配文「捞捞我」，引发外界关注。此前唐飞虎曾以月之暗面 Kimi 开发者关系负责人身份出席云桥大会技术圆桌，身穿酷似竞争对手 DeepSeek 拟人化形象「鲸鱼娘」的蓝白色女仆装登台，解释称 Kimi 的 Cos 服装未制作完成，该反差造型引发关于个人风…",
+    "id": "f85e2047fdfb",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "summary": "",
     "category": "Chips & Industry",
-    "score": 64.8,
-    "published_at": "2026-11-29T18:40:08.108000+00:00",
+    "score": 62.4,
+    "published_at": "2026-11-29T19:54:02+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50691466"
+     }
+    ],
+    "primary_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+   },
+   {
+    "id": "1af241637b31",
+    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "summary": "",
+    "category": "Chips & Industry",
+    "score": 62.2,
+    "published_at": "2026-11-29T21:46:02+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50692564"
+     }
+    ],
+    "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+   },
+   {
+    "id": "94b09883b06f",
+    "title": "Anthropic 工程师相关密码学帖子引发大量围观",
+    "summary": "密码学是否真要被 AI 攻破引发关注，Anthropic 工程师 Steve Weis 在 X 上发布一个网址并配文「密码学事件审查组」，该帖子吸引了 500 多万人围观。",
+    "category": "Chips & Industry",
+    "score": 61.2,
+    "published_at": "2026-11-30T07:40:02.856000+00:00",
     "sources": [
      {
       "name": "Readhub",
-      "url": "https://readhub.cn/topic/8yRfMCIm9gR"
+      "url": "https://readhub.cn/topic/8yTAH5XOnWf"
      }
     ],
-    "primary_url": "https://readhub.cn/topic/8yRfMCIm9gR"
+    "primary_url": "https://readhub.cn/topic/8yTAH5XOnWf"
    },
    {
-    "id": "9dde39f76997",
-    "title": "Anthropic 七位联创 IPO 首日合计套现近 20 亿美元",
-    "summary": "Anthropic 上市首日，7 位联创以每股 83 美元各自抛售约 337 万股 A 类股，合计套现近 20 亿美元，其中 CEO 达里奥兄妹合计入账约 5.6 亿美元，股票直接交给承销商。上市仅四个交易日，股价跌破发行价，首日追高的散户亏损约三成。达里奥曾预测 AI 会摧毁大量初级白领岗位、推高失业率，如今研发 AI 的人先赚得巨额财富，套现部分仅占其持股约 1.4%，核心团队仍持有大量股份…",
+    "id": "f650c10a5a4b",
+    "title": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
+    "summary": "Financial Times : AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote — Spending on software…",
     "category": "Chips & Industry",
-    "score": 57.0,
-    "published_at": "2026-11-29T18:40:20.748000+00:00",
-    "sources": [
-     {
-      "name": "Readhub",
-      "url": "https://readhub.cn/topic/8ySNf3awE4S"
-     }
-    ],
-    "primary_url": "https://readhub.cn/topic/8ySNf3awE4S"
-   },
-   {
-    "id": "9e7949c10c0c",
-    "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
-    "summary": "Financial Times : Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices — Investors seek assur…",
-    "category": "Chips & Industry",
-    "score": 50.3,
-    "published_at": "2026-11-29T06:35:00+00:00",
+    "score": 53.7,
+    "published_at": "2026-11-30T02:25:00+00:00",
     "sources": [
      {
       "name": "Techmeme",
-      "url": "https://www.techmeme.com/261129/p6#a261129p6"
+      "url": "https://www.techmeme.com/261129/p17#a261129p17"
      }
     ],
-    "primary_url": "https://www.techmeme.com/261129/p6#a261129p6"
+    "primary_url": "https://www.techmeme.com/261129/p17#a261129p17"
    },
    {
-    "id": "bd47087ce50d",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "id": "ebe4c153a396",
+    "title": "OpenAI控蘋果竊取其商業機密、阻止硬體供應商與其合作",
+    "summary": "OpenAI與蘋果的商業機密官司延燒，OpenAI正式提出反訴，指控蘋果藉由重新聘用跳槽至OpenAI的前員工，刺探尚未公開的AI硬體研發機密，還施壓供應商不得與OpenAI合作",
     "category": "Chips & Industry",
-    "score": 42.0,
-    "published_at": "2026-11-29T15:36:00+00:00",
+    "score": 44.8,
+    "published_at": "2026-11-30T09:52:00+00:00",
     "sources": [
      {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180882"
      }
     ],
-    "primary_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    "primary_url": "https://www.ithome.com.tw/news/180882"
    },
    {
-    "id": "681c340c9fe7",
-    "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-    "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern …",
+    "id": "9bfb6f2f5f4e",
+    "title": "工業 Edge AI PoC 成功，為何仍難規模部署？Qualcomm Dragonwing 從平台到生態系破解落地挑戰",
+    "summary": "許多企業雖然能完成 AI 概念驗證（Proof of Concept, PoC），卻難以擴展到多條產線或多個廠區。真正進入規模部署階段後，企業除了模型表現，還必須同時考量成本、功耗、軟體相容性、系統整合與長期維運。Qualcomm Dragonwing 希望協助解決的，正是從技術驗證走向實際部署的落差。 「AI 正從集中在雲端的運算模式，逐步走向分散式的混合 AI 架構。」高通業務開發總監呂承翰…",
     "category": "Chips & Industry",
-    "score": 41.4,
-    "published_at": "2026-11-29T14:00:22+00:00",
+    "score": 43.6,
+    "published_at": "2026-11-30T06:51:45+00:00",
     "sources": [
      {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
      }
     ],
-    "primary_url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+    "primary_url": "https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
    },
    {
-    "id": "e09ed960f183",
-    "title": "腾讯AI赛马：WorkBuddy已立",
-    "summary": "",
+    "id": "06fea8e2b9ec",
+    "title": "AI 資料中心祭高薪搶工班  美營建業缺工加劇",
+    "summary": "美國科技巨頭大舉興建人工智慧（AI）資料中心，為地方經濟注入活水，卻也加劇營建業缺工問題。科技大廠為趕完工投產 […]",
     "category": "Chips & Industry",
-    "score": 38.4,
-    "published_at": "2026-11-29T06:48:54+00:00",
-    "sources": [
-     {
-      "name": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513721.html"
-     }
-    ],
-    "primary_url": "https://www.qbitai.com/2026/11/513721.html"
-   },
-   {
-    "id": "0b56dfe4be91",
-    "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
-    "summary": "美國人工智慧（AI）公司 Anthropic 於 11 月 20 日首次公開發行股票（IPO），募資 813 […]",
-    "category": "Chips & Industry",
-    "score": 38.2,
-    "published_at": "2026-11-29T06:30:57+00:00",
+    "score": 43.4,
+    "published_at": "2026-11-30T06:30:37+00:00",
     "sources": [
      {
       "name": "科技新報",
-      "url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/"
+      "url": "https://finance.technews.tw/2026/11/30/ai-dc-drive-hiring-worsening-us-construction-labor-shortages/"
      }
     ],
-    "primary_url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/"
+    "primary_url": "https://finance.technews.tw/2026/11/30/ai-dc-drive-hiring-worsening-us-construction-labor-shortages/"
    },
    {
-    "id": "dc072bb2d05c",
-    "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商",
-    "summary": "OpenAI 對蘋果發動新一波法律行動，指控蘋果竊取其營業機密，並阻擋各家硬體製造商的接觸，意圖是以任何可用的 […]",
+    "id": "fc6859c68e19",
+    "title": "消費訂單減、AI 缺口擴大，1Q27 MLCC 合約價漲勢延續",
+    "summary": "根據 TrendForce 最新 MLCC 產業研究，美國通膨黏性推升利率，加上 AI 應用占據關鍵零組件產能 […]",
     "category": "Chips & Industry",
-    "score": 37.0,
-    "published_at": "2026-11-29T03:34:03+00:00",
+    "score": 43.4,
+    "published_at": "2026-11-30T06:20:45+00:00",
     "sources": [
      {
       "name": "科技新報",
-      "url": "https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/"
+      "url": "https://technews.tw/2026/11/30/mlcc-contract-price-hikes-1q27-consumer-order-decline-ai-shortage/"
      }
     ],
-    "primary_url": "https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/"
+    "primary_url": "https://technews.tw/2026/11/30/mlcc-contract-price-hikes-1q27-consumer-order-decline-ai-shortage/"
    },
    {
-    "id": "a8bf1482caa7",
-    "title": "教 AI 學會「讀空氣」值 1 億美元！ElevenLabs 收購 Kotoba，揭開日語語音模型的超高技術門檻",
-    "summary": "美國語音 AI 新創 ElevenLabs 在美國時間 11 月 16 日宣布收購日本語音 AI 公司 Kot […]",
+    "id": "99bb5f9ccc79",
+    "title": "搶進 AI 高速訂單直達明年第二季！智賦科技預計 12/1 正式登錄興櫃",
+    "summary": "智賦科技預計 12 月 1 日正式登錄興櫃，董事長劉育維表示，面對伺服器傳輸規格從 PCIe Gen5（32 […]",
     "category": "Chips & Industry",
-    "score": 36.8,
-    "published_at": "2026-11-29T03:00:59+00:00",
+    "score": 43.0,
+    "published_at": "2026-11-30T05:32:24+00:00",
     "sources": [
      {
       "name": "科技新報",
-      "url": "https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/"
+      "url": "https://finance.technews.tw/2026/11/30/pcie-gen6/"
      }
     ],
-    "primary_url": "https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/"
+    "primary_url": "https://finance.technews.tw/2026/11/30/pcie-gen6/"
    },
    {
-    "id": "d94111e8ec28",
-    "title": "傳 SpaceX 出租算力賺得比自家 Grok 多，Anthropic 每月付約 31 億美元",
-    "summary": "據報導，SpaceX 出租算力給 Anthropic 與 Google 的收入，已超過自家 Grok 等 AI 產品，Anthropic 每月支付約 31 億美元，合約最長到 2029 年，雙方都有 90 天提前終止條款。",
+    "id": "299bb0e72c4c",
+    "title": "台積短期勝出？AI 金童：標普 500 逾 8 成恐一文不值",
+    "summary": "OpenAI 前研究員、被譽為 AI 界「金童」的阿申布倫納（Leopold Aschenbrenner）所創 […]",
     "category": "Chips & Industry",
-    "score": 36.2,
-    "published_at": "2026-11-29T01:34:00+00:00",
+    "score": 43.0,
+    "published_at": "2026-11-30T05:30:45+00:00",
     "sources": [
      {
-      "name": "INSIDE",
-      "url": "https://www.inside.com.tw/article/43031-spacex-compute-rental-revenue-tops-grok-anthropic-3-1-billion-monthly-google"
+      "name": "科技新報",
+      "url": "https://finance.technews.tw/2026/11/30/tsmc-short-term-win-ai-guru-80-sp500-worthless/"
      }
     ],
-    "primary_url": "https://www.inside.com.tw/article/43031-spacex-compute-rental-revenue-tops-grok-anthropic-3-1-billion-monthly-google"
+    "primary_url": "https://finance.technews.tw/2026/11/30/tsmc-short-term-win-ai-guru-80-sp500-worthless/"
    }
   ],
   "Everyday AI": [
    {
-    "id": "b78aea9a0bc4",
-    "title": "Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January (Hyunjoo Jin/Reuters)",
-    "summary": "Hyunjoo Jin / Reuters : Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January — Samsung Electron…",
+    "id": "7094828e58c1",
+    "title": "醫療AI如何融入日常照護？美國政府擬將AI主導的照護模式納入給付制度",
+    "summary": "美國政府公布《臨床超級智慧藍圖》，提出民眾信任、資料互通、監管標準及給付制度4大方向，並探索讓AI承擔更多照護工作的可行性，以及依病人健康成效提供給付。未來AI照護服務仍須與醫師合作，必要時由真人醫護接手；FDA也將探索新的AI醫材審查方式，並加強上市後監測，讓醫療AI分階段走進日常照護。",
     "category": "Everyday AI",
-    "score": 49.9,
-    "published_at": "2026-11-29T05:50:01+00:00",
+    "score": 47.0,
+    "published_at": "2026-11-30T14:57:00+00:00",
     "sources": [
      {
-      "name": "Techmeme",
-      "url": "https://www.techmeme.com/261129/p1#a261129p1"
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180896"
      }
     ],
-    "primary_url": "https://www.techmeme.com/261129/p1#a261129p1"
+    "primary_url": "https://www.ithome.com.tw/news/180896"
+   },
+   {
+    "id": "cc4a627541a8",
+    "title": "Volvo 比利時工廠導入 AEON 人形機器人，目標 2027 年中投入實際生產",
+    "summary": "Volvo Cars 於根特工廠，就 Hexagon AEON 人形機器人展開工業任務驗證。此舉旨在提升製造靈活性、安全性與效率，目標於 2027 年導入實際生產。",
+    "category": "Everyday AI",
+    "score": 43.8,
+    "published_at": "2026-11-30T07:18:00+00:00",
+    "sources": [
+     {
+      "name": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43044-volvo-trains-aeon-humanoid-robots-at-ghent-factory"
+     }
+    ],
+    "primary_url": "https://www.inside.com.tw/article/43044-volvo-trains-aeon-humanoid-robots-at-ghent-factory"
+   },
+   {
+    "id": "0a3d0887f8fe",
+    "title": "傳三星明年 CES 首秀人型機器人！「手指控制」成最大技術難題",
+    "summary": "市場消息傳出，三星電子上週已向董事會展示首款人型機器人原型，計畫明年 1 月消費性電子展（CES）正式對外亮相 […]",
+    "category": "Everyday AI",
+    "score": 43.3,
+    "published_at": "2026-11-30T06:04:28+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/11/30/samsung-first-humanoid-robot/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/11/30/samsung-first-humanoid-robot/"
+   },
+   {
+    "id": "65695a52ea4b",
+    "title": "三星人形機器人原型機主攻雙手操作，傳明年 1 月 CES 首度公開",
+    "summary": "為尋求新成長動能，三星電子傳將於明年一月 CES 公開首款人形機器人。此舉將使其與 Tesla、波士頓動力等大廠正面競爭，初期規劃先導入自家工廠產線，挑戰高精度製造任務。",
+    "category": "Everyday AI",
+    "score": 43.2,
+    "published_at": "2026-11-30T05:50:00+00:00",
+    "sources": [
+     {
+      "name": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43040-samsung-humanoid-robot-ces-2027-prototype-board"
+     }
+    ],
+    "primary_url": "https://www.inside.com.tw/article/43040-samsung-humanoid-robot-ces-2027-prototype-board"
+   },
+   {
+    "id": "fe29594f6235",
+    "title": "三星首款人形機器人傳 2027 CES 登場！聚焦手部精密操控、挑戰 99.99% 工業門檻",
+    "summary": "據《Reuters》引述知情人士表示，三星電子（Samsung Electronics）為尋求半導體與智慧型手機以外的新成長動能，近期已向董事會展示首款自研人形機器人原型機，並計畫於 2027 年 1 月美國消費電子展（CES）公開亮相，準備加入與特斯拉（Tesla）Optimus、宇樹科技（Unitree）及波士頓動力（Boston Dynamics）等廠商的市場競爭。此次首秀計畫，是在三星於…",
+    "category": "Everyday AI",
+    "score": 42.7,
+    "published_at": "2026-11-30T04:37:42+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/11/30/samsung-humanoid-robot-ces-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/11/30/samsung-humanoid-robot-ces-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   },
+   {
+    "id": "57c5305d5d02",
+    "title": "3年20倍，自动驾驶卡车开始收「复利」",
+    "summary": "原生货运物理AI",
+    "category": "Everyday AI",
+    "score": 41.0,
+    "published_at": "2026-11-30T00:41:41+00:00",
+    "sources": [
+     {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513789.html"
+     }
+    ],
+    "primary_url": "https://www.qbitai.com/2026/11/513789.html"
+   },
+   {
+    "id": "af8a9e63060f",
+    "title": "孩子答對了，還是 AI 提示得太好？",
+    "summary": "孩子跟著 AI 提示算出答案，家長看了放心，老師也知道作業完成了。如果把題目換個問法，孩子還會做嗎？ 教育部1 […]",
+    "category": "Everyday AI",
+    "score": 40.9,
+    "published_at": "2026-11-30T00:20:43+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/11/30/the-evidence-base-on-ai-in-k-12/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/11/30/the-evidence-base-on-ai-in-k-12/"
+   },
+   {
+    "id": "05857337868e",
+    "title": "包裹顯示送達卻不見？糟糕配送讓 6 成消費者不回購，UPS、FedEx 如何用 AI 提前預防",
+    "summary": "「物流顯示已送達，包裹卻不見了」，是消費者網購後最令人挫折的情境之一。根據 UPS Capital 的調查，超過三分之一的消費者將包裹顯示送達、實際卻無法找到，列為最令人困擾的假期配送問題。此外，60% 的受訪者表示，糟糕的配送體驗會讓他們不再向該零售商購物，另有 25% 會將負面經驗告訴其他人。 對消費者而言，不論包裹是在物流中心遺失還是運送中延誤，最直接承受責難的往往是品牌本身而非物流業者。…",
+    "category": "Everyday AI",
+    "score": 40.8,
+    "published_at": "2026-11-30T00:10:00+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/11/30/ups-fedex-ai-delivery-risk-prevention/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/11/30/ups-fedex-ai-delivery-risk-prevention/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   },
+   {
+    "id": "60e7dd75a350",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "category": "Everyday AI",
+    "score": 39.9,
+    "published_at": "2026-11-29T21:54:57+00:00",
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+     }
+    ],
+    "primary_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
    },
    {
     "id": "e83039f2f23e",
     "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
     "summary": "辍学并加入AI实验室",
     "category": "Everyday AI",
-    "score": 41.5,
+    "score": 36.8,
     "published_at": "2026-11-29T14:27:27+00:00",
     "sources": [
      {
@@ -1924,51 +2571,6 @@
      }
     ],
     "primary_url": "https://www.qbitai.com/2026/11/513767.html"
-   },
-   {
-    "id": "883abc10e567",
-    "title": "机器人也有“三折叠”了！明年量产进家庭",
-    "summary": "",
-    "category": "Everyday AI",
-    "score": 37.6,
-    "published_at": "2026-11-29T04:53:48+00:00",
-    "sources": [
-     {
-      "name": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513654.html"
-     }
-    ],
-    "primary_url": "https://www.qbitai.com/2026/11/513654.html"
-   },
-   {
-    "id": "fcdfcf49488e",
-    "title": "普渡大學生打造防 AI 作弊編輯器 Syntax！不看成品改追蹤打字與游標，已獲美 40 所大專院校採用",
-    "summary": "四名普渡大學學生創立的新創公司 Remora 推出文件編輯器 Syntax，不分析成品文字，而是記錄打字速度、 […]",
-    "category": "Everyday AI",
-    "score": 28.9,
-    "published_at": "2026-11-28T08:00:09+00:00",
-    "sources": [
-     {
-      "name": "科技新報",
-      "url": "https://technews.tw/2026/11/28/purdue-university-students-develop-ai-writing-monitoring-software/"
-     }
-    ],
-    "primary_url": "https://technews.tw/2026/11/28/purdue-university-students-develop-ai-writing-monitoring-software/"
-   },
-   {
-    "id": "fa87eb74c82b",
-    "title": "AI 會安慰人不是天性，研究指聊天機器人的同理心是刻意設計",
-    "summary": "外界常以為，聊天機器人一旦開始安慰人、表現同理心，彷彿就是 AI「天生」如此；但最新分析與相關研究指出，這種帶 […]",
-    "category": "Everyday AI",
-    "score": 26.1,
-    "published_at": "2026-11-28T01:30:54+00:00",
-    "sources": [
-     {
-      "name": "科技新報",
-      "url": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/"
-     }
-    ],
-    "primary_url": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/"
    }
   ],
   "Other": []
@@ -2056,11 +2658,11 @@
   }
  ],
  "stats": {
-  "fetched": 79,
-  "after_dedup": 63,
+  "fetched": 116,
+  "after_dedup": 92,
   "sources_ok": 20,
   "sources_failed": 0,
   "failed_sources": {},
-  "duration_s": 2.2
+  "duration_s": 2.9
  }
 }

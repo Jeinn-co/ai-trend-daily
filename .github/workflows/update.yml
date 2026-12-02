@@ -9,7 +9,7 @@ on:
     paths: [index.html, favicon.svg, package.json]
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -27,21 +27,41 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt
+      - if: github.event_name != 'push'
+        run: pip install -r requirements.txt
+
+      - name: Keep the live data as a baseline
+        run: |
+          python - <<'PY'
+          import json, urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+
+          base = "https://jeinn-co.github.io/ai-trend-daily/data"
+          data_dir = Path("data")
+          archive_dir = data_dir / "archive"
+          archive_dir.mkdir(parents=True, exist_ok=True)
+
+          def fetch(rel: str, dest: Path) -> bool:
+              try:
+                  with urllib.request.urlopen(f"{base}/{rel}", timeout=20) as r:
+                      dest.write_bytes(r.read())
+                  return True
+              except Exception:
+                  return False
+
+          fetch("latest.json", data_dir / "latest.json")
+          if fetch("archive/index.json", archive_dir / "index.json"):
+              editions = json.loads((archive_dir / "index.json").read_text(encoding="utf-8"))
+              missing = [e for e in editions if not (archive_dir / f"{e}.json").exists()]
+              with ThreadPoolExecutor(max_workers=8) as pool:
+                  list(pool.map(lambda e: fetch(f"archive/{e}.json", archive_dir / f"{e}.json"), missing))
+          PY
 
       # a failed run exits non-zero before writing anything, so the last published data stays live
       - name: Fetch and rank
         if: github.event_name != 'push'
         run: python scripts/run_local.py
-
-      - name: Commit the new snapshot
-        if: github.event_name != 'push'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "data: update $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
 
       - name: Assemble the site
         run: |

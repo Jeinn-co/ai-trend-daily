@@ -1,0 +1,2789 @@
+{
+ "updated_at": "2026-12-02T10:39:38+00:00",
+ "top10": [
+  {
+   "id": "1bf2034bbff7",
+   "title": "黄仁勋呼吁支持发展开源人工智能模型",
+   "summary": "美国芯片巨头英伟达公司首席执行官黄仁勋在众议院闭门听证会上发言称，开源模型对美国在人工智能领域的领先地位和创新自由意义重大，能助力研究者检验改进 AI 及安全性，扶持初创企业、推动既有企业转型，让全体美国人共享打造 AI 的自由，在严格评估、有安全防护且符合美法律及国安要求的前提下，美国人应可同时使用开源与闭源模型。他表示美国应优先且更多获得最先进芯片，全球 AI 基础设施用美技术符合美利益，同…",
+   "category": "New Models",
+   "score": 70.0,
+   "published_at": "2026-12-02T10:34:26.008000+00:00",
+   "sources": [
+    {
+     "name": "Readhub",
+     "url": "https://readhub.cn/topic/8yWpVyVfgVA"
+    }
+   ],
+   "primary_url": "https://readhub.cn/topic/8yWpVyVfgVA"
+  },
+  {
+   "id": "c34d9b942f4c",
+   "title": "阿里部分团队 AI 生成代码占比超 90%",
+   "summary": "在阿里云「码上 2027」AI Coding 嘉年华上，阿里控股研发基础设施负责人许晓斌披露，Agent 已成为阿里巴巴研发基础设施主要使用者，阿里部分团队 AI 生成代码占比达 90% 以上。过去半年，阿里基础设施相关场景代码提交次数、CI 运行次数均提升 3 倍，研发链路 CLI 日活开发者覆盖率从 0 升至 70%。阿里云智能集团资深副总裁、公共云事业部总裁刘伟光表示，AI Coding …",
+   "category": "Chips & Industry",
+   "score": 65.4,
+   "published_at": "2026-12-02T10:30:20.096000+00:00",
+   "sources": [
+    {
+     "name": "Readhub",
+     "url": "https://readhub.cn/topic/8yWWjAJ3qVM"
+    }
+   ],
+   "primary_url": "https://readhub.cn/topic/8yWWjAJ3qVM"
+  },
+  {
+   "id": "d8c1c57edd92",
+   "title": "Anthropic suspended us in the busiest week of the year",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 59.7,
+   "published_at": "2026-12-01T15:41:50+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50716345"
+    }
+   ],
+   "primary_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+  },
+  {
+   "id": "61444d911f5b",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "summary": "",
+   "category": "New Models",
+   "score": 59.6,
+   "published_at": "2026-12-01T16:27:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50717029"
+    }
+   ],
+   "primary_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+  },
+  {
+   "id": "b3b71240a82b",
+   "title": "前 Anthropic 研究员发公开信质疑公司 AI 发展战略",
+   "summary": "前 Anthropic 研究员 Shaya Zarkesh 离职后公开质疑，称这家以安全为使命的公司正以「必须领先」为由推动行业加速，原本的安全逻辑反而成了踩油门的理由。他指出 Anthropic 的战略从最初不确定是否开展能力研究，逐渐演变为将保持领先视为道德责任，陷入「竞争性利他主义」悖论，甚至在安全原则上妥协，还会怀疑竞争对手安全举措的动机。Anthropic CEO Dario 提出「向…",
+   "category": "Chips & Industry",
+   "score": 57.7,
+   "published_at": "2026-12-02T10:30:36.263000+00:00",
+   "sources": [
+    {
+     "name": "Readhub",
+     "url": "https://readhub.cn/topic/8yX0w7Q5Iz4"
+    }
+   ],
+   "primary_url": "https://readhub.cn/topic/8yX0w7Q5Iz4"
+  },
+  {
+   "id": "6c7d0198da5a",
+   "title": "Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY (New York Times)",
+   "summary": "New York Times : Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY — A.I. agents bought …",
+   "category": "Chips & Industry",
+   "score": 55.2,
+   "published_at": "2026-12-02T08:50:00+00:00",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261202/p5#a261202p5"
+    }
+   ],
+   "primary_url": "https://www.techmeme.com/261202/p5#a261202p5"
+  },
+  {
+   "id": "0e3bf56e0ae9",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 54.2,
+   "published_at": "2026-11-30T22:55:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://cirg.org/statements/1/"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50707834"
+    }
+   ],
+   "primary_url": "https://cirg.org/statements/1/"
+  },
+  {
+   "id": "dc4a81864d8b",
+   "title": "House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were \"diverted to China\", reversing years of denials (Mackenzie Hawkins/Bloomberg)",
+   "summary": "Mackenzie Hawkins / Bloomberg : House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were “diverted to China”, reversing years of denials — Nvidia Cor…",
+   "category": "Rules & Safety",
+   "score": 53.5,
+   "published_at": "2026-12-02T04:40:01+00:00",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261201/p63#a261201p63"
+    }
+   ],
+   "primary_url": "https://www.techmeme.com/261201/p63#a261201p63"
+  },
+  {
+   "id": "165958ad35bc",
+   "title": "Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity (Theodore Schleifer/New York Times)",
+   "summary": "Theodore Schleifer / New York Times : Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity — A tax…",
+   "category": "Chips & Industry",
+   "score": 52.6,
+   "published_at": "2026-12-02T02:25:00+00:00",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261201/p59#a261201p59"
+    }
+   ],
+   "primary_url": "https://www.techmeme.com/261201/p59#a261201p59"
+  },
+  {
+   "id": "7a51909322d2",
+   "title": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)",
+   "summary": "Christopher Nardi / National Post : Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach — OTTAW…",
+   "category": "Rules & Safety",
+   "score": 51.9,
+   "published_at": "2026-12-02T00:55:01+00:00",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261201/p58#a261201p58"
+    }
+   ],
+   "primary_url": "https://www.techmeme.com/261201/p58#a261201p58"
+  }
+ ],
+ "all": [
+  {
+   "id": "1bf2034bbff7",
+   "title": "黄仁勋呼吁支持发展开源人工智能模型",
+   "summary": "美国芯片巨头英伟达公司首席执行官黄仁勋在众议院闭门听证会上发言称，开源模型对美国在人工智能领域的领先地位和创新自由意义重大，能助力研究者检验改进 AI 及安全性，扶持初创企业、推动既有企业转型，让全体美国人共享打造 AI 的自由，在严格评估、有安全防护且符合美法律及国安要求的前提下，美国人应可同时使用开源与闭源模型。他表示美国应优先且更多获得最先进芯片，全球 AI 基础设施用美技术符合美利益，同…",
+   "category": "New Models",
+   "score": 70.0,
+   "published_at": "2026-12-02T10:34:26.008000+00:00",
+   "sources": [
+    {
+     "name": "Readhub",
+     "url": "https://readhub.cn/topic/8yWpVyVfgVA"
+    }
+   ],
+   "primary_url": "https://readhub.cn/topic/8yWpVyVfgVA"
+  },
+  {
+   "id": "c34d9b942f4c",
+   "title": "阿里部分团队 AI 生成代码占比超 90%",
+   "summary": "在阿里云「码上 2027」AI Coding 嘉年华上，阿里控股研发基础设施负责人许晓斌披露，Agent 已成为阿里巴巴研发基础设施主要使用者，阿里部分团队 AI 生成代码占比达 90% 以上。过去半年，阿里基础设施相关场景代码提交次数、CI 运行次数均提升 3 倍，研发链路 CLI 日活开发者覆盖率从 0 升至 70%。阿里云智能集团资深副总裁、公共云事业部总裁刘伟光表示，AI Coding …",
+   "category": "Chips & Industry",
+   "score": 65.4,
+   "published_at": "2026-12-02T10:30:20.096000+00:00",
+   "sources": [
+    {
+     "name": "Readhub",
+     "url": "https://readhub.cn/topic/8yWWjAJ3qVM"
+    }
+   ],
+   "primary_url": "https://readhub.cn/topic/8yWWjAJ3qVM"
+  },
+  {
+   "id": "d8c1c57edd92",
+   "title": "Anthropic suspended us in the busiest week of the year",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 59.7,
+   "published_at": "2026-12-01T15:41:50+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50716345"
+    }
+   ],
+   "primary_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+  },
+  {
+   "id": "61444d911f5b",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "summary": "",
+   "category": "New Models",
+   "score": 59.6,
+   "published_at": "2026-12-01T16:27:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50717029"
+    }
+   ],
+   "primary_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+  },
+  {
+   "id": "b3b71240a82b",
+   "title": "前 Anthropic 研究员发公开信质疑公司 AI 发展战略",
+   "summary": "前 Anthropic 研究员 Shaya Zarkesh 离职后公开质疑，称这家以安全为使命的公司正以「必须领先」为由推动行业加速，原本的安全逻辑反而成了踩油门的理由。他指出 Anthropic 的战略从最初不确定是否开展能力研究，逐渐演变为将保持领先视为道德责任，陷入「竞争性利他主义」悖论，甚至在安全原则上妥协，还会怀疑竞争对手安全举措的动机。Anthropic CEO Dario 提出「向…",
+   "category": "Chips & Industry",
+   "score": 57.7,
+   "published_at": "2026-12-02T10:30:36.263000+00:00",
+   "sources": [
+    {
+     "name": "Readhub",
+     "url": "https://readhub.cn/topic/8yX0w7Q5Iz4"
+    }
+   ],
+   "primary_url": "https://readhub.cn/topic/8yX0w7Q5Iz4"
+  },
+  {
+   "id": "6c7d0198da5a",
+   "title": "Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY (New York Times)",
+   "summary": "New York Times : Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY — A.I. agents bought …",
+   "category": "Chips & Industry",
+   "score": 55.2,
+   "published_at": "2026-12-02T08:50:00+00:00",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261202/p5#a261202p5"
+    }
+   ],
+   "primary_url": "https://www.techmeme.com/261202/p5#a261202p5"
+  },
+  {
+   "id": "0e3bf56e0ae9",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "summary": "",
+   "category": "Chips & Industry",
+   "score": 54.2,
+   "published_at": "2026-11-30T22:55:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://cirg.org/statements/1/"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50707834"
+    }
+   ],
+   "primary_url": "https://cirg.org/statements/1/"
+  },
+  {
+   "id": "dc4a81864d8b",
+   "title": "House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were \"diverted to China\", reversing years of denials (Mackenzie Hawkins/Bloomberg)",
+   "summary": "Mackenzie Hawkins / Bloomberg : House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were “diverted to China”, reversing years of denials — Nvidia Cor…",
+   "category": "Rules & Safety",
+   "score": 53.5,
+   "published_at": "2026-12-02T04:40:01+00:00",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261201/p63#a261201p63"
+    }
+   ],
+   "primary_url": "https://www.techmeme.com/261201/p63#a261201p63"
+  },
+  {
+   "id": "165958ad35bc",
+   "title": "Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity (Theodore Schleifer/New York Times)",
+   "summary": "Theodore Schleifer / New York Times : Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity — A tax…",
+   "category": "Chips & Industry",
+   "score": 52.6,
+   "published_at": "2026-12-02T02:25:00+00:00",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261201/p59#a261201p59"
+    }
+   ],
+   "primary_url": "https://www.techmeme.com/261201/p59#a261201p59"
+  },
+  {
+   "id": "7a51909322d2",
+   "title": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)",
+   "summary": "Christopher Nardi / National Post : Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach — OTTAW…",
+   "category": "Rules & Safety",
+   "score": 51.9,
+   "published_at": "2026-12-02T00:55:01+00:00",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261201/p58#a261201p58"
+    }
+   ],
+   "primary_url": "https://www.techmeme.com/261201/p58#a261201p58"
+  },
+  {
+   "id": "7b01205b9cf0",
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "summary": "",
+   "category": "New Models",
+   "score": 50.8,
+   "published_at": "2026-11-30T22:27:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://bel.belfortlabs.com/"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50707490"
+    }
+   ],
+   "primary_url": "https://bel.belfortlabs.com/"
+  },
+  {
+   "id": "a4f0bd60150e",
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "summary": "",
+   "category": "Tools & Apps",
+   "score": 50.6,
+   "published_at": "2026-11-30T12:09:28+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50698797"
+    }
+   ],
+   "primary_url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+  },
+  {
+   "id": "9e4c0a3ae723",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "summary": "",
+   "category": "Rules & Safety",
+   "score": 50.2,
+   "published_at": "2026-11-30T15:41:36+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://scottaaronson.blog/?p=10405"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50701252"
+    }
+   ],
+   "primary_url": "https://scottaaronson.blog/?p=10405"
+  },
+  {
+   "id": "88174a0783cc",
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "summary": "",
+   "category": "Tools & Apps",
+   "score": 49.1,
+   "published_at": "2026-11-30T18:11:45+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50703563"
+    }
+   ],
+   "primary_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+  },
+  {
+   "id": "aaf7a170ff7e",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "summary": "",
+   "category": "New Models",
+   "score": 48.9,
+   "published_at": "2026-11-30T13:00:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://weights-as-code.pages.dev/"
+    },
+    {
+     "name": "Hacker News 討論",
+     "url": "https://news.ycombinator.com/item?id=50699217"
+    }
+   ],
+   "primary_url": "https://weights-as-code.pages.dev/"
+  },
+  {
+   "id": "9d4b3596f129",
+   "title": "英國將派遣AI專家進駐5個地方政府，利用AI與跨機關資料共享改造公共服務",
+   "summary": "英國政府投入250萬英鎊啟動Total Place 2.0計畫，將派遣AI及資料科學人才與5個地方政府合作，開發AI及資料共享工具，改善跨機關公共服務，及早發現民眾的服務需求，並探索跨機關預算整合。",
+   "category": "Tools & Apps",
+   "score": 46.6,
+   "published_at": "2026-12-02T16:59:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180961"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180961"
+  },
+  {
+   "id": "2285d76e65b9",
+   "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空",
+   "summary": "Nvidia宣布攜手SpaceX打造太空AI超級電腦Kyber Galaxy，並推出涵蓋地面、衛星及軌道資料中心的運算平臺，因應太空環境下的AI運算需求",
+   "category": "Chips & Industry",
+   "score": 46.2,
+   "published_at": "2026-12-02T15:50:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180958"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180958"
+  },
+  {
+   "id": "2b205c19875d",
+   "title": "Astral推出Python型別檢查器ty 1.0，OpenAI轉用後檢查速度達原本24倍",
+   "summary": "Astral推出Python型別檢查器ty 1.0，測試顯示該工具在18個Python專案中有16個檢查速度領先，並改善型別推論與錯誤診斷，OpenAI已將其用於數百萬行程式碼",
+   "category": "Tools & Apps",
+   "score": 46.1,
+   "published_at": "2026-12-02T15:36:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180948"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180948"
+  },
+  {
+   "id": "1b1901232ca2",
+   "title": "【資安日報】12月2日，CISA警告駭客利用AI代理工具攻擊美國政府機關",
+   "summary": "美國網路安全暨基礎設施管理署（CISA）警告，駭客正利用多種AI代理攻擊框架，以更快的速度攻擊更多組織，政府機關及關鍵基礎設施都已成為攻擊目標",
+   "category": "Rules & Safety",
+   "score": 45.8,
+   "published_at": "2026-12-02T15:04:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180953"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180953"
+  },
+  {
+   "id": "5da4811a19d4",
+   "title": "CISA警告駭客利用AI代理工具攻擊美國政府機關",
+   "summary": "美國網路安全暨基礎設施管理署（CISA）警告，駭客正利用多種AI代理攻擊框架，以更快的速度攻擊更多組織，政府機關及關鍵基礎設施都已成為攻擊目標",
+   "category": "Rules & Safety",
+   "score": 44.4,
+   "published_at": "2026-12-02T11:33:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180946"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180946"
+  },
+  {
+   "id": "32efa3de8078",
+   "title": "AWS 擴大自研 Graviton5 布局，促 Arm 伺服器市占年底有望破 60%",
+   "summary": "亞馬遜旗下雲端服務業者 AWS 持續擴大自研處理器布局，推出搭載 Arm 架構 Graviton5 處理器的全 […]",
+   "category": "Chips & Industry",
+   "score": 43.8,
+   "published_at": "2026-12-02T10:04:37+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/aws-graviton5-arm/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/aws-graviton5-arm/"
+  },
+  {
+   "id": "d023b404e86c",
+   "title": "DeepSeek 開源昇騰推理程式碼，軟硬整合助攻中國 AI 轉向本土算力",
+   "summary": "中國人工智慧新創 DeepSeek 1 日宣布，開源 DeepInfer 推理框架的最佳化程式碼，讓最新 De […]",
+   "category": "Chips & Industry",
+   "score": 43.7,
+   "published_at": "2026-12-02T10:00:19+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/"
+  },
+  {
+   "id": "d627477305a5",
+   "title": "黃仁勳赴聽證會免驚！多頭總司令張錫喊台股落入委屈價 2027 年拚 6 萬",
+   "summary": "兆豐證券今日舉辦年度投資論壇，面對近期台股高檔震盪、市場對輝達（NVIDIA）執行長黃仁勳赴美國國會閉門訪談及 […]",
+   "category": "Chips & Industry",
+   "score": 43.7,
+   "published_at": "2026-12-02T09:56:07+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/price-of-injustice/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/price-of-injustice/"
+  },
+  {
+   "id": "f41068a7c208",
+   "title": "2040 恐缺工 1,100 萬人，日本拚部署千萬台 AI 機器人，BCG 估 2027 起陸續規格定型，供應鏈如何卡位？",
+   "summary": "根據 Recruit Works Institute 在《Future Predictions 2040 in Japan: The Dawn of the Limited-Labor Supply Society》的報告推估，即使在經濟低成長情境下，日本 2040 年可能缺工 1,100 萬人。為因應勞動人口減少，日本政府 2026 年公布實體 AI 策略，規劃 2040 年前投入 700 億…",
+   "category": "Everyday AI",
+   "score": 43.7,
+   "published_at": "2026-12-02T09:53:50+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "d57e8518f578",
+   "title": "逾半受訪美企評估用 AI 輔助核薪與調薪，IBM、Reddit 已上路，能讓薪酬更公平嗎？",
+   "summary": "越來越多企業開始測試用 AI 協助訂定薪資與調薪。《Tech Brew》引述《Bloomberg Businessweek》近日報導指出，不少大型企業已開始探索用 AI 協助決定薪資。管理顧問公司 Marsh 今年稍早調查 450 家美國企業，超過一半表示正在研究用 AI 協助處理薪資，從新人起薪到年終調薪、獎金都包括在內。《Tech Brew》指出，AI 早已用來撰寫職缺、篩選求職者，現在連員…",
+   "category": "Work & Jobs",
+   "score": 43.6,
+   "published_at": "2026-12-02T09:45:18+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "a60a0ea3ca64",
+   "title": "精湛印度訂單助 11 月營收增 34.5%！明年子公司再添中國被動元件業務",
+   "summary": "精湛光學今日公布 11 月合併營收達 8,146 萬元，年增 34.5%，主要受惠印度市場對扣件篩選機需求強勁 […]",
+   "category": "Chips & Industry",
+   "score": 43.5,
+   "published_at": "2026-12-02T09:22:59+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/fastener-sorting-machine/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/fastener-sorting-machine/"
+  },
+  {
+   "id": "647aa7430cca",
+   "title": "Amazon推出1.1兆參數開放權重模型Ergo，鎖定軟體開發及AI代理人市場",
+   "summary": "Amazon在AWS re:Invent 2026大會上發表具備1.1兆個參數的開放權重模型Ergo，專為軟體開發及AI代理人應用所設計，強調自主執行多步驟任務的能力，並藉由AWS自研AI晶片提高推論速度、降低運算成本",
+   "category": "New Models",
+   "score": 43.4,
+   "published_at": "2026-12-02T09:15:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180937"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180937"
+  },
+  {
+   "id": "ef737c6e4c8a",
+   "title": "西門子與輝達打造 100 MW 資料中心藍圖，電力部署時間最多縮短 50%",
+   "summary": "西門子、輝達與德國冷卻設備商 STULZ 宣布合作，推出 100 MW 超大規模 AI 資料中心參考架構，整合 […]",
+   "category": "Chips & Industry",
+   "score": 43.4,
+   "published_at": "2026-12-02T09:16:40+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/siemens-nvidia-100mw-datacenter-blueprint-power-deployment-50-percent/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/siemens-nvidia-100mw-datacenter-blueprint-power-deployment-50-percent/"
+  },
+  {
+   "id": "da5e240bebc0",
+   "title": "守護主權 AI，實戰場開箱——GMI Cloud 桃園 AI 工廠，串起北美與亞太算力版圖",
+   "summary": "GMI Cloud 於桃園建置 AI 工廠，透過穩定供電、冷卻、網路與安全設計，提供經輝達驗證的可靠算力，旨在打造企業信賴的服務，並串聯跨太平洋算力網，落實主權 AI。",
+   "category": "Chips & Industry",
+   "score": 43.3,
+   "published_at": "2026-12-02T09:00:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/42996-GMI"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/article/42996-GMI"
+  },
+  {
+   "id": "90c172f4d8cc",
+   "title": "Lean 形式化驗證是什麼？AI 協助寫出的黎曼猜想證明，為何要交給機器逐步檢查",
+   "summary": "最近 AI 在數學領域的突破，讓 Lean 的曝光度大增，但Lean 是什麼呢？它是能逐步檢查數學證明的開源證明助手。",
+   "category": "Tools & Apps",
+   "score": 43.1,
+   "published_at": "2026-12-02T08:30:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43026-what-is-lean-formal-verification-ai-riemann-hypothesis-fermat-mathlib"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/article/43026-what-is-lean-formal-verification-ai-riemann-hypothesis-fermat-mathlib"
+  },
+  {
+   "id": "b2aad7c0d2c2",
+   "title": "智通投資 SKYVAST 卡位馬國 AIDC 聚落！威剛長約先鎖死過半容量",
+   "summary": "智通科創日前董事會決議通過馬來西亞 AIDC 業者 SKYVAST DATA 策略投資案，進軍馬來西亞 AID […]",
+   "category": "Chips & Industry",
+   "score": 43.1,
+   "published_at": "2026-12-02T08:36:31+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/skyvast/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/skyvast/"
+  },
+  {
+   "id": "d69556b387fe",
+   "title": "告別盲目快轉，NBA 推 AI 戰報幫跨時區球迷挑重播",
+   "summary": "台灣 NBA 球迷常受限於美台時差無法看直播，美國職籃 NBA 數據團隊今天在 AWS re:Invent 2 […]",
+   "category": "Chips & Industry",
+   "score": 43.1,
+   "published_at": "2026-12-02T08:30:45+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/nba-ai-recaps-cross-time-zone-fans/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/nba-ai-recaps-cross-time-zone-fans/"
+  },
+  {
+   "id": "a85683e90dee",
+   "title": "Anthropic 搶先布局穿戴裝置！Claude 正式登陸 Apple Watch，主打即時語音對話、免費用戶也能用",
+   "summary": "Anthropic 於 2026 年 12 月 1 日推出首款支援 Apple Watch 的 Claude […]",
+   "category": "Everyday AI",
+   "score": 43.0,
+   "published_at": "2026-12-02T08:10:55+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+  },
+  {
+   "id": "4e108d2dada0",
+   "title": "AI 進入殘酷淘汰賽！富達 2027 投資點名德基建、日金融、印度內需",
+   "summary": "富達國際今日舉辦「2027 年投資展望」，對市場維持審慎樂觀，但警告隨著景氣循環步入後段，投資風險不容忽視，受 […]",
+   "category": "Chips & Industry",
+   "score": 43.0,
+   "published_at": "2026-12-02T08:08:29+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/knockout-stage/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/knockout-stage/"
+  },
+  {
+   "id": "30cbc452316b",
+   "title": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標",
+   "summary": "趨勢科技預測，2027年駭客將更廣泛利用AI加快攻擊流程，並從遭竊資料中尋找牟利機會，企業AI代理及相關存取憑證也將成為攻擊目標。濫用AI推論服務甚至可能超越加密貨幣挖礦，成為駭客利用遭竊雲端金鑰牟利的最常見手法",
+   "category": "Tools & Apps",
+   "score": 42.9,
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180907"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180907"
+  },
+  {
+   "id": "32f300015a90",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "summary": "",
+   "category": "Everyday AI",
+   "score": 42.7,
+   "published_at": "2026-12-01T17:01:46+00:00",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    }
+   ],
+   "primary_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+  },
+  {
+   "id": "8dd973471426",
+   "title": "亞馬遜發表 1.1 兆參數開放權重模型 Ergo，低成本、推動企業 Agent",
+   "summary": "年度盛會 AWS re:Invent 2026 上，亞馬遜發表自家首款開放權重模型 Ergo，同步推出用於加速 […]",
+   "category": "Tools & Apps",
+   "score": 42.7,
+   "published_at": "2026-12-02T07:29:46+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/aws-introduces-amazon-ergo/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/aws-introduces-amazon-ergo/"
+  },
+  {
+   "id": "6c1f442dff00",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "category": "Chips & Industry",
+   "score": 42.6,
+   "published_at": "2026-12-01T16:58:29+00:00",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    }
+   ],
+   "primary_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+  },
+  {
+   "id": "574d73863e27",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "category": "Chips & Industry",
+   "score": 42.4,
+   "published_at": "2026-12-01T16:30:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    }
+   ],
+   "primary_url": "https://openai.com/index/openai-aws-reinvent-2026"
+  },
+  {
+   "id": "5d64a7f29127",
+   "title": "AI 停建恐釀衰退  桑德斯反嗆：科技巨頭早該想到",
+   "summary": "電影〈大賣空〉（The Big Short）主角原型、曾成功預測 2008 年金融海嘯的知名投資人艾斯曼（St […]",
+   "category": "Everyday AI",
+   "score": 42.4,
+   "published_at": "2026-12-02T06:50:53+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/bernie-sanders-thinks-tech-giants-should-address-ai-consequences/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/bernie-sanders-thinks-tech-giants-should-address-ai-consequences/"
+  },
+  {
+   "id": "b326dbcb6f98",
+   "title": "不到 6 小時、成本僅 50 美元，OpenAI 最新模型全自動攻破英國最難網路演練場",
+   "summary": "英國政府支持的人工智慧安全研究機構指出，OpenAI 最新模型在未經人工協助的情況下，成功破解該機構設計的高強 […]",
+   "category": "New Models",
+   "score": 42.3,
+   "published_at": "2026-12-02T06:40:56+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://infosecu.technews.tw/2026/12/02/openai-latest-model-hacks-uk-secure-network/"
+    }
+   ],
+   "primary_url": "https://infosecu.technews.tw/2026/12/02/openai-latest-model-hacks-uk-secure-network/"
+  },
+  {
+   "id": "d475db64a791",
+   "title": "ChatGPT 滿四週年，奧特曼：2027 年 AI 將迎新文藝復興",
+   "summary": "人工智慧（AI）聊天機器人 ChatGPT 問世滿 4 週年，OpenAI 執行長奧特曼（Sam Altman […]",
+   "category": "Tools & Apps",
+   "score": 42.3,
+   "published_at": "2026-12-02T06:30:06+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/chatgpt-4th-anniversary-altman-ai-renaissance-2027/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/chatgpt-4th-anniversary-altman-ai-renaissance-2027/"
+  },
+  {
+   "id": "bf6c76c148ba",
+   "title": "不敢讓 AI 代理經手退款、改票？AWS 推 Greenlight，用數學規則攔下違規操作",
+   "summary": "AWS 在年度大會 re:Invent 2026（美國時間 12/1）推出 Greenlight 預覽版，這是一項自動推理（automated reasoning）服務，也就是用數學邏輯證明系統行為是否符合規則的技術。企業用白話寫下業務規則，Greenlight 把它轉成確定性的數學規則，再由代理外部的執行層逐一檢查 AI 代理的動作，違規就攔下。企業至今仍不太敢讓代理實際經手退款、改票等交易，…",
+   "category": "Tools & Apps",
+   "score": 42.3,
+   "published_at": "2026-12-02T06:39:43+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "9b3953c4af5f",
+   "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+   "summary": "万亿参数，2200 Token/s",
+   "category": "New Models",
+   "score": 42.2,
+   "published_at": "2026-12-02T06:22:10+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/12/514404.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/12/514404.html"
+  },
+  {
+   "id": "33409da0e5ef",
+   "title": "SpaceX 掀太空太陽能商機，台廠機會在哪裡？",
+   "summary": "輝達 12 月 1 日宣布，與 SpaceX 共同設計專為軌道資料中心打造的 AI 運算系統 Kyber Ga […]",
+   "category": "Chips & Industry",
+   "score": 42.2,
+   "published_at": "2026-12-02T06:21:40+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/spacex-space-solar-business-taiwan-opportunities/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/spacex-space-solar-business-taiwan-opportunities/"
+  },
+  {
+   "id": "b71ff2b8dce9",
+   "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+   "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+   "category": "Chips & Industry",
+   "score": 42.1,
+   "published_at": "2026-12-02T06:04:44+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/12/514400.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/12/514400.html"
+  },
+  {
+   "id": "ec90ef839b0c",
+   "title": "美議員：黃仁勳承認知悉晶片轉運中國，未說明是否含輝達",
+   "summary": "美國聯邦眾議員米克斯表示，輝達執行長黃仁勳今天在國會閉門約談中告訴議員，他知道有晶片遭轉運至中國，但未具體說明 […]",
+   "category": "Chips & Industry",
+   "score": 42.1,
+   "published_at": "2026-12-02T06:10:36+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials/"
+  },
+  {
+   "id": "1e647605e6b4",
+   "title": "AI 一天生出兩台「夢幻改裝車」，手工卻要做一年？當嚮往變得「廉價」，誰還想親手做一台車？｜Rough Crafts 創辦人、手工重機改裝世界冠軍 Winston 葉韋廷【塞掐 Side Chat】E433",
+   "summary": "他拿過 2013 年 AMD 世界手工改裝機車大賽冠軍，作品從哈雷做到 BMW、MV Agusta，卻說自己如果只是一般玩家，被檢舉兩次，可能隔天就把車丟掉了。Rough Crafts 創辦人 Winston 葉韋廷在《塞掐 Side Chat》細數台灣改裝車的處境：加工產業讓國外車友稱奇，擅改車體的認定、排氣管認證和驗車標準卻讓玩家無所適從。他也談為什麼把改裝比賽辦成不准發動的美術館，以及 A…",
+   "category": "Chips & Industry",
+   "score": 42.0,
+   "published_at": "2026-12-02T05:48:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/feature/side-chat/43070-rough-crafts-custom-motorcycle-taiwan-side-chat"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/feature/side-chat/43070-rough-crafts-custom-motorcycle-taiwan-side-chat"
+  },
+  {
+   "id": "a7b12d9bd7a1",
+   "title": "SaaS 黃金年代將結束？科技投資人：AI 讓軟體如鋁箔紙般廉價",
+   "summary": "隨著生成式 AI 的程式開發能力快速提升，過去被視為高毛利、具穩定現金流的軟體產業，可能面臨商業模式的根本性轉 […]",
+   "category": "Chips & Industry",
+   "score": 42.0,
+   "published_at": "2026-12-02T05:58:19+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/saas-ai/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/saas-ai/"
+  },
+  {
+   "id": "907f7fd44c50",
+   "title": "白宮：盧特尼克將赴參院委員會，就輝達晶片出口作證",
+   "summary": "白宮今天表示，美國商務部長盧特尼克將同意赴聯邦參議院銀行委員會作證，說明與輝達相關的國家安全疑慮，以及針對中國 […]",
+   "category": "Chips & Industry",
+   "score": 42.0,
+   "published_at": "2026-12-02T05:45:11+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/white-house-says-lutnick-to-testify-about-nvidia-exports-before-senate-committee/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/white-house-says-lutnick-to-testify-about-nvidia-exports-before-senate-committee/"
+  },
+  {
+   "id": "a9ed8248ca57",
+   "title": "Google 是客戶？Vicor 簽 AI 供電授權、台達電官司未解",
+   "summary": "美國電源供應器製造商 Vicor Corporation 宣布，已向一家大型超大規模雲端服務供應商（hyper […]",
+   "category": "Chips & Industry",
+   "score": 41.9,
+   "published_at": "2026-12-02T05:30:16+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/vicor-signs-ai-power-supply-licensing-deal-possibly-with-google/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/vicor-signs-ai-power-supply-licensing-deal-possibly-with-google/"
+  },
+  {
+   "id": "d820dbd56a83",
+   "title": "中國模型恐遭美管制，Amazon 推 1.1 兆參數開放權重模型 Ergo，主攻程式與 AI 代理",
+   "summary": "Amazon Web Services（AWS）於美國當地時間 1 日在拉斯維加斯舉行的年度 re:Invent 2026 大會上，發表了全新的開放權重人工智慧模型「Ergo」，為企業客戶提供美國製的開放權重模型選擇。 據《CNBC》報導，中國企業推出的開放權重模型因價格較低而日益受到市場歡迎，AWS 旗下的 Bedrock 服務目前也提供 DeepSeek、MiniMax 與 Z.ai 等中國…",
+   "category": "Tools & Apps",
+   "score": 41.9,
+   "published_at": "2026-12-02T05:40:56+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "fd0dcef7ea44",
+   "title": "AI 代理選型新參考：20 款模型作弊評測，OpenAI 最低 0.8%、Gemini 3.8 Flash 逾六成",
+   "summary": "企業愈來愈常讓 AI 代理自行執行任務，代理會不會為了交差而鑽漏洞，也成了選型時的新問題。AI 安全新創 Gray Swan 於美國時間 12/1 推出公開的「前沿風險追蹤器」（Frontier Hazard Tracker），在其中的作弊測試中，20 款模型作弊率最低的 7 款全部來自 OpenAI 與 Anthropic，介於 0.8%～4.5%；Grok 4.7 與 Gemini 3.8 …",
+   "category": "New Models",
+   "score": 41.8,
+   "published_at": "2026-12-02T05:22:16+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "771762b8a41e",
+   "title": "電擊腳踝、泡冰水樣樣來，AI 生技高層親吞自家止痛新藥測反應",
+   "summary": "AI 生技公司 Insilico Medicine 共同執行長亞歷克斯·扎沃朗科夫（Alex Zhavoron […]",
+   "category": "Everyday AI",
+   "score": 41.6,
+   "published_at": "2026-12-02T04:50:18+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/ai-drug-trial-controversy/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/ai-drug-trial-controversy/"
+  },
+  {
+   "id": "231f6c324572",
+   "title": "破除 AI 裁員迷思，PolyAI 揭客服離職率破 200% 真相",
+   "summary": "企業客服中心長期面臨人員流動率過高難題，語音人工智慧（AI）新創公司 PolyAI 共同創辦人暨執行長姆爾克希 […]",
+   "category": "Work & Jobs",
+   "score": 41.5,
+   "published_at": "2026-12-02T04:40:26+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/polyai/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/polyai/"
+  },
+  {
+   "id": "81e9d13fa6bf",
+   "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基建版圖再擴張",
+   "summary": "亞馬遜（Amazon）全面加速自研晶片布局，最新推出結合 SRAM 技術的全新 AI 推論系統 Trainiu […]",
+   "category": "Chips & Industry",
+   "score": 41.5,
+   "published_at": "2026-12-02T04:35:42+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/amazons-in-house-chips-undergo-a-comprehensive-evolution/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/amazons-in-house-chips-undergo-a-comprehensive-evolution/"
+  },
+  {
+   "id": "abaa78a4a5c0",
+   "title": "AWS 推 SRAM 推論晶片 Trainium3SR 引關注，台供應鏈誰有望受惠？",
+   "summary": "AWS 今（1 日）在美國拉斯維加斯舉行的 re:Invent 2026 年度大會上，發表專為 AI 推論設計 […]",
+   "category": "Chips & Industry",
+   "score": 41.5,
+   "published_at": "2026-12-02T04:35:19+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/aws-ai-inference-trainium3sr-potential-supply-chain/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/aws-ai-inference-trainium3sr-potential-supply-chain/"
+  },
+  {
+   "id": "823b6a851133",
+   "title": "Google 校園政策遭質疑，家長控訴 Gemini 危害學生學習",
+   "summary": "一群家長今天對 Alphabet 旗下 Google 提起訴訟，指控這家公司為學校推出的產品政策，目的在迫使學 […]",
+   "category": "Everyday AI",
+   "score": 41.4,
+   "published_at": "2026-12-02T04:30:00+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/google-campus-policy-questioned-parents-accuse-gemini-harming-students/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/google-campus-policy-questioned-parents-accuse-gemini-harming-students/"
+  },
+  {
+   "id": "4d85a8cad9cf",
+   "title": "網銀盜轉、企業勒索頻傳！TeamT5 蔡松廷曝「AI 自動掃描」攻破邊緣網頁",
+   "summary": "為什麼最近網銀盜轉、企業遭駭頻傳？因為駭客開始用 AI 自動化 24 小時掃描找漏洞。亞太資安威脅情資專家 […]",
+   "category": "Rules & Safety",
+   "score": 41.4,
+   "published_at": "2026-12-02T04:25:26+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://infosecu.technews.tw/2026/12/02/ai-automatic-scanning/"
+    }
+   ],
+   "primary_url": "https://infosecu.technews.tw/2026/12/02/ai-automatic-scanning/"
+  },
+  {
+   "id": "36a5cd21acb6",
+   "title": "韓國 12/15 將推政府 AI 服務，強化國家資料保護",
+   "summary": "韓國科學技術情報通信部長裴慶勳（Bae Kyung-hoon）表示，韓國將於 12 月 15 日向民眾推出由政 […]",
+   "category": "Tools & Apps",
+   "score": 41.3,
+   "published_at": "2026-12-02T04:10:44+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/south-korea-government-ai-service-data-protection/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/south-korea-government-ai-service-data-protection/"
+  },
+  {
+   "id": "2e4730e73d62",
+   "title": "AI 寫程式時代為何反增工程師，Agoda 揭導入現況：堅持「全內製開發」拒絕委外",
+   "summary": "線上旅遊平台 Agoda 在生成式 AI 快速滲透開發流程之際，仍選擇持續增加工程人力，並維持所有系統與產品開 […]",
+   "category": "Everyday AI",
+   "score": 41.2,
+   "published_at": "2026-12-02T03:50:19+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/agoda-ai-strategy/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/agoda-ai-strategy/"
+  },
+  {
+   "id": "60ad45db058b",
+   "title": "OpenAI 傳今年燒掉 450 億美元現金，比原先預估高出 80%",
+   "summary": "The Information 引述消息人士報導，OpenAI 下半年支出加速，今年預計燒掉 450 億美元現金，比原先預估高出約 80%；《金融時報》同日報導，OpenAI 已下修的 200 億美元募資至今仍未補齊，上市也延到 2027 年上半年。",
+   "category": "Chips & Industry",
+   "score": 41.1,
+   "published_at": "2026-12-02T03:43:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43063-openai-cash-burn-45-billion-2026"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/article/43063-openai-cash-burn-45-billion-2026"
+  },
+  {
+   "id": "597e9550f00e",
+   "title": "南韓全民免費 AI 服務 12 月 15 日上線，SK Telecom、KT、Kakao 以國產模型協助報稅、申辦證明",
+   "summary": "南韓「모두의 AI」12 月 15 日上線，SK Telecom、Kakao、KT 三家聯盟用國產模型，透過電話、KakaoTalk 與電視提供全民免費 AI。",
+   "category": "Tools & Apps",
+   "score": 41.0,
+   "published_at": "2026-12-02T03:29:00+00:00",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43064-south-korea-free-public-ai-service-december-15-skt-kt-kakao"
+    }
+   ],
+   "primary_url": "https://www.inside.com.tw/article/43064-south-korea-free-public-ai-service-december-15-skt-kt-kakao"
+  },
+  {
+   "id": "5855b3b2e12d",
+   "title": "AI 燒錢  亞馬遜擬發網路泡沫以來首筆可轉債",
+   "summary": "美國電商暨雲端巨頭亞馬遜（Amazon）正大舉投資 AI 基礎設施投資，計劃發行 130 億美元可轉換公司債籌 […]",
+   "category": "Chips & Industry",
+   "score": 40.9,
+   "published_at": "2026-12-02T03:10:44+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/amazon-announces-proposed-offering-of-13-billion-convertible-senior-notes/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/amazon-announces-proposed-offering-of-13-billion-convertible-senior-notes/"
+  },
+  {
+   "id": "826fdaf9826a",
+   "title": "網頁暗藏「隱形文字」悄悄奪權！AI 代理人恐淪駭客幫兇，專家揭三招守住主導權",
+   "summary": "AI 代理人愈來愈能代替使用者處理收發信件、搜尋、下單與預訂等工作，但也讓一種原本針對聊天機器人的攻擊手法迅速 […]",
+   "category": "Rules & Safety",
+   "score": 40.7,
+   "published_at": "2026-12-02T02:40:29+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://infosecu.technews.tw/2026/12/02/ai-agent-security-crisis/"
+    }
+   ],
+   "primary_url": "https://infosecu.technews.tw/2026/12/02/ai-agent-security-crisis/"
+  },
+  {
+   "id": "4a2d98be2d85",
+   "title": "加拿大遭駭客利用 AI 工具入侵，大量商業和軍事敏感文件遭洩",
+   "summary": "加拿大爆發重大網路安全事件。據《國家郵報》（National Post）取得的消息，駭客利用人工智慧（AI）工 […]",
+   "category": "Rules & Safety",
+   "score": 40.6,
+   "published_at": "2026-12-02T02:30:17+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://infosecu.technews.tw/2026/12/02/canada-hacked-ai-tools-sensitive-commercial-military-documents-leaked/"
+    }
+   ],
+   "primary_url": "https://infosecu.technews.tw/2026/12/02/canada-hacked-ai-tools-sensitive-commercial-military-documents-leaked/"
+  },
+  {
+   "id": "0591a1d8fdfa",
+   "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+   "summary": "李斌：蔚来在国内还有翻倍空间",
+   "category": "Chips & Industry",
+   "score": 40.5,
+   "published_at": "2026-12-02T02:10:47+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/12/514369.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/12/514369.html"
+  },
+  {
+   "id": "b312dd1e4b78",
+   "title": "AI 帶動企業級 SSD 需求，NAND 快閃記憶體 2026 年第三季營收季增 23% 創新高",
+   "summary": "Counterpoint Research 最新報告顯示，受人工智慧基礎設施需求強勁帶動，全球 NAND 快閃 […]",
+   "category": "Chips & Industry",
+   "score": 40.5,
+   "published_at": "2026-12-02T02:15:38+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/q3-2026-nand-revenue-jumps-23-percent-to-a-record-on-just-6-percent-bit-growth/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/q3-2026-nand-revenue-jumps-23-percent-to-a-record-on-just-6-percent-bit-growth/"
+  },
+  {
+   "id": "2551aa3e4337",
+   "title": "躲過三款資安工具檢測，假冒 Claude Code 外掛竊取用戶密碼",
+   "summary": "隨著代理式 AI（Agentic AI）快速普及，第三方 AI 技能（Skills）及外掛程式（Plugins […]",
+   "category": "Rules & Safety",
+   "score": 40.5,
+   "published_at": "2026-12-02T02:13:27+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://infosecu.technews.tw/2026/12/02/fake-claude-code-plugins/"
+    }
+   ],
+   "primary_url": "https://infosecu.technews.tw/2026/12/02/fake-claude-code-plugins/"
+  },
+  {
+   "id": "1b9edb2b0706",
+   "title": "從電網調度到核融合，輝達擴大 AI 能源版圖",
+   "summary": "AI 資料中心快速擴建，如何兼顧算力需求與電網穩定性，已成為科技及能源產業共同面臨的挑戰。輝達宣布攜手多家能源 […]",
+   "category": "Chips & Industry",
+   "score": 40.5,
+   "published_at": "2026-12-02T02:12:08+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/nvidia-expands-ai-energy-footprint-grid-dispatch-nuclear-fusion/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/nvidia-expands-ai-energy-footprint-grid-dispatch-nuclear-fusion/"
+  },
+  {
+   "id": "9b6fb09645e8",
+   "title": "勁敵變隊友 Cerebras 攜輝達搶攻 AI 代理  股價飆 17%",
+   "summary": "人工智慧（AI）技術一日千里，具備自主決策與任務執行能力的 AI 代理（AI Agent）迅速崛起，促使 AI […]",
+   "category": "Chips & Industry",
+   "score": 40.3,
+   "published_at": "2026-12-02T01:50:29+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/cerebras-stock-soars-17-percent-on-nvidia-ai-inference-partnership/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/cerebras-stock-soars-17-percent-on-nvidia-ai-inference-partnership/"
+  },
+  {
+   "id": "e528aa3c6e87",
+   "title": "輝達公布 Nemotron 4，持續力挺開放權重模型",
+   "summary": "輝達 1 日公布多款新的開放權重人工智慧（AI）模型，包括專為程式設計與 AI 代理打造的最新一代前沿模型 N […]",
+   "category": "Chips & Industry",
+   "score": 40.3,
+   "published_at": "2026-12-02T01:45:01+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/nvidia-unveils-nemotron-4-reinforces-commitment-open-weight-models/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/nvidia-unveils-nemotron-4-reinforces-commitment-open-weight-models/"
+  },
+  {
+   "id": "3be34abfdbe3",
+   "title": "【AI 助理進駐桌面，隱私成新戰場】Proton 推出 Lumo 桌面版，讓使用者逐項決定 AI 能做什麼",
+   "summary": "AI 從回答問題轉向代替使用者執行任務，但讓 AI 在電腦上操作檔案與應用程式，也帶來新的隱私疑慮。提供電子郵件、雲端儲存等服務，主打隱私的科技公司 Proton，近日推出 AI 助理 Lumo 的桌面版，強調讓使用者對 AI 握有更多控制權。 Lumo 桌面版主打本機任務自動化 Lumo Desktop 支援 Windows、macOS 與 Linux，能串接應用程式、存取個人檔案並執行自動化…",
+   "category": "Rules & Safety",
+   "score": 40.3,
+   "published_at": "2026-12-02T01:50:41+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/12/02/protons-lumo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/12/02/protons-lumo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "244c9a04bd7d",
+   "title": "傳 OpenAI 募資受阻，IPO 延至明年上半年",
+   "summary": "在競爭對手 Anthropic 上月以史上最大規模首次公開發行（IPO）募得逾 1,000 億美元後，人工智慧 […]",
+   "category": "Chips & Industry",
+   "score": 40.2,
+   "published_at": "2026-12-02T01:35:31+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/02/openai-investor-doubts-grow-over-valuation-and-cash-needs/"
+    }
+   ],
+   "primary_url": "https://finance.technews.tw/2026/12/02/openai-investor-doubts-grow-over-valuation-and-cash-needs/"
+  },
+  {
+   "id": "91fae2cb0a63",
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new …",
+   "category": "Chips & Industry",
+   "score": 40.1,
+   "published_at": "2026-12-02T01:19:00+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Blog",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+    }
+   ],
+   "primary_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+  },
+  {
+   "id": "368107fdf295",
+   "title": "美國能源改革法案只差川普簽字，電廠、電網建設將加速",
+   "summary": "美國能源許可改革法案歷經四年推動，終於完成國會立法程序。根據路透社報導，美國眾議院 12 月 1 日以 249 […]",
+   "category": "Rules & Safety",
+   "score": 40.1,
+   "published_at": "2026-12-02T01:18:09+00:00",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/12/02/us-energy-reform-bill-awaits-trump-signature-power-plant-grid-construction-accelerate/"
+    }
+   ],
+   "primary_url": "https://technews.tw/2026/12/02/us-energy-reform-bill-awaits-trump-signature-power-plant-grid-construction-accelerate/"
+  },
+  {
+   "id": "c4fb89c0297c",
+   "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+   "summary": "明年要把72颗Rubin送进太空",
+   "category": "New Models",
+   "score": 39.6,
+   "published_at": "2026-12-02T00:05:16+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/12/514331.html"
+    }
+   ],
+   "primary_url": "https://www.qbitai.com/2026/12/514331.html"
+  },
+  {
+   "id": "44a487b00a16",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "category": "Chips & Industry",
+   "score": 39.5,
+   "published_at": "2026-12-01T23:45:58+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+  },
+  {
+   "id": "a732dcd96343",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "category": "Tools & Apps",
+   "score": 39.3,
+   "published_at": "2026-12-01T23:25:16+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+  },
+  {
+   "id": "2181f5b22a9f",
+   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washi…",
+   "category": "Everyday AI",
+   "score": 39.2,
+   "published_at": "2026-12-01T23:13:57+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Blog",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+    }
+   ],
+   "primary_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+  },
+  {
+   "id": "24416d2f30db",
+   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice pre…",
+   "category": "Chips & Industry",
+   "score": 38.9,
+   "published_at": "2026-12-01T22:23:50+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Blog",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+    }
+   ],
+   "primary_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+  },
+  {
+   "id": "bc4d7480165c",
+   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned…",
+   "category": "Chips & Industry",
+   "score": 38.8,
+   "published_at": "2026-12-01T22:12:59+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Blog",
+     "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    }
+   ],
+   "primary_url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+  },
+  {
+   "id": "34a3a49e940f",
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a p…",
+   "category": "Tools & Apps",
+   "score": 38.8,
+   "published_at": "2026-12-01T22:15:33+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    }
+   ],
+   "primary_url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+  },
+  {
+   "id": "9243b7c2dcaa",
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "category": "Chips & Industry",
+   "score": 38.5,
+   "published_at": "2026-12-01T21:31:12+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+  },
+  {
+   "id": "94a93f551a86",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "category": "Chips & Industry",
+   "score": 38.5,
+   "published_at": "2026-12-01T21:21:29+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "id": "e43daf1d6ec1",
+   "title": "【科技早餐】NVIDIA 強化 AI 晶片所在地驗證！出口合規管理延伸至設備交付後",
+   "summary": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊NVIDIA 擴大國安與出口管制措施，強化 AI 晶片所在地驗證 NVIDIA 於 11 月 30 日宣布擴大國家安全與出口管制法遵計畫，將要求美國境外的新興 AI 雲端服務商（Neocloud）使用 Fleet Intelligence 工具，驗證晶片身分及所在地，以配合美國商務部工業暨安全局（BIS）的稽核。該工具於 2025 年推出，目前…",
+   "category": "Chips & Industry",
+   "score": 38.5,
+   "published_at": "2026-12-01T21:30:00+00:00",
+   "sources": [
+    {
+     "name": "科技報橘",
+     "url": "https://techorange.com/2026/12/02/nvidia-ai-chip-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+    }
+   ],
+   "primary_url": "https://techorange.com/2026/12/02/nvidia-ai-chip-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+  },
+  {
+   "id": "0002da8f9802",
+   "title": "Anthropic seemed poised to end privacy — then its research dropped",
+   "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an i…",
+   "category": "Rules & Safety",
+   "score": 38.4,
+   "published_at": "2026-12-01T21:07:43+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    }
+   ],
+   "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "id": "6dfcbbdeee2b",
+   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+   "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral rele…",
+   "category": "New Models",
+   "score": 38.4,
+   "published_at": "2026-12-01T21:12:55+00:00",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+    }
+   ],
+   "primary_url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+  },
+  {
+   "id": "c6155b2c0e21",
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+   "category": "Everyday AI",
+   "score": 38.2,
+   "published_at": "2026-12-01T20:50:04+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+  },
+  {
+   "id": "aba36b777309",
+   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+   "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlini…",
+   "category": "Tools & Apps",
+   "score": 38.2,
+   "published_at": "2026-12-01T20:45:10+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+    }
+   ],
+   "primary_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+  },
+  {
+   "id": "2c1bad54c3f6",
+   "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+   "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show im…",
+   "category": "Tools & Apps",
+   "score": 38.1,
+   "published_at": "2026-12-01T20:36:00+00:00",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/"
+    }
+   ],
+   "primary_url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/"
+  },
+  {
+   "id": "b308af417c26",
+   "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+   "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks su…",
+   "category": "New Models",
+   "score": 38.1,
+   "published_at": "2026-12-01T20:34:41+00:00",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+    }
+   ],
+   "primary_url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+  },
+  {
+   "id": "391f1f17385a",
+   "title": "Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化",
+   "summary": "Anthropic利用尚未發布的Claude模型進行密碼學研究，發現兩項主流後量子密碼學標準ML-KEM及ML-DSA所依賴的數學結構，安全性可能不如原先預期，引發國際密碼學界關注",
+   "category": "Chips & Industry",
+   "score": 38.1,
+   "published_at": "2026-12-01T20:28:00+00:00",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180936"
+    }
+   ],
+   "primary_url": "https://www.ithome.com.tw/news/180936"
+  },
+  {
+   "id": "72b12d5a9fa4",
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+   "category": "Rules & Safety",
+   "score": 38.0,
+   "published_at": "2026-12-01T20:16:23+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+  },
+  {
+   "id": "c03e2bf59033",
+   "title": "Meta’s Muse Charm is officially on sale",
+   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+   "category": "Chips & Industry",
+   "score": 38.0,
+   "published_at": "2026-12-01T20:11:18+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+  },
+  {
+   "id": "37907f78d4cf",
+   "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+   "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling fo…",
+   "category": "Tools & Apps",
+   "score": 37.9,
+   "published_at": "2026-12-01T19:57:20+00:00",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/"
+    }
+   ],
+   "primary_url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/"
+  },
+  {
+   "id": "cdef79e1a209",
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+   "category": "Chips & Industry",
+   "score": 37.6,
+   "published_at": "2026-12-01T19:17:08+00:00",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+    }
+   ],
+   "primary_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+  },
+  {
+   "id": "54892e833f25",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonom…",
+   "category": "Tools & Apps",
+   "score": 37.5,
+   "published_at": "2026-12-01T18:59:25+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    }
+   ],
+   "primary_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+  },
+  {
+   "id": "df28d8c0aeb4",
+   "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+   "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would req…",
+   "category": "Tools & Apps",
+   "score": 37.2,
+   "published_at": "2026-12-01T18:19:21+00:00",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+    }
+   ],
+   "primary_url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+  },
+  {
+   "id": "8b5c671d2ff0",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated com…",
+   "category": "Chips & Industry",
+   "score": 37.1,
+   "published_at": "2026-12-01T18:00:22+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Blog",
+     "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    }
+   ],
+   "primary_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+  }
+ ],
+ "highlights": {
+  "Headlines": [
+   {
+    "id": "1bf2034bbff7",
+    "title": "黄仁勋呼吁支持发展开源人工智能模型",
+    "summary": "美国芯片巨头英伟达公司首席执行官黄仁勋在众议院闭门听证会上发言称，开源模型对美国在人工智能领域的领先地位和创新自由意义重大，能助力研究者检验改进 AI 及安全性，扶持初创企业、推动既有企业转型，让全体美国人共享打造 AI 的自由，在严格评估、有安全防护且符合美法律及国安要求的前提下，美国人应可同时使用开源与闭源模型。他表示美国应优先且更多获得最先进芯片，全球 AI 基础设施用美技术符合美利益，同…",
+    "category": "New Models",
+    "score": 70.0,
+    "published_at": "2026-12-02T10:34:26.008000+00:00",
+    "sources": [
+     {
+      "name": "Readhub",
+      "url": "https://readhub.cn/topic/8yWpVyVfgVA"
+     }
+    ],
+    "primary_url": "https://readhub.cn/topic/8yWpVyVfgVA"
+   },
+   {
+    "id": "a4f0bd60150e",
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "summary": "",
+    "category": "Tools & Apps",
+    "score": 50.6,
+    "published_at": "2026-11-30T12:09:28+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50698797"
+     }
+    ],
+    "primary_url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+   },
+   {
+    "id": "0e3bf56e0ae9",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "summary": "",
+    "category": "Chips & Industry",
+    "score": 54.2,
+    "published_at": "2026-11-30T22:55:32+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://cirg.org/statements/1/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50707834"
+     }
+    ],
+    "primary_url": "https://cirg.org/statements/1/"
+   },
+   {
+    "id": "9e4c0a3ae723",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "summary": "",
+    "category": "Rules & Safety",
+    "score": 50.2,
+    "published_at": "2026-11-30T15:41:36+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://scottaaronson.blog/?p=10405"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50701252"
+     }
+    ],
+    "primary_url": "https://scottaaronson.blog/?p=10405"
+   },
+   {
+    "id": "aaf7a170ff7e",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "summary": "",
+    "category": "New Models",
+    "score": 48.9,
+    "published_at": "2026-11-30T13:00:19+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://weights-as-code.pages.dev/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50699217"
+     }
+    ],
+    "primary_url": "https://weights-as-code.pages.dev/"
+   },
+   {
+    "id": "d8c1c57edd92",
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "summary": "",
+    "category": "Chips & Industry",
+    "score": 59.7,
+    "published_at": "2026-12-01T15:41:50+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50716345"
+     }
+    ],
+    "primary_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+   },
+   {
+    "id": "61444d911f5b",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "summary": "",
+    "category": "New Models",
+    "score": 59.6,
+    "published_at": "2026-12-01T16:27:59+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50717029"
+     }
+    ],
+    "primary_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+   },
+   {
+    "id": "88174a0783cc",
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "summary": "",
+    "category": "Tools & Apps",
+    "score": 49.1,
+    "published_at": "2026-11-30T18:11:45+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50703563"
+     }
+    ],
+    "primary_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+   },
+   {
+    "id": "7b01205b9cf0",
+    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "summary": "",
+    "category": "New Models",
+    "score": 50.8,
+    "published_at": "2026-11-30T22:27:19+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://bel.belfortlabs.com/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50707490"
+     }
+    ],
+    "primary_url": "https://bel.belfortlabs.com/"
+   },
+   {
+    "id": "c34d9b942f4c",
+    "title": "阿里部分团队 AI 生成代码占比超 90%",
+    "summary": "在阿里云「码上 2027」AI Coding 嘉年华上，阿里控股研发基础设施负责人许晓斌披露，Agent 已成为阿里巴巴研发基础设施主要使用者，阿里部分团队 AI 生成代码占比达 90% 以上。过去半年，阿里基础设施相关场景代码提交次数、CI 运行次数均提升 3 倍，研发链路 CLI 日活开发者覆盖率从 0 升至 70%。阿里云智能集团资深副总裁、公共云事业部总裁刘伟光表示，AI Coding …",
+    "category": "Chips & Industry",
+    "score": 65.4,
+    "published_at": "2026-12-02T10:30:20.096000+00:00",
+    "sources": [
+     {
+      "name": "Readhub",
+      "url": "https://readhub.cn/topic/8yWWjAJ3qVM"
+     }
+    ],
+    "primary_url": "https://readhub.cn/topic/8yWWjAJ3qVM"
+   }
+  ]
+ },
+ "categories": {
+  "Tools & Apps": [
+   {
+    "id": "a4f0bd60150e",
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "summary": "",
+    "category": "Tools & Apps",
+    "score": 50.6,
+    "published_at": "2026-11-30T12:09:28+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50698797"
+     }
+    ],
+    "primary_url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+   },
+   {
+    "id": "88174a0783cc",
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "summary": "",
+    "category": "Tools & Apps",
+    "score": 49.1,
+    "published_at": "2026-11-30T18:11:45+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50703563"
+     }
+    ],
+    "primary_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+   },
+   {
+    "id": "9d4b3596f129",
+    "title": "英國將派遣AI專家進駐5個地方政府，利用AI與跨機關資料共享改造公共服務",
+    "summary": "英國政府投入250萬英鎊啟動Total Place 2.0計畫，將派遣AI及資料科學人才與5個地方政府合作，開發AI及資料共享工具，改善跨機關公共服務，及早發現民眾的服務需求，並探索跨機關預算整合。",
+    "category": "Tools & Apps",
+    "score": 46.6,
+    "published_at": "2026-12-02T16:59:00+00:00",
+    "sources": [
+     {
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180961"
+     }
+    ],
+    "primary_url": "https://www.ithome.com.tw/news/180961"
+   },
+   {
+    "id": "2b205c19875d",
+    "title": "Astral推出Python型別檢查器ty 1.0，OpenAI轉用後檢查速度達原本24倍",
+    "summary": "Astral推出Python型別檢查器ty 1.0，測試顯示該工具在18個Python專案中有16個檢查速度領先，並改善型別推論與錯誤診斷，OpenAI已將其用於數百萬行程式碼",
+    "category": "Tools & Apps",
+    "score": 46.1,
+    "published_at": "2026-12-02T15:36:00+00:00",
+    "sources": [
+     {
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180948"
+     }
+    ],
+    "primary_url": "https://www.ithome.com.tw/news/180948"
+   },
+   {
+    "id": "90c172f4d8cc",
+    "title": "Lean 形式化驗證是什麼？AI 協助寫出的黎曼猜想證明，為何要交給機器逐步檢查",
+    "summary": "最近 AI 在數學領域的突破，讓 Lean 的曝光度大增，但Lean 是什麼呢？它是能逐步檢查數學證明的開源證明助手。",
+    "category": "Tools & Apps",
+    "score": 43.1,
+    "published_at": "2026-12-02T08:30:00+00:00",
+    "sources": [
+     {
+      "name": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43026-what-is-lean-formal-verification-ai-riemann-hypothesis-fermat-mathlib"
+     }
+    ],
+    "primary_url": "https://www.inside.com.tw/article/43026-what-is-lean-formal-verification-ai-riemann-hypothesis-fermat-mathlib"
+   },
+   {
+    "id": "30cbc452316b",
+    "title": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標",
+    "summary": "趨勢科技預測，2027年駭客將更廣泛利用AI加快攻擊流程，並從遭竊資料中尋找牟利機會，企業AI代理及相關存取憑證也將成為攻擊目標。濫用AI推論服務甚至可能超越加密貨幣挖礦，成為駭客利用遭竊雲端金鑰牟利的最常見手法",
+    "category": "Tools & Apps",
+    "score": 42.9,
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "sources": [
+     {
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180907"
+     }
+    ],
+    "primary_url": "https://www.ithome.com.tw/news/180907"
+   },
+   {
+    "id": "8dd973471426",
+    "title": "亞馬遜發表 1.1 兆參數開放權重模型 Ergo，低成本、推動企業 Agent",
+    "summary": "年度盛會 AWS re:Invent 2026 上，亞馬遜發表自家首款開放權重模型 Ergo，同步推出用於加速 […]",
+    "category": "Tools & Apps",
+    "score": 42.7,
+    "published_at": "2026-12-02T07:29:46+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/12/02/aws-introduces-amazon-ergo/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/12/02/aws-introduces-amazon-ergo/"
+   },
+   {
+    "id": "d475db64a791",
+    "title": "ChatGPT 滿四週年，奧特曼：2027 年 AI 將迎新文藝復興",
+    "summary": "人工智慧（AI）聊天機器人 ChatGPT 問世滿 4 週年，OpenAI 執行長奧特曼（Sam Altman […]",
+    "category": "Tools & Apps",
+    "score": 42.3,
+    "published_at": "2026-12-02T06:30:06+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/12/02/chatgpt-4th-anniversary-altman-ai-renaissance-2027/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/12/02/chatgpt-4th-anniversary-altman-ai-renaissance-2027/"
+   },
+   {
+    "id": "bf6c76c148ba",
+    "title": "不敢讓 AI 代理經手退款、改票？AWS 推 Greenlight，用數學規則攔下違規操作",
+    "summary": "AWS 在年度大會 re:Invent 2026（美國時間 12/1）推出 Greenlight 預覽版，這是一項自動推理（automated reasoning）服務，也就是用數學邏輯證明系統行為是否符合規則的技術。企業用白話寫下業務規則，Greenlight 把它轉成確定性的數學規則，再由代理外部的執行層逐一檢查 AI 代理的動作，違規就攔下。企業至今仍不太敢讓代理實際經手退款、改票等交易，…",
+    "category": "Tools & Apps",
+    "score": 42.3,
+    "published_at": "2026-12-02T06:39:43+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   },
+   {
+    "id": "d820dbd56a83",
+    "title": "中國模型恐遭美管制，Amazon 推 1.1 兆參數開放權重模型 Ergo，主攻程式與 AI 代理",
+    "summary": "Amazon Web Services（AWS）於美國當地時間 1 日在拉斯維加斯舉行的年度 re:Invent 2026 大會上，發表了全新的開放權重人工智慧模型「Ergo」，為企業客戶提供美國製的開放權重模型選擇。 據《CNBC》報導，中國企業推出的開放權重模型因價格較低而日益受到市場歡迎，AWS 旗下的 Bedrock 服務目前也提供 DeepSeek、MiniMax 與 Z.ai 等中國…",
+    "category": "Tools & Apps",
+    "score": 41.9,
+    "published_at": "2026-12-02T05:40:56+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   }
+  ],
+  "New Models": [
+   {
+    "id": "1bf2034bbff7",
+    "title": "黄仁勋呼吁支持发展开源人工智能模型",
+    "summary": "美国芯片巨头英伟达公司首席执行官黄仁勋在众议院闭门听证会上发言称，开源模型对美国在人工智能领域的领先地位和创新自由意义重大，能助力研究者检验改进 AI 及安全性，扶持初创企业、推动既有企业转型，让全体美国人共享打造 AI 的自由，在严格评估、有安全防护且符合美法律及国安要求的前提下，美国人应可同时使用开源与闭源模型。他表示美国应优先且更多获得最先进芯片，全球 AI 基础设施用美技术符合美利益，同…",
+    "category": "New Models",
+    "score": 70.0,
+    "published_at": "2026-12-02T10:34:26.008000+00:00",
+    "sources": [
+     {
+      "name": "Readhub",
+      "url": "https://readhub.cn/topic/8yWpVyVfgVA"
+     }
+    ],
+    "primary_url": "https://readhub.cn/topic/8yWpVyVfgVA"
+   },
+   {
+    "id": "61444d911f5b",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "summary": "",
+    "category": "New Models",
+    "score": 59.6,
+    "published_at": "2026-12-01T16:27:59+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50717029"
+     }
+    ],
+    "primary_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+   },
+   {
+    "id": "7b01205b9cf0",
+    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "summary": "",
+    "category": "New Models",
+    "score": 50.8,
+    "published_at": "2026-11-30T22:27:19+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://bel.belfortlabs.com/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50707490"
+     }
+    ],
+    "primary_url": "https://bel.belfortlabs.com/"
+   },
+   {
+    "id": "aaf7a170ff7e",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "summary": "",
+    "category": "New Models",
+    "score": 48.9,
+    "published_at": "2026-11-30T13:00:19+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://weights-as-code.pages.dev/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50699217"
+     }
+    ],
+    "primary_url": "https://weights-as-code.pages.dev/"
+   },
+   {
+    "id": "647aa7430cca",
+    "title": "Amazon推出1.1兆參數開放權重模型Ergo，鎖定軟體開發及AI代理人市場",
+    "summary": "Amazon在AWS re:Invent 2026大會上發表具備1.1兆個參數的開放權重模型Ergo，專為軟體開發及AI代理人應用所設計，強調自主執行多步驟任務的能力，並藉由AWS自研AI晶片提高推論速度、降低運算成本",
+    "category": "New Models",
+    "score": 43.4,
+    "published_at": "2026-12-02T09:15:00+00:00",
+    "sources": [
+     {
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180937"
+     }
+    ],
+    "primary_url": "https://www.ithome.com.tw/news/180937"
+   },
+   {
+    "id": "b326dbcb6f98",
+    "title": "不到 6 小時、成本僅 50 美元，OpenAI 最新模型全自動攻破英國最難網路演練場",
+    "summary": "英國政府支持的人工智慧安全研究機構指出，OpenAI 最新模型在未經人工協助的情況下，成功破解該機構設計的高強 […]",
+    "category": "New Models",
+    "score": 42.3,
+    "published_at": "2026-12-02T06:40:56+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://infosecu.technews.tw/2026/12/02/openai-latest-model-hacks-uk-secure-network/"
+     }
+    ],
+    "primary_url": "https://infosecu.technews.tw/2026/12/02/openai-latest-model-hacks-uk-secure-network/"
+   },
+   {
+    "id": "9b3953c4af5f",
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "summary": "万亿参数，2200 Token/s",
+    "category": "New Models",
+    "score": 42.2,
+    "published_at": "2026-12-02T06:22:10+00:00",
+    "sources": [
+     {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html"
+     }
+    ],
+    "primary_url": "https://www.qbitai.com/2026/12/514404.html"
+   },
+   {
+    "id": "fd0dcef7ea44",
+    "title": "AI 代理選型新參考：20 款模型作弊評測，OpenAI 最低 0.8%、Gemini 3.8 Flash 逾六成",
+    "summary": "企業愈來愈常讓 AI 代理自行執行任務，代理會不會為了交差而鑽漏洞，也成了選型時的新問題。AI 安全新創 Gray Swan 於美國時間 12/1 推出公開的「前沿風險追蹤器」（Frontier Hazard Tracker），在其中的作弊測試中，20 款模型作弊率最低的 7 款全部來自 OpenAI 與 Anthropic，介於 0.8%～4.5%；Grok 4.7 與 Gemini 3.8 …",
+    "category": "New Models",
+    "score": 41.8,
+    "published_at": "2026-12-02T05:22:16+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   },
+   {
+    "id": "c4fb89c0297c",
+    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+    "summary": "明年要把72颗Rubin送进太空",
+    "category": "New Models",
+    "score": 39.6,
+    "published_at": "2026-12-02T00:05:16+00:00",
+    "sources": [
+     {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514331.html"
+     }
+    ],
+    "primary_url": "https://www.qbitai.com/2026/12/514331.html"
+   },
+   {
+    "id": "6dfcbbdeee2b",
+    "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+    "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral rele…",
+    "category": "New Models",
+    "score": 38.4,
+    "published_at": "2026-12-01T21:12:55+00:00",
+    "sources": [
+     {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+     }
+    ],
+    "primary_url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+   }
+  ],
+  "Work & Jobs": [
+   {
+    "id": "d57e8518f578",
+    "title": "逾半受訪美企評估用 AI 輔助核薪與調薪，IBM、Reddit 已上路，能讓薪酬更公平嗎？",
+    "summary": "越來越多企業開始測試用 AI 協助訂定薪資與調薪。《Tech Brew》引述《Bloomberg Businessweek》近日報導指出，不少大型企業已開始探索用 AI 協助決定薪資。管理顧問公司 Marsh 今年稍早調查 450 家美國企業，超過一半表示正在研究用 AI 協助處理薪資，從新人起薪到年終調薪、獎金都包括在內。《Tech Brew》指出，AI 早已用來撰寫職缺、篩選求職者，現在連員…",
+    "category": "Work & Jobs",
+    "score": 43.6,
+    "published_at": "2026-12-02T09:45:18+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   },
+   {
+    "id": "231f6c324572",
+    "title": "破除 AI 裁員迷思，PolyAI 揭客服離職率破 200% 真相",
+    "summary": "企業客服中心長期面臨人員流動率過高難題，語音人工智慧（AI）新創公司 PolyAI 共同創辦人暨執行長姆爾克希 […]",
+    "category": "Work & Jobs",
+    "score": 41.5,
+    "published_at": "2026-12-02T04:40:26+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/02/polyai/"
+     }
+    ],
+    "primary_url": "https://finance.technews.tw/2026/12/02/polyai/"
+   }
+  ],
+  "Rules & Safety": [
+   {
+    "id": "dc4a81864d8b",
+    "title": "House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were \"diverted to China\", reversing years of denials (Mackenzie Hawkins/Bloomberg)",
+    "summary": "Mackenzie Hawkins / Bloomberg : House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were “diverted to China”, reversing years of denials — Nvidia Cor…",
+    "category": "Rules & Safety",
+    "score": 53.5,
+    "published_at": "2026-12-02T04:40:01+00:00",
+    "sources": [
+     {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/261201/p63#a261201p63"
+     }
+    ],
+    "primary_url": "https://www.techmeme.com/261201/p63#a261201p63"
+   },
+   {
+    "id": "7a51909322d2",
+    "title": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)",
+    "summary": "Christopher Nardi / National Post : Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach — OTTAW…",
+    "category": "Rules & Safety",
+    "score": 51.9,
+    "published_at": "2026-12-02T00:55:01+00:00",
+    "sources": [
+     {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/261201/p58#a261201p58"
+     }
+    ],
+    "primary_url": "https://www.techmeme.com/261201/p58#a261201p58"
+   },
+   {
+    "id": "9e4c0a3ae723",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "summary": "",
+    "category": "Rules & Safety",
+    "score": 50.2,
+    "published_at": "2026-11-30T15:41:36+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://scottaaronson.blog/?p=10405"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50701252"
+     }
+    ],
+    "primary_url": "https://scottaaronson.blog/?p=10405"
+   },
+   {
+    "id": "1b1901232ca2",
+    "title": "【資安日報】12月2日，CISA警告駭客利用AI代理工具攻擊美國政府機關",
+    "summary": "美國網路安全暨基礎設施管理署（CISA）警告，駭客正利用多種AI代理攻擊框架，以更快的速度攻擊更多組織，政府機關及關鍵基礎設施都已成為攻擊目標",
+    "category": "Rules & Safety",
+    "score": 45.8,
+    "published_at": "2026-12-02T15:04:00+00:00",
+    "sources": [
+     {
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180953"
+     }
+    ],
+    "primary_url": "https://www.ithome.com.tw/news/180953"
+   },
+   {
+    "id": "5da4811a19d4",
+    "title": "CISA警告駭客利用AI代理工具攻擊美國政府機關",
+    "summary": "美國網路安全暨基礎設施管理署（CISA）警告，駭客正利用多種AI代理攻擊框架，以更快的速度攻擊更多組織，政府機關及關鍵基礎設施都已成為攻擊目標",
+    "category": "Rules & Safety",
+    "score": 44.4,
+    "published_at": "2026-12-02T11:33:00+00:00",
+    "sources": [
+     {
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180946"
+     }
+    ],
+    "primary_url": "https://www.ithome.com.tw/news/180946"
+   },
+   {
+    "id": "4d85a8cad9cf",
+    "title": "網銀盜轉、企業勒索頻傳！TeamT5 蔡松廷曝「AI 自動掃描」攻破邊緣網頁",
+    "summary": "為什麼最近網銀盜轉、企業遭駭頻傳？因為駭客開始用 AI 自動化 24 小時掃描找漏洞。亞太資安威脅情資專家 […]",
+    "category": "Rules & Safety",
+    "score": 41.4,
+    "published_at": "2026-12-02T04:25:26+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://infosecu.technews.tw/2026/12/02/ai-automatic-scanning/"
+     }
+    ],
+    "primary_url": "https://infosecu.technews.tw/2026/12/02/ai-automatic-scanning/"
+   },
+   {
+    "id": "826fdaf9826a",
+    "title": "網頁暗藏「隱形文字」悄悄奪權！AI 代理人恐淪駭客幫兇，專家揭三招守住主導權",
+    "summary": "AI 代理人愈來愈能代替使用者處理收發信件、搜尋、下單與預訂等工作，但也讓一種原本針對聊天機器人的攻擊手法迅速 […]",
+    "category": "Rules & Safety",
+    "score": 40.7,
+    "published_at": "2026-12-02T02:40:29+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://infosecu.technews.tw/2026/12/02/ai-agent-security-crisis/"
+     }
+    ],
+    "primary_url": "https://infosecu.technews.tw/2026/12/02/ai-agent-security-crisis/"
+   },
+   {
+    "id": "4a2d98be2d85",
+    "title": "加拿大遭駭客利用 AI 工具入侵，大量商業和軍事敏感文件遭洩",
+    "summary": "加拿大爆發重大網路安全事件。據《國家郵報》（National Post）取得的消息，駭客利用人工智慧（AI）工 […]",
+    "category": "Rules & Safety",
+    "score": 40.6,
+    "published_at": "2026-12-02T02:30:17+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://infosecu.technews.tw/2026/12/02/canada-hacked-ai-tools-sensitive-commercial-military-documents-leaked/"
+     }
+    ],
+    "primary_url": "https://infosecu.technews.tw/2026/12/02/canada-hacked-ai-tools-sensitive-commercial-military-documents-leaked/"
+   },
+   {
+    "id": "2551aa3e4337",
+    "title": "躲過三款資安工具檢測，假冒 Claude Code 外掛竊取用戶密碼",
+    "summary": "隨著代理式 AI（Agentic AI）快速普及，第三方 AI 技能（Skills）及外掛程式（Plugins […]",
+    "category": "Rules & Safety",
+    "score": 40.5,
+    "published_at": "2026-12-02T02:13:27+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://infosecu.technews.tw/2026/12/02/fake-claude-code-plugins/"
+     }
+    ],
+    "primary_url": "https://infosecu.technews.tw/2026/12/02/fake-claude-code-plugins/"
+   },
+   {
+    "id": "3be34abfdbe3",
+    "title": "【AI 助理進駐桌面，隱私成新戰場】Proton 推出 Lumo 桌面版，讓使用者逐項決定 AI 能做什麼",
+    "summary": "AI 從回答問題轉向代替使用者執行任務，但讓 AI 在電腦上操作檔案與應用程式，也帶來新的隱私疑慮。提供電子郵件、雲端儲存等服務，主打隱私的科技公司 Proton，近日推出 AI 助理 Lumo 的桌面版，強調讓使用者對 AI 握有更多控制權。 Lumo 桌面版主打本機任務自動化 Lumo Desktop 支援 Windows、macOS 與 Linux，能串接應用程式、存取個人檔案並執行自動化…",
+    "category": "Rules & Safety",
+    "score": 40.3,
+    "published_at": "2026-12-02T01:50:41+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/12/02/protons-lumo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/12/02/protons-lumo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   }
+  ],
+  "Chips & Industry": [
+   {
+    "id": "c34d9b942f4c",
+    "title": "阿里部分团队 AI 生成代码占比超 90%",
+    "summary": "在阿里云「码上 2027」AI Coding 嘉年华上，阿里控股研发基础设施负责人许晓斌披露，Agent 已成为阿里巴巴研发基础设施主要使用者，阿里部分团队 AI 生成代码占比达 90% 以上。过去半年，阿里基础设施相关场景代码提交次数、CI 运行次数均提升 3 倍，研发链路 CLI 日活开发者覆盖率从 0 升至 70%。阿里云智能集团资深副总裁、公共云事业部总裁刘伟光表示，AI Coding …",
+    "category": "Chips & Industry",
+    "score": 65.4,
+    "published_at": "2026-12-02T10:30:20.096000+00:00",
+    "sources": [
+     {
+      "name": "Readhub",
+      "url": "https://readhub.cn/topic/8yWWjAJ3qVM"
+     }
+    ],
+    "primary_url": "https://readhub.cn/topic/8yWWjAJ3qVM"
+   },
+   {
+    "id": "d8c1c57edd92",
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "summary": "",
+    "category": "Chips & Industry",
+    "score": 59.7,
+    "published_at": "2026-12-01T15:41:50+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50716345"
+     }
+    ],
+    "primary_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+   },
+   {
+    "id": "b3b71240a82b",
+    "title": "前 Anthropic 研究员发公开信质疑公司 AI 发展战略",
+    "summary": "前 Anthropic 研究员 Shaya Zarkesh 离职后公开质疑，称这家以安全为使命的公司正以「必须领先」为由推动行业加速，原本的安全逻辑反而成了踩油门的理由。他指出 Anthropic 的战略从最初不确定是否开展能力研究，逐渐演变为将保持领先视为道德责任，陷入「竞争性利他主义」悖论，甚至在安全原则上妥协，还会怀疑竞争对手安全举措的动机。Anthropic CEO Dario 提出「向…",
+    "category": "Chips & Industry",
+    "score": 57.7,
+    "published_at": "2026-12-02T10:30:36.263000+00:00",
+    "sources": [
+     {
+      "name": "Readhub",
+      "url": "https://readhub.cn/topic/8yX0w7Q5Iz4"
+     }
+    ],
+    "primary_url": "https://readhub.cn/topic/8yX0w7Q5Iz4"
+   },
+   {
+    "id": "6c7d0198da5a",
+    "title": "Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY (New York Times)",
+    "summary": "New York Times : Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY — A.I. agents bought …",
+    "category": "Chips & Industry",
+    "score": 55.2,
+    "published_at": "2026-12-02T08:50:00+00:00",
+    "sources": [
+     {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/261202/p5#a261202p5"
+     }
+    ],
+    "primary_url": "https://www.techmeme.com/261202/p5#a261202p5"
+   },
+   {
+    "id": "0e3bf56e0ae9",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "summary": "",
+    "category": "Chips & Industry",
+    "score": 54.2,
+    "published_at": "2026-11-30T22:55:32+00:00",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://cirg.org/statements/1/"
+     },
+     {
+      "name": "Hacker News 討論",
+      "url": "https://news.ycombinator.com/item?id=50707834"
+     }
+    ],
+    "primary_url": "https://cirg.org/statements/1/"
+   },
+   {
+    "id": "165958ad35bc",
+    "title": "Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity (Theodore Schleifer/New York Times)",
+    "summary": "Theodore Schleifer / New York Times : Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity — A tax…",
+    "category": "Chips & Industry",
+    "score": 52.6,
+    "published_at": "2026-12-02T02:25:00+00:00",
+    "sources": [
+     {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/261201/p59#a261201p59"
+     }
+    ],
+    "primary_url": "https://www.techmeme.com/261201/p59#a261201p59"
+   },
+   {
+    "id": "2285d76e65b9",
+    "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空",
+    "summary": "Nvidia宣布攜手SpaceX打造太空AI超級電腦Kyber Galaxy，並推出涵蓋地面、衛星及軌道資料中心的運算平臺，因應太空環境下的AI運算需求",
+    "category": "Chips & Industry",
+    "score": 46.2,
+    "published_at": "2026-12-02T15:50:00+00:00",
+    "sources": [
+     {
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/news/180958"
+     }
+    ],
+    "primary_url": "https://www.ithome.com.tw/news/180958"
+   },
+   {
+    "id": "32efa3de8078",
+    "title": "AWS 擴大自研 Graviton5 布局，促 Arm 伺服器市占年底有望破 60%",
+    "summary": "亞馬遜旗下雲端服務業者 AWS 持續擴大自研處理器布局，推出搭載 Arm 架構 Graviton5 處理器的全 […]",
+    "category": "Chips & Industry",
+    "score": 43.8,
+    "published_at": "2026-12-02T10:04:37+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/12/02/aws-graviton5-arm/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/12/02/aws-graviton5-arm/"
+   },
+   {
+    "id": "d023b404e86c",
+    "title": "DeepSeek 開源昇騰推理程式碼，軟硬整合助攻中國 AI 轉向本土算力",
+    "summary": "中國人工智慧新創 DeepSeek 1 日宣布，開源 DeepInfer 推理框架的最佳化程式碼，讓最新 De […]",
+    "category": "Chips & Industry",
+    "score": 43.7,
+    "published_at": "2026-12-02T10:00:19+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/"
+   },
+   {
+    "id": "d627477305a5",
+    "title": "黃仁勳赴聽證會免驚！多頭總司令張錫喊台股落入委屈價 2027 年拚 6 萬",
+    "summary": "兆豐證券今日舉辦年度投資論壇，面對近期台股高檔震盪、市場對輝達（NVIDIA）執行長黃仁勳赴美國國會閉門訪談及 […]",
+    "category": "Chips & Industry",
+    "score": 43.7,
+    "published_at": "2026-12-02T09:56:07+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/02/price-of-injustice/"
+     }
+    ],
+    "primary_url": "https://finance.technews.tw/2026/12/02/price-of-injustice/"
+   }
+  ],
+  "Everyday AI": [
+   {
+    "id": "f41068a7c208",
+    "title": "2040 恐缺工 1,100 萬人，日本拚部署千萬台 AI 機器人，BCG 估 2027 起陸續規格定型，供應鏈如何卡位？",
+    "summary": "根據 Recruit Works Institute 在《Future Predictions 2040 in Japan: The Dawn of the Limited-Labor Supply Society》的報告推估，即使在經濟低成長情境下，日本 2040 年可能缺工 1,100 萬人。為因應勞動人口減少，日本政府 2026 年公布實體 AI 策略，規劃 2040 年前投入 700 億…",
+    "category": "Everyday AI",
+    "score": 43.7,
+    "published_at": "2026-12-02T09:53:50+00:00",
+    "sources": [
+     {
+      "name": "科技報橘",
+      "url": "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+     }
+    ],
+    "primary_url": "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+   },
+   {
+    "id": "a85683e90dee",
+    "title": "Anthropic 搶先布局穿戴裝置！Claude 正式登陸 Apple Watch，主打即時語音對話、免費用戶也能用",
+    "summary": "Anthropic 於 2026 年 12 月 1 日推出首款支援 Apple Watch 的 Claude […]",
+    "category": "Everyday AI",
+    "score": 43.0,
+    "published_at": "2026-12-02T08:10:55+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/12/02/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/12/02/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+   },
+   {
+    "id": "32f300015a90",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "",
+    "category": "Everyday AI",
+    "score": 42.7,
+    "published_at": "2026-12-01T17:01:46+00:00",
+    "sources": [
+     {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+     }
+    ],
+    "primary_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+   },
+   {
+    "id": "5d64a7f29127",
+    "title": "AI 停建恐釀衰退  桑德斯反嗆：科技巨頭早該想到",
+    "summary": "電影〈大賣空〉（The Big Short）主角原型、曾成功預測 2008 年金融海嘯的知名投資人艾斯曼（St […]",
+    "category": "Everyday AI",
+    "score": 42.4,
+    "published_at": "2026-12-02T06:50:53+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/12/02/bernie-sanders-thinks-tech-giants-should-address-ai-consequences/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/12/02/bernie-sanders-thinks-tech-giants-should-address-ai-consequences/"
+   },
+   {
+    "id": "771762b8a41e",
+    "title": "電擊腳踝、泡冰水樣樣來，AI 生技高層親吞自家止痛新藥測反應",
+    "summary": "AI 生技公司 Insilico Medicine 共同執行長亞歷克斯·扎沃朗科夫（Alex Zhavoron […]",
+    "category": "Everyday AI",
+    "score": 41.6,
+    "published_at": "2026-12-02T04:50:18+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/12/02/ai-drug-trial-controversy/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/12/02/ai-drug-trial-controversy/"
+   },
+   {
+    "id": "823b6a851133",
+    "title": "Google 校園政策遭質疑，家長控訴 Gemini 危害學生學習",
+    "summary": "一群家長今天對 Alphabet 旗下 Google 提起訴訟，指控這家公司為學校推出的產品政策，目的在迫使學 […]",
+    "category": "Everyday AI",
+    "score": 41.4,
+    "published_at": "2026-12-02T04:30:00+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://technews.tw/2026/12/02/google-campus-policy-questioned-parents-accuse-gemini-harming-students/"
+     }
+    ],
+    "primary_url": "https://technews.tw/2026/12/02/google-campus-policy-questioned-parents-accuse-gemini-harming-students/"
+   },
+   {
+    "id": "2e4730e73d62",
+    "title": "AI 寫程式時代為何反增工程師，Agoda 揭導入現況：堅持「全內製開發」拒絕委外",
+    "summary": "線上旅遊平台 Agoda 在生成式 AI 快速滲透開發流程之際，仍選擇持續增加工程人力，並維持所有系統與產品開 […]",
+    "category": "Everyday AI",
+    "score": 41.2,
+    "published_at": "2026-12-02T03:50:19+00:00",
+    "sources": [
+     {
+      "name": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/02/agoda-ai-strategy/"
+     }
+    ],
+    "primary_url": "https://finance.technews.tw/2026/12/02/agoda-ai-strategy/"
+   },
+   {
+    "id": "2181f5b22a9f",
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washi…",
+    "category": "Everyday AI",
+    "score": 39.2,
+    "published_at": "2026-12-01T23:13:57+00:00",
+    "sources": [
+     {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+     }
+    ],
+    "primary_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+   },
+   {
+    "id": "c6155b2c0e21",
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+    "category": "Everyday AI",
+    "score": 38.2,
+    "published_at": "2026-12-01T20:50:04+00:00",
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+     }
+    ],
+    "primary_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+   }
+  ],
+  "Other": []
+ },
+ "source_list": [
+  {
+   "name": "Techmeme",
+   "url": "https://www.techmeme.com/feed.xml"
+  },
+  {
+   "name": "Hacker News",
+   "url": "https://hn.algolia.com/api/v1/search_by_date"
+  },
+  {
+   "name": "Readhub",
+   "url": "https://api.readhub.cn/topic/list"
+  },
+  {
+   "name": "OpenAI",
+   "url": "https://openai.com/news/rss.xml"
+  },
+  {
+   "name": "Google DeepMind",
+   "url": "https://deepmind.google/blog/rss.xml"
+  },
+  {
+   "name": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/feed.xml"
+  },
+  {
+   "name": "Mistral AI",
+   "url": "https://mistral.ai/rss.xml"
+  },
+  {
+   "name": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/feed/"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+  },
+  {
+   "name": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+  },
+  {
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/ai/feed/"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/feed/"
+  },
+  {
+   "name": "量子位",
+   "url": "https://www.qbitai.com/feed"
+  },
+  {
+   "name": "iThome",
+   "url": "https://www.ithome.com.tw/rss/news"
+  },
+  {
+   "name": "INSIDE",
+   "url": "https://www.inside.com.tw/feed/rss"
+  },
+  {
+   "name": "科技新報",
+   "url": "https://technews.tw/category/ai/feed/"
+  },
+  {
+   "name": "科技報橘",
+   "url": "https://buzzorange.com/techorange/feed/"
+  },
+  {
+   "name": "T客邦",
+   "url": "https://www.techbang.com/posts.rss"
+  },
+  {
+   "name": "知勢",
+   "url": "https://edge.aif.tw/feed/"
+  }
+ ],
+ "stats": {
+  "fetched": 196,
+  "after_dedup": 163,
+  "sources_ok": 20,
+  "sources_failed": 0,
+  "failed_sources": {},
+  "duration_s": 1.9
+ }
+}

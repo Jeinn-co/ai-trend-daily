@@ -6,13 +6,12 @@ Any failure raises before anything is written, so the previous latest.json stays
 import argparse
 import json
 import logging
-import os
 import sys
-import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .baseline import write_bytes
 from .fetch import fetch_all, is_ai, load_sources
 from .classify import CATEGORIES, OTHER, classify, pick_headlines
 from .rank import cluster, score
@@ -43,11 +42,7 @@ def clip(s, n):
 
 def write_json(path, data):
     """Write atomically so a crash mid-write never leaves a broken file."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
-    with os.fdopen(fd, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
-    os.replace(tmp, path)
+    write_bytes(path, json.dumps(data, ensure_ascii=False, indent=1).encode("utf-8"))
 
 
 def run(out_dir="data", sources_path="sources.yaml"):

@@ -5,7 +5,7 @@
 ## 第一次設定
 
 1. 啟用 Pages：Settings → Pages → Build and deployment → Source 選 **GitHub Actions**。免費方案的 organization 只有 public repo 能用 Pages。
-2. 手動跑第一次：Actions → Update AI trend data → Run workflow。之後每天 00、12 點（UTC，台北 08、20 點）自動執行。
+2. 手動跑第一次：Actions → Update AI trend data → Run workflow。Pages 上還沒有資料時，勾選 **First deployment when Pages has no data yet**。之後每天 00、12 點（UTC，台北 08、20 點）自動執行。
 
 ## 本機執行
 
@@ -21,6 +21,7 @@ uv pip install --python .venv/bin/python -r requirements.txt
 
 # 離線自我檢查（去重、評分、分類規則；不連網）
 .venv/bin/python tests/test_offline.py
+.venv/bin/python tests/test_baseline.py   # Pages 快照還原規則
 ```
 
 ## 流程
@@ -35,7 +36,9 @@ uv pip install --python .venv/bin/python -r requirements.txt
 | 頭條 | Headlines（今日頭條）：有社群熱度（HN、Readhub）、出自 Techmeme，或至少兩個來源報導的新聞，依報導數加熱度排序，同一網站最多 2 則；官方發布只在新聞不足時補位。從整輪所有新聞中挑 10 則，第 1 則在頁面上放大顯示 |
 | 語言 | 介面中英對照（例：Work & Jobs · 工作）；新聞標題與描述維持各來源的原文，不翻譯 |
 | 簡介 | 來源 RSS 自帶的描述，截到 200 字；沒有描述的項目只顯示標題 |
-| 發布 | 寫入 `data/latest.json` 和 `data/archive/YYYY-MM-DD-HH.json`（UTC），由 workflow 提交並部署 |
+| 發布 | 寫入 `data/latest.json` 和 `data/archive/YYYY-MM-DD-HH.json`（UTC），由 workflow 部署到 Pages，不提交到 main |
+
+每次執行先從 Pages 還原線上的 `latest.json`、`archive/index.json` 和缺少的期別（`pipeline/baseline.py`）。讀不到、內容不是合法 JSON 或缺任何一期時就停止，不部署，以免網站退回 repo 裡的舊資料或遺失過去的期別。
 
 任何一步失敗時，程式會在寫檔前結束並回傳錯誤，`latest.json` 和已發布的網站都維持上一版。少於 10 則時也不會發布。
 
@@ -61,9 +64,11 @@ pipeline/fetch.py         各類型來源的抓取
 pipeline/rank.py          去重、聚類、評分
 pipeline/classify.py      關鍵字分類規則
 pipeline/build.py         串起整個流程並寫檔
+pipeline/baseline.py      執行前從 Pages 還原線上資料
 scripts/run_local.py      本機跑一輪
 scripts/check_sources.py  測試所有來源
 tests/test_offline.py     離線自我檢查
+tests/test_baseline.py    Pages 快照還原的離線檢查
 index.html                前端（原生 JS，讀 data/latest.json）
-.github/workflows/update.yml  排程、提交資料、部署 Pages
+.github/workflows/update.yml  排程、還原線上資料、部署 Pages
 ```

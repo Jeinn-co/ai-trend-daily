@@ -6,6 +6,7 @@ import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlsplit
 
 import feedparser
 import requests
@@ -47,17 +48,30 @@ def strip_html(html):
     return BeautifulSoup(html or "", "html.parser").get_text(" ", strip=True)
 
 
+def safe_url(url):
+    if not isinstance(url, str):
+        return ""
+    cleaned = url.strip()
+    parts = urlsplit(cleaned)
+    return cleaned if parts.scheme in ("http", "https") and parts.netloc else ""
+
+
 def item(src, title, url, published, summary="", heat=None, extra_links=(), undated=False):
+    valid_extra = []
+    for link in extra_links:
+        cleaned = safe_url(link.get("url"))
+        if cleaned:
+            valid_extra.append({**link, "url": cleaned})
     return {
         "source": src["name"],
         "group": src.get("group", src["name"]),
         "weight": src["weight"],
         "title": (title or "").strip(),
-        "url": url,
+        "url": safe_url(url),
         "published": published,
         "summary": summary,
         "heat": heat,  # (kind, value) or None
-        "extra_links": list(extra_links),  # [{name, url}] e.g. the HN discussion page
+        "extra_links": valid_extra,  # [{name, url}] e.g. the HN discussion page
         "undated": undated,  # trending lists have no publish date; published = this run
     }
 
@@ -151,7 +165,12 @@ def fetch_one(src, now):
         return src["name"], items, None
     except Exception as e:  # noqa: BLE001 - any source failure is logged and skipped
         log.error("source failed: %s: %s: %s", src["name"], type(e).__name__, e)
-        return src["name"], [], f"{type(e).__name__}: {e}"
+        public_err = (
+            f"HTTPError {e.response.status_code}"
+            if isinstance(e, requests.HTTPError) and e.response is not None
+            else type(e).__name__
+        )
+        return src["name"], [], public_err
 
 
 def fetch_all(sources, now=None):

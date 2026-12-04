@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AI Trend Daily · AI 趨勢日報</title>
     <meta name="description" content="AI news most people care about — tools, new models, jobs, rules and scams, chips, everyday life — collected every 12 hours with links to every original source." />
-    <meta name="theme-color" content="#fafafa" />
+    <meta name="theme-color" content="#e9eeeb" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <script>
       // Set the theme before first paint. Storage can be unavailable in private windows.
@@ -17,17 +17,17 @@
     </script>
     <style>
       :root {
-        --paper: #f7f7f5;
-        --surface: #fff;
-        --ink: #333;
-        --muted: #5a5e66;
-        --line: #dcdde0;
-        --control: #82858c;
-        --accent: #b3122e;  /* breaking-news red */
-        --tint: #f8e8ea;
+        --paper: #e9eeeb;
+        --surface: #f3f2ee;
+        --ink: #333a37;
+        --muted: #535f59;
+        --line: #cdd6cf;
+        --control: #758179;
+        --accent: #765764;
+        --tint: #e5dbe0;
+        --marker-lift: 0%;
         --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif;
         font-family: var(--sans);
-        --display: var(--sans);
         font-size: max(100%, 16px);
         color: var(--ink);
         background: var(--paper);
@@ -35,14 +35,15 @@
       }
 
       :root[data-theme="dark"] {
-        --paper: #333;
-        --surface: #3c3d40;
-        --ink: #eeeeef;
-        --muted: #b4b8bd;
-        --line: #4e5055;
-        --control: #8f9399;
-        --accent: #ff7a8a;
-        --tint: #4d3238;
+        --paper: #333936;
+        --surface: #3a423e;
+        --ink: #e3e9e4;
+        --muted: #b6c2ba;
+        --line: #505b55;
+        --control: #89978f;
+        --accent: #d0abbc;
+        --tint: #50424a;
+        --marker-lift: 35%;
         color-scheme: dark;
       }
 
@@ -57,7 +58,7 @@
       :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
       ::selection { background: var(--tint); color: var(--ink); }
 
-      .sheet { max-width: 79rem; margin-inline: auto; padding: 0 2.25rem 3rem; }
+      .sheet { max-inline-size: 76rem; margin-inline: auto; padding: 0 2.25rem 3rem; }
       .sr-only, .skip:not(:focus) {
         position: absolute;
         width: 1px;
@@ -75,16 +76,16 @@
         justify-content: space-between;
         flex-wrap: wrap;
         gap: 0.75rem 1.5rem;
-        padding: 1.25rem 0;
-        border-bottom: 4px double var(--ink);  /* newspaper masthead rule */
+        padding: 1.5rem 0 1rem;
+        border-block-end: 1px solid var(--control);
       }
-      .identity, .brand { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.35rem 0.75rem; }
-      .brand { font-family: var(--sans); }
-      .name-en { font-size: clamp(1.9rem, 4vw, 2.7rem); font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
-      .name-zh { color: var(--muted); font-size: 1.125rem; font-weight: 600; }
-      .version { color: var(--muted); font-variant-numeric: tabular-nums; }
+      .identity, .brand { display: flex; align-items: center; flex-wrap: wrap; gap: 0.35rem 0.75rem; }
+      .name-en { display: block; inline-size: clamp(12rem, 25vw, 18rem); max-inline-size: 100%; block-size: auto; filter: contrast(60%); }
+      :root[data-theme="dark"] .name-en { filter: brightness(125%) contrast(60%) brightness(155%); }
+      .name-zh { color: var(--muted); font-size: 1rem; font-weight: 600; }
+      .version { color: var(--muted); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
       .mast-tools { display: flex; align-items: center; gap: 0.9rem; }
-      .issue { color: var(--muted); line-height: 1.4; }
+      .issue { color: var(--muted); font-size: 0.875rem; line-height: 1.5; }
       .issue time { display: block; color: var(--ink); font-variant-numeric: tabular-nums; }
       .theme, .more {
         display: inline-flex;
@@ -107,20 +108,18 @@
       }
 
       .toolbar {
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 0.75rem 1rem;
-        padding: 0.75rem 0;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.75rem;
+        padding: 0.5rem 0 0.75rem;
         border-bottom: 1px solid var(--line);
       }
-      .filters { flex: 4 1 39rem; min-width: 0; }
-      /* section bar like a newspaper's: plain words between hairlines, the current section underlined in ink */
       .topics {
         position: relative;
         display: flex;
         overflow-x: auto;
         scrollbar-width: none;
+        border-block-end: 1px solid var(--line);
       }
       .topics::-webkit-scrollbar { display: none; }
       @media (prefers-reduced-motion: no-preference) { .topics { scroll-behavior: smooth; } }
@@ -129,7 +128,7 @@
       .topics-arrow {
         position: absolute;
         top: 0;
-        bottom: 3px;
+        bottom: 2px;
         z-index: 1;
         display: none;
         align-items: center;
@@ -154,30 +153,34 @@
       .topics-arrow.next { right: 0; justify-content: flex-end; background: linear-gradient(to left, var(--paper) 55%, transparent); }
       .topics-wrap.can-prev .prev, .topics-wrap.can-next .next { display: flex; }
       .topic-filter {
-        display: inline-flex;
+        display: grid;
         flex: none;
-        align-items: baseline;
-        gap: 0.4rem;
+        grid-template-columns: 0.5rem auto max-content;
+        align-content: start;
+        align-items: center;
+        gap: 0.15rem 0.4rem;
         min-height: 2.75rem;
-        padding: 0.7rem 0.9rem 0.55rem;
+        padding: 0.5rem 0.875rem;
         border: 0;
-        border-bottom: 3px solid transparent;
+        border-block-end: 2px solid transparent;
         border-radius: 0;
         background: none;
         color: var(--muted);
+        line-height: 1.3;
+        text-align: start;
         white-space: nowrap;
       }
-      .topic-filter + .topic-filter { box-shadow: inset 1px 0 0 var(--line); }
       .topic-filter:first-child { padding-inline-start: 0; }
-      .topic-filter strong { font-weight: 700; }
+      .topic-filter strong { grid-area: 1 / 2; font-weight: 650; }
       .topic-filter:hover { color: var(--ink); }
       .topic-filter[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
       /* a small section colour key, like a paper's colour-coded sections */
-      .topic-filter::before { content: ""; flex: none; align-self: center; width: 0.5rem; height: 0.5rem; background: var(--topic-color, var(--accent)); }
+      .topic-filter::before { content: ""; grid-area: 1 / 1; width: 0.5rem; height: 0.5rem; }
+      .topic-filter::before, .topic::before { background: color-mix(in srgb, var(--topic-color, var(--accent)), var(--ink) var(--marker-lift)); }
       .topic-filter:focus-visible { outline-offset: -3px; }
-      .topic-en { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
-      .topic-count { align-self: flex-start; margin-top: -0.1rem; font-size: 0.72rem; font-variant-numeric: tabular-nums; }
-      .finder { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 0.5rem; flex: 1 1 23rem; min-width: 0; }
+      .topic-en { grid-area: 2 / 2 / 3 / -1; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+      .topic-count { grid-area: 1 / 3; font-size: 0.72rem; font-variant-numeric: tabular-nums; }
+      .finder { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 0.5rem; inline-size: min(100%, 30rem); }
       .search, .finder select {
         min-width: 0;
         width: 100%;
@@ -194,40 +197,40 @@
       .archive-status { color: var(--muted); }
       .archive-status:not(:empty) { margin-top: 0.5rem; }
 
-      .feed { min-width: 0; padding-top: 1.3rem; }
-      .feed-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.2rem 0.6rem; margin-bottom: 0.65rem; }
-      .feed-heading h2 { font: 600 1.75rem/1.2 var(--sans); }
-      .section-en { color: var(--muted); font-size: 1rem; font-weight: 600; }
+      .feed { min-width: 0; padding-top: 1.25rem; }
+      .feed-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.25rem 0.625rem; margin-block-end: 0.75rem; }
+      .feed-heading h2 { font: 650 1.5rem/1.3 var(--sans); }
+      .section-en { color: var(--muted); font-size: 0.875rem; font-weight: 600; }
       .stories { margin: 0; padding: 0; list-style: none; }
       .story {
         display: grid;
-        grid-template-columns: 2.15rem minmax(0, 1fr);
-        gap: 0.65rem;
-        padding: 1.15rem 0;
+        grid-template-columns: 1.75rem minmax(0, 1fr);
+        gap: 0.75rem;
+        padding: 1rem 0;
         border-bottom: 1px solid var(--line);
       }
       .story h3 {
-        font: 500 1.375rem/1.35 var(--sans);
+        font: 550 1.25rem/1.4 var(--sans);
         letter-spacing: -0.005em;
         overflow-wrap: anywhere;
         text-wrap: pretty;
       }
       .story h3 a { text-decoration: none; }
       .story h3 a:hover { text-decoration: underline; }
-      .rank { padding-top: 0.2rem; color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
+      .rank { padding-top: 0.25rem; color: var(--muted); font-size: 0.875rem; font-weight: 600; font-variant-numeric: tabular-nums; }
       .summary {
         display: -webkit-box;
         -webkit-line-clamp: 2;
         -webkit-box-orient: vertical;
-        max-width: 70ch;
+        max-width: 65ch;
         overflow: hidden;
         margin-top: 0.45rem;
         color: var(--muted);
-        font-size: 1.0625rem;
-        line-height: 1.65;
+        font-size: 1rem;
+        line-height: 1.7;
         overflow-wrap: anywhere;
       }
-      .story-meta { display: flex; align-items: start; flex-wrap: wrap; column-gap: 0.75rem; margin-top: 0.3rem; color: var(--muted); }
+      .story-meta { display: flex; align-items: start; flex-wrap: wrap; column-gap: 0.75rem; margin-top: 0.25rem; color: var(--muted); font-size: 0.875rem; }
       .topic, .story-meta time, .src summary { display: flex; min-height: 2.25rem; align-items: center; gap: 0.35rem; }
       .topic { color: var(--ink); font-weight: 650; }
       .topic::before {
@@ -236,7 +239,6 @@
         width: 0.4rem;
         height: 0.4rem;
         border-radius: 50%;
-        background: var(--topic-color, var(--accent));
       }
       .story-meta time { font-variant-numeric: tabular-nums; }
       .src { max-width: 100%; }
@@ -258,42 +260,31 @@
 
       .cover {
         display: grid;
-        grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
-        margin-bottom: 0.5rem;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+        margin-block-end: 0.75rem;
         border-block: 1px solid var(--line);
+        border-block-start-color: var(--control);
         background: var(--surface);
       }
       .cover .story { border: 0; }
       .cover .lead {
-        display: flex;
-        align-items: center;
+        display: block;
         grid-column: 1;
         grid-row: 1 / span var(--briefs);
-        padding: clamp(1.6rem, 3.5vw, 2.75rem);
+        padding: 1.25rem clamp(1rem, 2vw, 1.5rem);
         border-inline-end: 1px solid var(--line);
       }
-      .cover .lead > div { width: 100%; }
       .cover .lead:only-child { grid-column: 1 / -1; border-inline-end: 0; }
       .cover .lead .rank { display: none; }
-      .cover .lead > div::before {
-        content: "必知 · Must know";
-        display: block;
-        margin-bottom: 0.85rem;
-        color: var(--accent);
-        font: 700 0.8rem/1 var(--display);
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
       .cover .rank { color: var(--accent); }
-      .cover .lead h3 { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 600; line-height: 1.18; letter-spacing: -0.02em; }
-      .cover .lead .summary { display: block; margin-top: 0.9rem; font-size: 1.125rem; }
-      .cover .lead .story-meta { margin-top: 0.55rem; }
+      .cover .lead h3 { font-size: clamp(1.5rem, 1rem + 1.2vw, 1.875rem); font-weight: 650; line-height: 1.3; letter-spacing: -0.01em; }
+      .cover .lead .summary { display: block; }
       .cover .story:not(.lead) {
         grid-column: 2;
-        grid-template-columns: 1.7rem minmax(0, 1fr);
-        gap: 0.35rem;
+        grid-template-columns: 1.5rem minmax(0, 1fr);
+        gap: 0.5rem;
         margin-inline: 1.25rem;
-        padding: 0.9rem 0;
+        padding: 0.875rem 0;
       }
       .cover .story:not(.lead) + .story { border-top: 1px solid var(--line); }
       .cover .story:not(.lead) h3 { font-size: 1.125rem; letter-spacing: 0; }
@@ -319,30 +310,23 @@
 
       @media (max-width: 54rem) {
         .sheet { padding-inline: 1.25rem; }
-        .filters { flex-basis: 100%; }
-        .finder { flex: 0 1 28rem; }
-        .cover .lead { padding: 1.6rem; }
       }
-      @media (max-width: 39rem) {
+      @media (max-width: 44rem) {
         .sheet { padding-inline: 1rem; }
         .masthead { padding: 0.85rem 0; }
         .mast-tools { justify-content: space-between; width: 100%; }
         .toolbar { gap: 0.5rem; padding: 0.5rem 0; }
-        .finder { flex: 1 1 100%; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+        .finder { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); inline-size: 100%; }
         .feed { padding-top: 0.85rem; }
         .cover { display: block; }
-        .cover .lead { padding: 1.25rem 1rem; border-inline-end: 0; }
+        .cover .lead { padding: 0.875rem 1rem; border-inline-end: 0; }
         .cover .lead:not(:only-child) { border-bottom: 1px solid var(--line); }
-        .cover .lead h3 { font-size: clamp(1.6rem, 6vw, 2.2rem); }
-        .cover .story:not(.lead) { margin-inline: 1rem; padding-block: 0.65rem; }
+        .cover .lead h3 { font-size: 1.5rem; }
+        .cover .story:not(.lead) { margin-inline: 1rem; padding-block: 0.75rem; }
         .story { grid-template-columns: 1.6rem minmax(0, 1fr); padding-block: 0.95rem; }
-        .story h3 { font-size: 1.25rem; }
         .foot { grid-template-columns: 1fr; margin-top: 2rem; }
       }
 
-      @media (max-width: 24rem) {
-        .finder { grid-template-columns: minmax(0, 1fr); }
-      }
     </style>
   </head>
   <body>
@@ -350,7 +334,10 @@
       <a class="skip" href="#view">跳至新聞</a>
       <header class="masthead">
         <div class="identity">
-          <h1 class="brand" translate="no"><span class="name-en" lang="en">AI Trend Daily</span><span class="name-zh">AI 趨勢日報</span></h1>
+          <h1 class="brand" translate="no">
+            <img class="name-en" lang="en" src="./wordmark.webp" width="960" height="142" alt="AI Trend Daily" />
+            <span class="name-zh">AI 趨勢日報</span>
+          </h1>
           <span id="version" class="version" translate="no" hidden></span>
         </div>
         <div class="mast-tools">
@@ -361,7 +348,7 @@
 
       <div class="edition">
         <div class="toolbar">
-          <nav id="filters" class="filters" aria-labelledby="topics-heading" hidden>
+          <nav id="filters" aria-labelledby="topics-heading" hidden>
             <h2 id="topics-heading" class="sr-only">新聞主題</h2>
             <div id="topics-wrap" class="topics-wrap">
               <button class="topics-arrow prev" type="button" aria-label="向左捲動主題" data-dir="-1"><span aria-hidden="true">‹</span></button>
@@ -408,10 +395,10 @@
         "AI Agents": "AI 代理", "AI Apps": "AI 應用", Skills: "技能", Innovation: "創新", Security: "資安"
       };
       const TONES = {
-        "Tools & Apps": "#6577b5", "New Models": "#8a6da5", "Work & Jobs": "#a66b42",
-        "Rules & Safety": "#ac5863", "Chips & Industry": "#508581", "Everyday AI": "#698453",
-        Models: "#8a6da5", "Agents & Dev Tools": "#6577b5", Products: "#698453", "Open Source": "#508581",
-        Research: "#8a6da5", "Policy & Safety": "#ac5863", Business: "#a66b42"
+        "Tools & Apps": "#5c6d87", "New Models": "#766683", "Work & Jobs": "#84684d",
+        "Rules & Safety": "#875c68", "Chips & Industry": "#54726f", "Everyday AI": "#636e50",
+        Models: "#766683", "Agents & Dev Tools": "#5c6d87", Products: "#636e50", "Open Source": "#54726f",
+        Research: "#766683", "Policy & Safety": "#875c68", Business: "#84684d"
       };
       const $ = (id) => document.getElementById(id);
       const tone = (topic) => Object.hasOwn(TONES, topic) ? TONES[topic] : "var(--muted)";
